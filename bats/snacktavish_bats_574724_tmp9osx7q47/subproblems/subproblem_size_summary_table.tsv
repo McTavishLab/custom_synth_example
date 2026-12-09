@@ -1,0 +1,80 @@
+ID	num_scaff_leaves	num_synth_leaves	num_splits	num_informative_input_trees	num_noninformative_overlapping_input_trees	inf_tree_ids	noninf_tree_ids
+ott1011481	2	2	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott1018272	7	39	16	3	4	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott1018309	4	13	14	5	3	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre
+ott10326	6	8	3	1	4	tree_ot_3372@tree1.tre	tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott1039975	3	5	10	5	3	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott1039976	72	133	300	7	1	tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_pg_2401@tree6387.tre
+ott1039979	7	12	27	5	3	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott1041148	2	2	0	0	8		tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott1066081	4	5	2	1	2	tree_pg_2401@tree6387.tre	tree_ot_3307@tree2.tre,TAXONOMY
+ott111029	3	3	4	2	6	tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott113374	2	2	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott113463	2	7	0	0	6		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott11533	4	4	6	3	3	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott158193	3	3	10	5	3	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott164525	2	5	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott171155	4	9	9	4	2	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott190914	4	6	12	4	4	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott190919	5	9	16	4	4	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott190922	2	14	0	0	7		tree_ot_3304@tree2.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott221784	5	6	10	4	3	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,TAXONOMY
+ott238415	2	2	0	0	7		tree_ot_3304@tree2.tre,tree_ot_3372@tree1.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott267980	3	5	8	4	5	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott267985	4	7	10	4	4	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott267987	2	8	0	0	8		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott268705	2	2	0	0	6		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott269229	2	2	0	0	7		tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott269234	2	4	0	0	7		tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott289160	2	2	0	0	9		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott300977	3	15	4	2	4	tree_ot_254@Tr87680.tre,tree_ot_1990@tree1.tre	tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,TAXONOMY
+ott316928	57	119	181	6	1	tree_ot_3304@tree2.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_ot_3304@tree1.tre
+ott346841	3	6	8	4	3	tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_pg_1634@tree3303.tre,TAXONOMY
+ott351784	5	6	20	5	2	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott351791	4	11	12	4	3	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott353068	4	5	12	4	2	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott353069	3	3	8	4	2	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott401289	4	5	2	1	7	tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,TAXONOMY
+ott407052	2	2	0	0	8		tree_ot_3304@tree2.tre,tree_ot_254@Tr87680.tre,tree_ot_2252@tree1.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott447954	5	12	11	4	1	tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	TAXONOMY
+ott493735	12	29	27	3	2	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_1634@tree3303.tre,TAXONOMY
+ott505793	4	5	2	1	4	tree_ot_3307@tree2.tre	tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott533619	2	2	0	0	7		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott546388	3	4	4	2	5	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre	tree_ot_1409@Tr87541.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott546389	2	6	0	0	8		tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott5553994	3	4	4	2	5	tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott558425	5	7	13	4	2	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott566103	3	5	0	0	6		tree_ot_3304@tree2.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott574724	647	2289	2181	14	0	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_3305@tree3.tre,tree_ot_3372@tree1.tre,tree_ot_2251@tree3.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_ot_2252@tree1.tre,tree_ot_2247@tree1.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	
+ott5827928	2	3	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott611442	7	15	21	4	2	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott635024	2	5	0	0	6		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott635025	69	179	225	7	2	tree_ot_3304@tree2.tre,tree_ot_2250@tree1.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre
+ott663915	2	2	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott673514	3	8	2	1	4	tree_pg_2401@tree6387.tre	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott6788	2	2	0	0	8		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott687488	6	6	11	4	2	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre
+ott687492	2	2	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott687498	2	2	0	0	6		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott690445	2	2	0	0	7		tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott705008	4	4	8	3	3	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott7067906	2	3	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott744584	2	2	0	0	8		tree_ot_3304@tree2.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott759861	2	5	0	0	9		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott76926	2	2	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott76936	16	38	49	5	1	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	TAXONOMY
+ott813048	5	8	11	4	4	tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre
+ott816685	2	2	0	0	9		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott824869	2	2	0	0	6		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott842479	2	3	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott846399	34	61	92	6	2	tree_ot_3304@tree2.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_ot_3304@tree1.tre,tree_pg_2401@tree6387.tre
+ott846882	3	3	4	2	3	tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott846883	2	2	0	0	6		tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott859140	2	2	0	0	4		tree_ot_254@Tr87680.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott867388	2	4	0	0	9		tree_ot_3304@tree2.tre,tree_ot_3304@tree1.tre,tree_ot_2250@tree1.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott867413	8	15	32	5	2	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott876512	5	5	20	5	3	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_pg_2401@tree6387.tre,TAXONOMY
+ott89718	2	2	0	0	5		tree_ot_254@Tr87680.tre,tree_pg_2401@tree6387.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY
+ott927278	25	32	81	6	1	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre,TAXONOMY	tree_pg_2401@tree6387.tre
+ott951264	5	7	19	5	2	tree_ot_1409@Tr87541.tre,tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_pg_2401@tree6387.tre,TAXONOMY
+ott966433	8	14	20	4	3	tree_ot_254@Tr87680.tre,tree_pg_1634@tree3303.tre,tree_ot_3307@tree2.tre,tree_ot_1990@tree1.tre	tree_ot_3304@tree2.tre,tree_pg_2401@tree6387.tre,TAXONOMY

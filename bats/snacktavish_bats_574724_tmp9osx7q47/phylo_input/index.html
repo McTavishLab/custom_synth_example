@@ -1,0 +1,67 @@
+<html>
+<head>
+<link rel="stylesheet" href="https://opentreeoflife.github.io/css/main.css">
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+</style>
+
+    <div></div>
+</head>
+<body>
+    <div>
+<p>Propinquity output documentation. The top-level docs are <a href="../index.html">here</a>.
+<p>The <em>phylo_input</em> directory holds the files that are used to extract the ranked list of
+  study+tree IDs for the phylogenetic inputs to the pipeline.
+</p>
+<p><strong>Next step: </strong>Copy the NexSON files as a snapshot.
+  See <a href="../phylo_snapshot/index.html">../phylo_snapshot/index.html</a>
+  for details.
+</p>
+<p><strong>Output files: </strong></p>
+<ul>
+    <li><a href="./rank_collection.json">rank_collection.json</a> is a collection JSON that is the concatenation of the collections (which where found in the phylesystem shard
+    described in <a href="../index.html#configuration">the configuration</a> documentation.</li>
+    <li><a href="./study_tree_pairs.txt">study_tree_pairs.txt</a> is list of the study ID + tree ID in a terse syntax that is appropriate for file names within this propinquity pipeline. These are the 15 trees used as inputs for this run (click any link to view a tree in a new window):
+        <ol>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_3304/?tab=trees&tree=tree2" target="_blank">tree tree2 of study ot_3304</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_3304/?tab=trees&tree=tree1" target="_blank">tree tree1 of study ot_3304</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_3305/?tab=trees&tree=tree3" target="_blank">tree tree3 of study ot_3305</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_3372/?tab=trees&tree=tree1" target="_blank">tree tree1 of study ot_3372</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_2251/?tab=trees&tree=tree3" target="_blank">tree tree3 of study ot_2251</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_2250/?tab=trees&tree=tree1" target="_blank">tree tree1 of study ot_2250</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_1409/?tab=trees&tree=Tr87541" target="_blank">tree Tr87541 of study ot_1409</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_254/?tab=trees&tree=Tr87680" target="_blank">tree Tr87680 of study ot_254</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_2252/?tab=trees&tree=tree1" target="_blank">tree tree1 of study ot_2252</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_2247/?tab=trees&tree=tree1" target="_blank">tree tree1 of study ot_2247</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/pg_1634/?tab=trees&tree=tree3303" target="_blank">tree tree3303 of study pg_1634</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/pg_167/?tab=trees&tree=tree1387" target="_blank">tree tree1387 of study pg_167</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/pg_2401/?tab=trees&tree=tree6387" target="_blank">tree tree6387 of study pg_2401</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_3307/?tab=trees&tree=tree2" target="_blank">tree tree2 of study ot_3307</a></li>
+            <li>
+              <a href="https://tree.opentreeoflife.org/curator/study/view/ot_1990/?tab=trees&tree=tree1" target="_blank">tree tree1 of study ot_1990</a></li>
+        </ol>
+    </li>
+    <li><a href="./blob_shas.txt">blob_shas.txt</a> is a list of the object SHAs for the trees listed in <a href="./study_tree_pairs.txt">study_tree_pairs.txt</a>. These SHAs are used to determine if two runs of propinquity have the same phylogenetic inputs.</li>
+    <li><a href="./index.json">index.json</a> is a JSON representation of the summaries used when writing this page.</li>
+
+</div>
+</body>
+</html>
+

@@ -1,0 +1,340 @@
+Assuming unrestricted shared filesystem usage.
+None
+host: otree2
+Building DAG of jobs...
+Updating checkpoint dependencies.
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job                                            count
+-------------------------------------------  -------
+finish_annotate                                    1
+finish_annotate_1                                  1
+finish_annotate_2                                  1
+finish_assess                                      1
+finish_assess_lost_taxa                            1
+finish_calc_tips_for_ott_internals                 1
+finish_combine_ott_logs                            1
+finish_create_indented_tip_count                   1
+finish_format_subpr_size_as_table                  1
+finish_html                                        1
+finish_normalize_tree_names                        1
+finish_summarize_subpr_size                        1
+finish_supertree_deg_dist                          1
+finish_tax_deg_dist                                1
+finish_templates                                   1
+graft_graft_solutions                              1
+graft_relabel_grafted                              1
+postsolve                                          1
+subproblems_deg_dist_force_all_subr_dd             1
+unprune_taxa_full_deg_dist                         1
+unprune_taxa_full_labelled_tree                    1
+unprune_taxa_ott_for_regraft                       1
+unprune_taxa_pruned_tax_dd                         1
+unprune_taxa_relabel_full_tree                     1
+unprune_taxa_remove_monotypic                      1
+unprune_taxa_simplify_full_tree_labels             1
+unprune_taxa_simplify_sans_monotypic_labels        1
+total                                             27
+
+Select jobs to execute...
+Failed to solve scheduling problem with ILP solver, falling back to greedy scheduler. You likely have to fix your ILP solver installation. Error message: Pulp: cannot execute cbc cwd: /home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47
+Execute 7 jobs...
+[Wed Dec  9 14:07:01 2026]
+localrule subproblems_deg_dist_force_all_subr_dd:
+    input: subproblems/deg-dist/deg-dist-ott6788.txt, subproblems/deg-dist/deg-dist-ott289160.txt, subproblems/deg-dist/deg-dist-ott401289.txt, subproblems/deg-dist/deg-dist-ott813048.txt, subproblems/deg-dist/deg-dist-ott663915.txt, subproblems/deg-dist/deg-dist-ott5827928.txt, subproblems/deg-dist/deg-dist-ott1039976.txt, subproblems/deg-dist/deg-dist-ott846883.txt, subproblems/deg-dist/deg-dist-ott267987.txt, subproblems/deg-dist/deg-dist-ott867413.txt, subproblems/deg-dist/deg-dist-ott927278.txt, subproblems/deg-dist/deg-dist-ott269229.txt, subproblems/deg-dist/deg-dist-ott268705.txt, subproblems/deg-dist/deg-dist-ott353068.txt, subproblems/deg-dist/deg-dist-ott190914.txt, subproblems/deg-dist/deg-dist-ott673514.txt, subproblems/deg-dist/deg-dist-ott546389.txt, subproblems/deg-dist/deg-dist-ott11533.txt, subproblems/deg-dist/deg-dist-ott113463.txt, subproblems/deg-dist/deg-dist-ott1018272.txt, subproblems/deg-dist/deg-dist-ott267980.txt, subproblems/deg-dist/deg-dist-ott566103.txt, subproblems/deg-dist/deg-dist-ott158193.txt, subproblems/deg-dist/deg-dist-ott846882.txt, subproblems/deg-dist/deg-dist-ott611442.txt, subproblems/deg-dist/deg-dist-ott7067906.txt, subproblems/deg-dist/deg-dist-ott111029.txt, subproblems/deg-dist/deg-dist-ott966433.txt, subproblems/deg-dist/deg-dist-ott1066081.txt, subproblems/deg-dist/deg-dist-ott687488.txt, subproblems/deg-dist/deg-dist-ott113374.txt, subproblems/deg-dist/deg-dist-ott558425.txt, subproblems/deg-dist/deg-dist-ott951264.txt, subproblems/deg-dist/deg-dist-ott859140.txt, subproblems/deg-dist/deg-dist-ott744584.txt, subproblems/deg-dist/deg-dist-ott533619.txt, subproblems/deg-dist/deg-dist-ott846399.txt, subproblems/deg-dist/deg-dist-ott267985.txt, subproblems/deg-dist/deg-dist-ott447954.txt, subproblems/deg-dist/deg-dist-ott407052.txt, subproblems/deg-dist/deg-dist-ott171155.txt, subproblems/deg-dist/deg-dist-ott190922.txt, subproblems/deg-dist/deg-dist-ott1039975.txt, subproblems/deg-dist/deg-dist-ott690445.txt, subproblems/deg-dist/deg-dist-ott635025.txt, subproblems/deg-dist/deg-dist-ott493735.txt, subproblems/deg-dist/deg-dist-ott759861.txt, subproblems/deg-dist/deg-dist-ott346841.txt, subproblems/deg-dist/deg-dist-ott816685.txt, subproblems/deg-dist/deg-dist-ott351784.txt, subproblems/deg-dist/deg-dist-ott190919.txt, subproblems/deg-dist/deg-dist-ott351791.txt, subproblems/deg-dist/deg-dist-ott238415.txt, subproblems/deg-dist/deg-dist-ott89718.txt, subproblems/deg-dist/deg-dist-ott316928.txt, subproblems/deg-dist/deg-dist-ott5553994.txt, subproblems/deg-dist/deg-dist-ott1011481.txt, subproblems/deg-dist/deg-dist-ott635024.txt, subproblems/deg-dist/deg-dist-ott221784.txt, subproblems/deg-dist/deg-dist-ott353069.txt, subproblems/deg-dist/deg-dist-ott76936.txt, subproblems/deg-dist/deg-dist-ott546388.txt, subproblems/deg-dist/deg-dist-ott824869.txt, subproblems/deg-dist/deg-dist-ott505793.txt, subproblems/deg-dist/deg-dist-ott10326.txt, subproblems/deg-dist/deg-dist-ott1039979.txt, subproblems/deg-dist/deg-dist-ott300977.txt, subproblems/deg-dist/deg-dist-ott164525.txt, subproblems/deg-dist/deg-dist-ott1018309.txt, subproblems/deg-dist/deg-dist-ott76926.txt, subproblems/deg-dist/deg-dist-ott876512.txt, subproblems/deg-dist/deg-dist-ott687498.txt, subproblems/deg-dist/deg-dist-ott1041148.txt, subproblems/deg-dist/deg-dist-ott867388.txt, subproblems/deg-dist/deg-dist-ott574724.txt, subproblems/deg-dist/deg-dist-ott705008.txt, subproblems/deg-dist/deg-dist-ott842479.txt, subproblems/deg-dist/deg-dist-ott687492.txt, subproblems/deg-dist/deg-dist-ott269234.txt
+    output: subproblems/.all_deg_dist_calculated.txt
+    jobid: 47
+    reason: Updated input files: subproblems/deg-dist/deg-dist-ott158193.txt, subproblems/deg-dist/deg-dist-ott190914.txt, subproblems/deg-dist/deg-dist-ott673514.txt, subproblems/deg-dist/deg-dist-ott813048.txt, subproblems/deg-dist/deg-dist-ott966433.txt, subproblems/deg-dist/deg-dist-ott221784.txt, subproblems/deg-dist/deg-dist-ott1039975.txt, subproblems/deg-dist/deg-dist-ott268705.txt, subproblems/deg-dist/deg-dist-ott1039976.txt, subproblems/deg-dist/deg-dist-ott113374.txt, subproblems/deg-dist/deg-dist-ott690445.txt, subproblems/deg-dist/deg-dist-ott407052.txt, subproblems/deg-dist/deg-dist-ott76926.txt, subproblems/deg-dist/deg-dist-ott269229.txt, subproblems/deg-dist/deg-dist-ott687498.txt, subproblems/deg-dist/deg-dist-ott876512.txt, subproblems/deg-dist/deg-dist-ott574724.txt, subproblems/deg-dist/deg-dist-ott859140.txt, subproblems/deg-dist/deg-dist-ott505793.txt, subproblems/deg-dist/deg-dist-ott744584.txt, subproblems/deg-dist/deg-dist-ott846399.txt, subproblems/deg-dist/deg-dist-ott289160.txt, subproblems/deg-dist/deg-dist-ott816685.txt, subproblems/deg-dist/deg-dist-ott10326.txt, subproblems/deg-dist/deg-dist-ott635024.txt, subproblems/deg-dist/deg-dist-ott267985.txt, subproblems/deg-dist/deg-dist-ott300977.txt, subproblems/deg-dist/deg-dist-ott113463.txt, subproblems/deg-dist/deg-dist-ott846882.txt, subproblems/deg-dist/deg-dist-ott846883.txt, subproblems/deg-dist/deg-dist-ott558425.txt, subproblems/deg-dist/deg-dist-ott238415.txt, subproblems/deg-dist/deg-dist-ott1018272.txt, subproblems/deg-dist/deg-dist-ott1018309.txt, subproblems/deg-dist/deg-dist-ott346841.txt, subproblems/deg-dist/deg-dist-ott164525.txt, subproblems/deg-dist/deg-dist-ott687488.txt, subproblems/deg-dist/deg-dist-ott111029.txt, subproblems/deg-dist/deg-dist-ott842479.txt, subproblems/deg-dist/deg-dist-ott353068.txt, subproblems/deg-dist/deg-dist-ott351791.txt, subproblems/deg-dist/deg-dist-ott447954.txt, subproblems/deg-dist/deg-dist-ott1041148.txt, subproblems/deg-dist/deg-dist-ott927278.txt, subproblems/deg-dist/deg-dist-ott6788.txt, subproblems/deg-dist/deg-dist-ott76936.txt, subproblems/deg-dist/deg-dist-ott635025.txt, subproblems/deg-dist/deg-dist-ott269234.txt, subproblems/deg-dist/deg-dist-ott546389.txt, subproblems/deg-dist/deg-dist-ott267980.txt, subproblems/deg-dist/deg-dist-ott190922.txt, subproblems/deg-dist/deg-dist-ott867388.txt, subproblems/deg-dist/deg-dist-ott546388.txt, subproblems/deg-dist/deg-dist-ott11533.txt, subproblems/deg-dist/deg-dist-ott7067906.txt, subproblems/deg-dist/deg-dist-ott171155.txt, subproblems/deg-dist/deg-dist-ott824869.txt, subproblems/deg-dist/deg-dist-ott1011481.txt, subproblems/deg-dist/deg-dist-ott951264.txt, subproblems/deg-dist/deg-dist-ott351784.txt, subproblems/deg-dist/deg-dist-ott867413.txt, subproblems/deg-dist/deg-dist-ott611442.txt, subproblems/deg-dist/deg-dist-ott533619.txt, subproblems/deg-dist/deg-dist-ott190919.txt, subproblems/deg-dist/deg-dist-ott353069.txt, subproblems/deg-dist/deg-dist-ott493735.txt, subproblems/deg-dist/deg-dist-ott5827928.txt, subproblems/deg-dist/deg-dist-ott267987.txt, subproblems/deg-dist/deg-dist-ott663915.txt, subproblems/deg-dist/deg-dist-ott316928.txt, subproblems/deg-dist/deg-dist-ott5553994.txt, subproblems/deg-dist/deg-dist-ott759861.txt, subproblems/deg-dist/deg-dist-ott1039979.txt, subproblems/deg-dist/deg-dist-ott687492.txt, subproblems/deg-dist/deg-dist-ott566103.txt, subproblems/deg-dist/deg-dist-ott401289.txt, subproblems/deg-dist/deg-dist-ott89718.txt, subproblems/deg-dist/deg-dist-ott705008.txt, subproblems/deg-dist/deg-dist-ott1066081.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:01 2026]
+localrule finish_normalize_tree_names:
+    input: exemplified_phylo/nonempty_trees.txt
+    output: exemplified_phylo/nonempty_normalized_names_trees.txt
+    jobid: 33
+    reason: Missing output files: exemplified_phylo/nonempty_normalized_names_trees.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:01 2026]
+localrule finish_combine_ott_logs:
+    input: cleaned_ott/cleaned_ott_1.json, cleaned_ott/cleaned_ott_pruned_nonflagged.json
+    output: cleaned_ott/cleaned_ott.json
+    jobid: 41
+    reason: Missing output files: cleaned_ott/cleaned_ott.json
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:01 2026]
+localrule unprune_taxa_ott_for_regraft:
+    input: bumped_ott/forwards.tsv, bumped_ott/synonyms.tsv, bumped_ott/taxonomy.tsv, bumped_ott/version.txt, exemplified_phylo/taxonomy.tre, config
+    output: exemplified_phylo/regraft_cleaned_ott.tre, exemplified_phylo/pruned_for_regraft_cleaned_ott.json
+    jobid: 23
+    reason: Missing output files: exemplified_phylo/regraft_cleaned_ott.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:01 2026]
+localrule finish_templates:
+    output: logs/templates/annotated_supertree_index.pt, logs/templates/assessments_index.pt, logs/templates/bumped_ott_index.pt, logs/templates/cleaned_ott_index.pt, logs/templates/cleaned_phylo_index.pt, logs/templates/exemplified_phylo_index.pt, logs/templates/grafted_solution_index.pt, logs/templates/head.pt, logs/templates/labelled_supertree_index.pt, logs/templates/phylo_input_index.pt, logs/templates/phylo_snapshot_index.pt, logs/templates/reversed_subproblems_index.pt, logs/templates/reversed_subproblem_solutions_index.pt, logs/templates/subott_dir_index.pt, logs/templates/subproblems_index.pt, logs/templates/subproblem_solutions_index.pt, logs/templates/top_index.pt
+    jobid: 36
+    reason: Missing output files: logs/templates/head.pt, logs/templates/reversed_subproblems_index.pt, logs/templates/labelled_supertree_index.pt, logs/templates/assessments_index.pt, logs/templates/reversed_subproblem_solutions_index.pt, logs/templates/subott_dir_index.pt, logs/templates/annotated_supertree_index.pt, logs/templates/top_index.pt, logs/templates/bumped_ott_index.pt, logs/templates/exemplified_phylo_index.pt, logs/templates/subproblem_solutions_index.pt, logs/templates/phylo_snapshot_index.pt, logs/templates/cleaned_phylo_index.pt, logs/templates/grafted_solution_index.pt, logs/templates/subproblems_index.pt, logs/templates/cleaned_ott_index.pt, logs/templates/phylo_input_index.pt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:01 2026]
+localrule unprune_taxa_pruned_tax_dd:
+    input: exemplified_phylo/taxonomy.tre
+    output: exemplified_phylo/pruned_taxonomy_degree_distribution.txt
+    jobid: 30
+    reason: Missing output files: exemplified_phylo/pruned_taxonomy_degree_distribution.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:01 2026]
+localrule graft_graft_solutions:
+    input: subproblem_solutions/ott6788.tre, subproblem_solutions/ott289160.tre, subproblem_solutions/ott401289.tre, subproblem_solutions/ott813048.tre, subproblem_solutions/ott663915.tre, subproblem_solutions/ott5827928.tre, subproblem_solutions/ott1039976.tre, subproblem_solutions/ott846883.tre, subproblem_solutions/ott267987.tre, subproblem_solutions/ott867413.tre, subproblem_solutions/ott927278.tre, subproblem_solutions/ott269229.tre, subproblem_solutions/ott268705.tre, subproblem_solutions/ott353068.tre, subproblem_solutions/ott190914.tre, subproblem_solutions/ott673514.tre, subproblem_solutions/ott546389.tre, subproblem_solutions/ott11533.tre, subproblem_solutions/ott113463.tre, subproblem_solutions/ott1018272.tre, subproblem_solutions/ott267980.tre, subproblem_solutions/ott566103.tre, subproblem_solutions/ott158193.tre, subproblem_solutions/ott846882.tre, subproblem_solutions/ott611442.tre, subproblem_solutions/ott7067906.tre, subproblem_solutions/ott111029.tre, subproblem_solutions/ott966433.tre, subproblem_solutions/ott1066081.tre, subproblem_solutions/ott687488.tre, subproblem_solutions/ott113374.tre, subproblem_solutions/ott558425.tre, subproblem_solutions/ott951264.tre, subproblem_solutions/ott859140.tre, subproblem_solutions/ott744584.tre, subproblem_solutions/ott533619.tre, subproblem_solutions/ott846399.tre, subproblem_solutions/ott267985.tre, subproblem_solutions/ott447954.tre, subproblem_solutions/ott407052.tre, subproblem_solutions/ott171155.tre, subproblem_solutions/ott190922.tre, subproblem_solutions/ott1039975.tre, subproblem_solutions/ott690445.tre, subproblem_solutions/ott635025.tre, subproblem_solutions/ott493735.tre, subproblem_solutions/ott759861.tre, subproblem_solutions/ott346841.tre, subproblem_solutions/ott816685.tre, subproblem_solutions/ott351784.tre, subproblem_solutions/ott190919.tre, subproblem_solutions/ott351791.tre, subproblem_solutions/ott238415.tre, subproblem_solutions/ott89718.tre, subproblem_solutions/ott316928.tre, subproblem_solutions/ott5553994.tre, subproblem_solutions/ott1011481.tre, subproblem_solutions/ott635024.tre, subproblem_solutions/ott221784.tre, subproblem_solutions/ott353069.tre, subproblem_solutions/ott76936.tre, subproblem_solutions/ott546388.tre, subproblem_solutions/ott824869.tre, subproblem_solutions/ott505793.tre, subproblem_solutions/ott10326.tre, subproblem_solutions/ott1039979.tre, subproblem_solutions/ott300977.tre, subproblem_solutions/ott164525.tre, subproblem_solutions/ott1018309.tre, subproblem_solutions/ott76926.tre, subproblem_solutions/ott876512.tre, subproblem_solutions/ott687498.tre, subproblem_solutions/ott1041148.tre, subproblem_solutions/ott867388.tre, subproblem_solutions/ott574724.tre, subproblem_solutions/ott705008.tre, subproblem_solutions/ott842479.tre, subproblem_solutions/ott687492.tre, subproblem_solutions/ott269234.tre
+    output: grafted_solution/grafted_solution.tre
+    jobid: 4
+    reason: Missing output files: grafted_solution/grafted_solution.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 41 (Rule: finish_combine_ott_logs)
+1 of 27 steps (4%) done
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 30 (Rule: unprune_taxa_pruned_tax_dd)
+2 of 27 steps (7%) done
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 23 (Rule: unprune_taxa_ott_for_regraft)
+3 of 27 steps (11%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:03 2026]
+localrule finish_tax_deg_dist:
+    input: exemplified_phylo/regraft_cleaned_ott.tre
+    output: assessments/taxonomy_degree_distribution.txt
+    jobid: 38
+    reason: Missing output files: assessments/taxonomy_degree_distribution.txt; Input files updated by another job: exemplified_phylo/regraft_cleaned_ott.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 36 (Rule: finish_templates)
+4 of 27 steps (15%) done
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 33 (Rule: finish_normalize_tree_names)
+5 of 27 steps (19%) done
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 47 (Rule: subproblems_deg_dist_force_all_subr_dd)
+6 of 27 steps (22%) done
+[Wed Dec  9 14:07:03 2026]
+Finished jobid: 4 (Rule: graft_graft_solutions)
+7 of 27 steps (26%) done
+Select jobs to execute...
+Execute 2 jobs...
+[Wed Dec  9 14:07:03 2026]
+localrule unprune_taxa_full_labelled_tree:
+    input: config, otc-config, grafted_solution/grafted_solution.tre, exemplified_phylo/regraft_cleaned_ott.tre, exemplified_phylo/incertae_sedis.txt
+    output: labelled_supertree/labelled_supertree.tre, labelled_supertree/broken_taxa.json, labelled_supertree/input_output_stats.json
+    jobid: 22
+    reason: Missing output files: labelled_supertree/labelled_supertree.tre; Input files updated by another job: exemplified_phylo/regraft_cleaned_ott.tre, grafted_solution/grafted_solution.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:03 2026]
+localrule graft_relabel_grafted:
+    input: config, otc-config, grafted_solution/grafted_solution.tre
+    output: grafted_solution/grafted_solution_ottnames.tre
+    jobid: 1
+    reason: Missing output files: grafted_solution/grafted_solution_ottnames.tre; Input files updated by another job: grafted_solution/grafted_solution.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:05 2026]
+Finished jobid: 38 (Rule: finish_tax_deg_dist)
+8 of 27 steps (30%) done
+[Wed Dec  9 14:07:05 2026]
+Finished jobid: 22 (Rule: unprune_taxa_full_labelled_tree)
+9 of 27 steps (33%) done
+Select jobs to execute...
+Execute 6 jobs...
+[Wed Dec  9 14:07:05 2026]
+localrule unprune_taxa_relabel_full_tree:
+    input: bumped_ott/forwards.tsv, bumped_ott/synonyms.tsv, bumped_ott/taxonomy.tsv, bumped_ott/version.txt, labelled_supertree/labelled_supertree.tre
+    output: labelled_supertree/labelled_supertree_ottnames.tre
+    jobid: 26
+    reason: Missing output files: labelled_supertree/labelled_supertree_ottnames.tre; Input files updated by another job: labelled_supertree/labelled_supertree.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:05 2026]
+localrule finish_assess_lost_taxa:
+    input: exemplified_phylo/regraft_cleaned_ott.tre, labelled_supertree/labelled_supertree.tre
+    output: assessments/lost_taxa.txt
+    jobid: 40
+    reason: Missing output files: assessments/lost_taxa.txt; Input files updated by another job: exemplified_phylo/regraft_cleaned_ott.tre, labelled_supertree/labelled_supertree.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:05 2026]
+localrule unprune_taxa_full_deg_dist:
+    input: labelled_supertree/labelled_supertree.tre
+    output: labelled_supertree/labelled_supertree_out_degree_distribution.txt
+    jobid: 25
+    reason: Missing output files: labelled_supertree/labelled_supertree_out_degree_distribution.txt; Input files updated by another job: labelled_supertree/labelled_supertree.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:05 2026]
+localrule finish_annotate_1:
+    input: exemplified_phylo/nonempty_normalized_names_trees.txt, subproblems/dumped_subproblem_ids.txt, labelled_supertree/labelled_supertree.tre
+    output: annotated_supertree/annotations1.json
+    jobid: 32
+    reason: Missing output files: annotated_supertree/annotations1.json; Input files updated by another job: labelled_supertree/labelled_supertree.tre, exemplified_phylo/nonempty_normalized_names_trees.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:05 2026]
+localrule unprune_taxa_remove_monotypic:
+    input: bumped_ott/forwards.tsv, bumped_ott/synonyms.tsv, bumped_ott/taxonomy.tsv, bumped_ott/version.txt, labelled_supertree/labelled_supertree.tre
+    output: labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre
+    jobid: 28
+    reason: Missing output files: labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre; Input files updated by another job: labelled_supertree/labelled_supertree.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:05 2026]
+localrule finish_supertree_deg_dist:
+    input: labelled_supertree/labelled_supertree.tre
+    output: assessments/supertree_degree_distribution.txt
+    jobid: 39
+    reason: Missing output files: assessments/supertree_degree_distribution.txt; Input files updated by another job: labelled_supertree/labelled_supertree.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:07 2026]
+Finished jobid: 32 (Rule: finish_annotate_1)
+10 of 27 steps (37%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:07 2026]
+localrule finish_annotate_2:
+    input: exemplified_phylo/pruned_taxonomy_degree_distribution.txt, annotated_supertree/annotations1.json
+    output: annotated_supertree/annotations2.json
+    jobid: 34
+    reason: Missing output files: annotated_supertree/annotations2.json; Input files updated by another job: exemplified_phylo/pruned_taxonomy_degree_distribution.txt, annotated_supertree/annotations1.json
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:07 2026]
+Finished jobid: 40 (Rule: finish_assess_lost_taxa)
+11 of 27 steps (41%) done
+[Wed Dec  9 14:07:07 2026]
+Finished jobid: 25 (Rule: unprune_taxa_full_deg_dist)
+12 of 27 steps (44%) done
+[Wed Dec  9 14:07:07 2026]
+Finished jobid: 39 (Rule: finish_supertree_deg_dist)
+13 of 27 steps (48%) done
+[Wed Dec  9 14:07:07 2026]
+Finished jobid: 28 (Rule: unprune_taxa_remove_monotypic)
+14 of 27 steps (52%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:07 2026]
+localrule unprune_taxa_simplify_sans_monotypic_labels:
+    input: labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre
+    output: labelled_supertree/labelled_supertree_simplified_ottnames_without_monotypic.tre, labelled_supertree/simplified_ottnames_without_monotypic.log
+    jobid: 29
+    reason: Missing output files: labelled_supertree/labelled_supertree_simplified_ottnames_without_monotypic.tre; Input files updated by another job: labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:07 2026]
+Finished jobid: 26 (Rule: unprune_taxa_relabel_full_tree)
+15 of 27 steps (56%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:07 2026]
+localrule unprune_taxa_simplify_full_tree_labels:
+    input: labelled_supertree/labelled_supertree_ottnames.tre
+    output: labelled_supertree/labelled_supertree_simplified_ottnames.tre, labelled_supertree/simplified_ottnames.log
+    jobid: 27
+    reason: Missing output files: labelled_supertree/labelled_supertree_simplified_ottnames.tre; Input files updated by another job: labelled_supertree/labelled_supertree_ottnames.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:09 2026]
+Finished jobid: 29 (Rule: unprune_taxa_simplify_sans_monotypic_labels)
+16 of 27 steps (59%) done
+[Wed Dec  9 14:07:09 2026]
+Finished jobid: 27 (Rule: unprune_taxa_simplify_full_tree_labels)
+17 of 27 steps (63%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:09 2026]
+localrule finish_create_indented_tip_count:
+    input: labelled_supertree/labelled_supertree_simplified_ottnames.tre
+    output: labelled_supertree/labelled-tree-tip-count-indented-table.txt
+    jobid: 44
+    reason: Missing output files: labelled_supertree/labelled-tree-tip-count-indented-table.txt; Input files updated by another job: labelled_supertree/labelled_supertree_simplified_ottnames.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:10 2026]
+Finished jobid: 1 (Rule: graft_relabel_grafted)
+18 of 27 steps (67%) done
+[Wed Dec  9 14:07:10 2026]
+Finished jobid: 44 (Rule: finish_create_indented_tip_count)
+19 of 27 steps (70%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:10 2026]
+localrule finish_calc_tips_for_ott_internals:
+    input: labelled_supertree/labelled-tree-tip-count-indented-table.txt
+    output: labelled_supertree/num_tips_for_ott_internals_in_labelled_tree.json
+    jobid: 43
+    reason: Missing output files: labelled_supertree/num_tips_for_ott_internals_in_labelled_tree.json; Input files updated by another job: labelled_supertree/labelled-tree-tip-count-indented-table.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:12 2026]
+Finished jobid: 43 (Rule: finish_calc_tips_for_ott_internals)
+20 of 27 steps (74%) done
+[Wed Dec  9 14:07:12 2026]
+Finished jobid: 34 (Rule: finish_annotate_2)
+21 of 27 steps (78%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:12 2026]
+localrule finish_annotate:
+    input: annotated_supertree/annotations1.json, annotated_supertree/annotations2.json
+    output: annotated_supertree/annotations.json
+    jobid: 31
+    reason: Missing output files: annotated_supertree/annotations.json; Input files updated by another job: annotated_supertree/annotations1.json, annotated_supertree/annotations2.json
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:14 2026]
+Finished jobid: 31 (Rule: finish_annotate)
+22 of 27 steps (81%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:14 2026]
+localrule finish_assess:
+    input: annotated_supertree/annotations.json, assessments/taxonomy_degree_distribution.txt, assessments/supertree_degree_distribution.txt, assessments/lost_taxa.txt, exemplified_phylo/regraft_cleaned_ott.tre, cleaned_ott/cleaned_ott.json
+    output: assessments/summary.json
+    jobid: 37
+    reason: Missing output files: assessments/summary.json; Input files updated by another job: cleaned_ott/cleaned_ott.json, exemplified_phylo/regraft_cleaned_ott.tre, annotated_supertree/annotations.json, assessments/taxonomy_degree_distribution.txt, assessments/lost_taxa.txt, assessments/supertree_degree_distribution.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:15 2026]
+Finished jobid: 37 (Rule: finish_assess)
+23 of 27 steps (85%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:15 2026]
+localrule finish_html:
+    input: logs/templates/annotated_supertree_index.pt, logs/templates/assessments_index.pt, logs/templates/bumped_ott_index.pt, logs/templates/cleaned_ott_index.pt, logs/templates/cleaned_phylo_index.pt, logs/templates/exemplified_phylo_index.pt, logs/templates/grafted_solution_index.pt, logs/templates/head.pt, logs/templates/labelled_supertree_index.pt, logs/templates/phylo_input_index.pt, logs/templates/phylo_snapshot_index.pt, logs/templates/reversed_subproblems_index.pt, logs/templates/reversed_subproblem_solutions_index.pt, logs/templates/subott_dir_index.pt, logs/templates/subproblems_index.pt, logs/templates/subproblem_solutions_index.pt, logs/templates/top_index.pt, assessments/summary.json, subproblems/contesting_trees.json, subproblems/dumped_subproblem_ids.txt, labelled_supertree/num_tips_for_ott_internals_in_labelled_tree.json
+    output: index.html, subproblems/index.json
+    jobid: 35
+    reason: Missing output files: subproblems/index.json, index.html; Input files updated by another job: logs/templates/head.pt, logs/templates/reversed_subproblem_solutions_index.pt, logs/templates/subott_dir_index.pt, logs/templates/annotated_supertree_index.pt, logs/templates/bumped_ott_index.pt, logs/templates/exemplified_phylo_index.pt, assessments/summary.json, logs/templates/subproblem_solutions_index.pt, logs/templates/subproblems_index.pt, logs/templates/grafted_solution_index.pt, logs/templates/reversed_subproblems_index.pt, labelled_supertree/num_tips_for_ott_internals_in_labelled_tree.json, logs/templates/labelled_supertree_index.pt, logs/templates/assessments_index.pt, logs/templates/top_index.pt, logs/templates/phylo_snapshot_index.pt, logs/templates/cleaned_phylo_index.pt, logs/templates/cleaned_ott_index.pt, logs/templates/phylo_input_index.pt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:24 2026]
+Finished jobid: 35 (Rule: finish_html)
+24 of 27 steps (89%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:24 2026]
+localrule finish_summarize_subpr_size:
+    input: subproblems/index.json, subproblems/.all_deg_dist_calculated.txt, labelled_supertree/num_tips_for_ott_internals_in_labelled_tree.json, subproblems/.all_deg_dist_calculated.txt, subproblems/deg-dist
+    output: subproblems/subproblem_size_summary.json
+    jobid: 46
+    reason: Missing output files: subproblems/subproblem_size_summary.json; Input files updated by another job: subproblems/.all_deg_dist_calculated.txt, subproblems/index.json, labelled_supertree/num_tips_for_ott_internals_in_labelled_tree.json
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:26 2026]
+Finished jobid: 46 (Rule: finish_summarize_subpr_size)
+25 of 27 steps (93%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:26 2026]
+localrule finish_format_subpr_size_as_table:
+    input: subproblems/subproblem_size_summary.json
+    output: subproblems/subproblem_size_summary_table.tsv
+    jobid: 45
+    reason: Missing output files: subproblems/subproblem_size_summary_table.tsv; Input files updated by another job: subproblems/subproblem_size_summary.json
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:28 2026]
+Finished jobid: 45 (Rule: finish_format_subpr_size_as_table)
+26 of 27 steps (96%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:28 2026]
+localrule postsolve:
+    input: grafted_solution/grafted_solution_ottnames.tre, labelled_supertree/labelled_supertree.tre, labelled_supertree/labelled_supertree_out_degree_distribution.txt, labelled_supertree/labelled_supertree_ottnames.tre, labelled_supertree/labelled_supertree_simplified_ottnames.tre, labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre, labelled_supertree/labelled_supertree_simplified_ottnames_without_monotypic.tre, exemplified_phylo/pruned_taxonomy_degree_distribution.txt, annotated_supertree/annotations.json, index.html, subproblems/subproblem_size_summary_table.tsv
+    jobid: 0
+    reason: Input files updated by another job: index.html, labelled_supertree/labelled_supertree_simplified_ottnames_without_monotypic.tre, labelled_supertree/labelled_supertree_ottnames.tre, labelled_supertree/labelled_supertree_out_degree_distribution.txt, labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre, annotated_supertree/annotations.json, exemplified_phylo/pruned_taxonomy_degree_distribution.txt, grafted_solution/grafted_solution_ottnames.tre, labelled_supertree/labelled_supertree_simplified_ottnames.tre, labelled_supertree/labelled_supertree.tre, subproblems/subproblem_size_summary_table.tsv
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:28 2026]
+Finished jobid: 0 (Rule: postsolve)
+27 of 27 steps (100%) done
+Complete log(s): /home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/.snakemake/log/2026-12-09T140701.748894.snakemake.log

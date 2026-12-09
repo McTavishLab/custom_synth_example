@@ -1,0 +1,37 @@
+{
+"became_trivial": {
+"edges": [
+"edge5",
+"edge6"
+],
+"nodes": [
+"node6",
+"node7"
+]
+},
+"outgroup": {
+"edges": [
+"edge3",
+"edge14"
+],
+"nodes": [
+"node15"
+]
+},
+"replaced_by_arbitrary_node": {
+"edges": [
+"edge8"
+],
+"nodes": [
+"node9"
+]
+},
+"unmapped_otu": {
+"edges": [
+"edge9"
+],
+"nodes": [
+"node10"
+]
+}
+}

@@ -1,0 +1,29 @@
+{
+"became_trivial": {
+"edges": [
+"edge24"
+],
+"nodes": [
+"node25"
+]
+},
+"mapped_to_taxon_containing_other_mapped_tips": {
+"edges": [
+"edge30"
+],
+"nodes": [
+"node31"
+]
+},
+"outgroup": {
+"edges": [
+"edge1",
+"edge42"
+],
+"nodes": [
+"node45",
+"node44",
+"node43"
+]
+}
+}

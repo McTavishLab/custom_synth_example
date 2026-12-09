@@ -1,0 +1,111 @@
+{
+ "date_completed": "2026-12-09 14:07:07",
+ "filtered_flags": "barren,environmental,hidden,hybrid,inconsistent,major_rank_conflict,major_rank_conflict_inherited,merged,not_otu,viral,was_container",
+ "generated_by": [
+  {
+   "git_sha": "unknown",
+   "invocation": "cmd",
+   "name": "propinquity",
+   "url": "https://github.com/OpenTreeOfLife/propinquity",
+   "version": "2.0.dev1"
+  },
+  {
+   "git_sha": "unknown",
+   "invocation": "N/A",
+   "name": "peyotl",
+   "url": "https://opentreeoflife.github.io/peyotl",
+   "version": "1.0.2dev"
+  },
+  {
+   "git_sha": "7155ce4a61fedb3c0f4118b9eeaba8723b2c2acd",
+   "invocation": "N/A",
+   "name": "otcetera",
+   "url": "https://github.com/OpenTreeOfLife/otcetera",
+   "version": "0.0.01-dev"
+  }
+ ],
+ "num_leaves_in_exemplified_taxonomy": 1089,
+ "num_source_studies": 14,
+ "num_source_trees": 15,
+ "root_taxon_name": "Chiroptera",
+ "source_id_map": {
+  "ot_1409@Tr87541": {
+   "git_sha": "",
+   "study_id": "ot_1409",
+   "tree_id": "Tr87541"
+  },
+  "ot_1990@tree1": {
+   "git_sha": "",
+   "study_id": "ot_1990",
+   "tree_id": "tree1"
+  },
+  "ot_2247@tree1": {
+   "git_sha": "",
+   "study_id": "ot_2247",
+   "tree_id": "tree1"
+  },
+  "ot_2250@tree1": {
+   "git_sha": "",
+   "study_id": "ot_2250",
+   "tree_id": "tree1"
+  },
+  "ot_2251@tree3": {
+   "git_sha": "",
+   "study_id": "ot_2251",
+   "tree_id": "tree3"
+  },
+  "ot_2252@tree1": {
+   "git_sha": "",
+   "study_id": "ot_2252",
+   "tree_id": "tree1"
+  },
+  "ot_254@Tr87680": {
+   "git_sha": "",
+   "study_id": "ot_254",
+   "tree_id": "Tr87680"
+  },
+  "ot_3304@tree1": {
+   "git_sha": "",
+   "study_id": "ot_3304",
+   "tree_id": "tree1"
+  },
+  "ot_3304@tree2": {
+   "git_sha": "",
+   "study_id": "ot_3304",
+   "tree_id": "tree2"
+  },
+  "ot_3305@tree3": {
+   "git_sha": "",
+   "study_id": "ot_3305",
+   "tree_id": "tree3"
+  },
+  "ot_3307@tree2": {
+   "git_sha": "",
+   "study_id": "ot_3307",
+   "tree_id": "tree2"
+  },
+  "ot_3372@tree1": {
+   "git_sha": "",
+   "study_id": "ot_3372",
+   "tree_id": "tree1"
+  },
+  "pg_1634@tree3303": {
+   "git_sha": "",
+   "study_id": "pg_1634",
+   "tree_id": "tree3303"
+  },
+  "pg_167@tree1387": {
+   "git_sha": "",
+   "study_id": "pg_167",
+   "tree_id": "tree1387"
+  },
+  "pg_2401@tree6387": {
+   "git_sha": "",
+   "study_id": "pg_2401",
+   "tree_id": "tree6387"
+  }
+ },
+ "synth_id": "snacktavish_bats_574724_tmp9osx7q47",
+ "taxonomy_version": "3.7draft4",
+ "tree_id": "snacktavish_bats_574724_tmp9osx7q47"
+}

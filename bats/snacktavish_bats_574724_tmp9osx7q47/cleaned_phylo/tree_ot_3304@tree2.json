@@ -1,0 +1,76 @@
+{
+"became_trivial": {
+"edges": [
+"edge161",
+"edge265",
+"edge239",
+"edge165",
+"edge163",
+"edge227",
+"edge151",
+"edge144",
+"edge310"
+],
+"nodes": [
+"node267",
+"node153",
+"node165",
+"node312",
+"node241",
+"node146",
+"node229",
+"node163",
+"node167"
+]
+},
+"outgroup": {
+"edges": [
+"edge110",
+"edge115",
+"edge109",
+"edge111",
+"edge114",
+"edge117",
+"edge124",
+"edge116"
+],
+"nodes": [
+"node119",
+"node121",
+"node120",
+"node115",
+"node124",
+"node113",
+"node117",
+"node122",
+"node125",
+"node123",
+"node114",
+"node111"
+]
+},
+"unmapped_otu": {
+"edges": [
+"edge153",
+"edge164",
+"edge229",
+"edge162",
+"edge266",
+"edge145",
+"edge312",
+"edge166",
+"edge241"
+],
+"nodes": [
+"node231",
+"node147",
+"node155",
+"node268",
+"node243",
+"node168",
+"node164",
+"node166",
+"node314"
+]
+}
+}

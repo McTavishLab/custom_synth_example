@@ -1,0 +1,4 @@
+Out-degree	Count
+0	69
+2	64
+3	2

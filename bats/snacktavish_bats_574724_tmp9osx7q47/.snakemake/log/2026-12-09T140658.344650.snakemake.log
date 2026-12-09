@@ -1,0 +1,51 @@
+Assuming unrestricted shared filesystem usage.
+None
+host: otree2
+Building DAG of jobs...
+Updating checkpoint dependencies.
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job                                              count
+---------------------------------------------  -------
+calcdd                                               1
+subproblems_deg_dist_concat_rev_soln_deg_dist        1
+subproblems_deg_dist_concat_soln_deg_dist            1
+total                                                3
+
+Select jobs to execute...
+Failed to solve scheduling problem with ILP solver, falling back to greedy scheduler. You likely have to fix your ILP solver installation. Error message: Pulp: cannot execute cbc cwd: /home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47
+Execute 2 jobs...
+[Wed Dec  9 14:06:58 2026]
+localrule subproblems_deg_dist_concat_soln_deg_dist:
+    input: subproblem_solutions/deg-dist-ott6788.txt, subproblem_solutions/deg-dist-ott289160.txt, subproblem_solutions/deg-dist-ott401289.txt, subproblem_solutions/deg-dist-ott813048.txt, subproblem_solutions/deg-dist-ott663915.txt, subproblem_solutions/deg-dist-ott5827928.txt, subproblem_solutions/deg-dist-ott1039976.txt, subproblem_solutions/deg-dist-ott846883.txt, subproblem_solutions/deg-dist-ott267987.txt, subproblem_solutions/deg-dist-ott867413.txt, subproblem_solutions/deg-dist-ott927278.txt, subproblem_solutions/deg-dist-ott269229.txt, subproblem_solutions/deg-dist-ott268705.txt, subproblem_solutions/deg-dist-ott353068.txt, subproblem_solutions/deg-dist-ott190914.txt, subproblem_solutions/deg-dist-ott673514.txt, subproblem_solutions/deg-dist-ott546389.txt, subproblem_solutions/deg-dist-ott11533.txt, subproblem_solutions/deg-dist-ott113463.txt, subproblem_solutions/deg-dist-ott1018272.txt, subproblem_solutions/deg-dist-ott267980.txt, subproblem_solutions/deg-dist-ott566103.txt, subproblem_solutions/deg-dist-ott158193.txt, subproblem_solutions/deg-dist-ott846882.txt, subproblem_solutions/deg-dist-ott611442.txt, subproblem_solutions/deg-dist-ott7067906.txt, subproblem_solutions/deg-dist-ott111029.txt, subproblem_solutions/deg-dist-ott966433.txt, subproblem_solutions/deg-dist-ott1066081.txt, subproblem_solutions/deg-dist-ott687488.txt, subproblem_solutions/deg-dist-ott113374.txt, subproblem_solutions/deg-dist-ott558425.txt, subproblem_solutions/deg-dist-ott951264.txt, subproblem_solutions/deg-dist-ott859140.txt, subproblem_solutions/deg-dist-ott744584.txt, subproblem_solutions/deg-dist-ott533619.txt, subproblem_solutions/deg-dist-ott846399.txt, subproblem_solutions/deg-dist-ott267985.txt, subproblem_solutions/deg-dist-ott447954.txt, subproblem_solutions/deg-dist-ott407052.txt, subproblem_solutions/deg-dist-ott171155.txt, subproblem_solutions/deg-dist-ott190922.txt, subproblem_solutions/deg-dist-ott1039975.txt, subproblem_solutions/deg-dist-ott690445.txt, subproblem_solutions/deg-dist-ott635025.txt, subproblem_solutions/deg-dist-ott493735.txt, subproblem_solutions/deg-dist-ott759861.txt, subproblem_solutions/deg-dist-ott346841.txt, subproblem_solutions/deg-dist-ott816685.txt, subproblem_solutions/deg-dist-ott351784.txt, subproblem_solutions/deg-dist-ott190919.txt, subproblem_solutions/deg-dist-ott351791.txt, subproblem_solutions/deg-dist-ott238415.txt, subproblem_solutions/deg-dist-ott89718.txt, subproblem_solutions/deg-dist-ott316928.txt, subproblem_solutions/deg-dist-ott5553994.txt, subproblem_solutions/deg-dist-ott1011481.txt, subproblem_solutions/deg-dist-ott635024.txt, subproblem_solutions/deg-dist-ott221784.txt, subproblem_solutions/deg-dist-ott353069.txt, subproblem_solutions/deg-dist-ott76936.txt, subproblem_solutions/deg-dist-ott546388.txt, subproblem_solutions/deg-dist-ott824869.txt, subproblem_solutions/deg-dist-ott505793.txt, subproblem_solutions/deg-dist-ott10326.txt, subproblem_solutions/deg-dist-ott1039979.txt, subproblem_solutions/deg-dist-ott300977.txt, subproblem_solutions/deg-dist-ott164525.txt, subproblem_solutions/deg-dist-ott1018309.txt, subproblem_solutions/deg-dist-ott76926.txt, subproblem_solutions/deg-dist-ott876512.txt, subproblem_solutions/deg-dist-ott687498.txt, subproblem_solutions/deg-dist-ott1041148.txt, subproblem_solutions/deg-dist-ott867388.txt, subproblem_solutions/deg-dist-ott574724.txt, subproblem_solutions/deg-dist-ott705008.txt, subproblem_solutions/deg-dist-ott842479.txt, subproblem_solutions/deg-dist-ott687492.txt, subproblem_solutions/deg-dist-ott269234.txt
+    output: subproblem_solutions/solution-degree-distributions.txt
+    jobid: 1
+    reason: Missing output files: subproblem_solutions/solution-degree-distributions.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:58 2026]
+localrule subproblems_deg_dist_concat_rev_soln_deg_dist:
+    input: reversed_subproblem_solutions/deg-dist-ott6788.txt, reversed_subproblem_solutions/deg-dist-ott289160.txt, reversed_subproblem_solutions/deg-dist-ott401289.txt, reversed_subproblem_solutions/deg-dist-ott813048.txt, reversed_subproblem_solutions/deg-dist-ott663915.txt, reversed_subproblem_solutions/deg-dist-ott5827928.txt, reversed_subproblem_solutions/deg-dist-ott1039976.txt, reversed_subproblem_solutions/deg-dist-ott846883.txt, reversed_subproblem_solutions/deg-dist-ott267987.txt, reversed_subproblem_solutions/deg-dist-ott867413.txt, reversed_subproblem_solutions/deg-dist-ott927278.txt, reversed_subproblem_solutions/deg-dist-ott269229.txt, reversed_subproblem_solutions/deg-dist-ott268705.txt, reversed_subproblem_solutions/deg-dist-ott353068.txt, reversed_subproblem_solutions/deg-dist-ott190914.txt, reversed_subproblem_solutions/deg-dist-ott673514.txt, reversed_subproblem_solutions/deg-dist-ott546389.txt, reversed_subproblem_solutions/deg-dist-ott11533.txt, reversed_subproblem_solutions/deg-dist-ott113463.txt, reversed_subproblem_solutions/deg-dist-ott1018272.txt, reversed_subproblem_solutions/deg-dist-ott267980.txt, reversed_subproblem_solutions/deg-dist-ott566103.txt, reversed_subproblem_solutions/deg-dist-ott158193.txt, reversed_subproblem_solutions/deg-dist-ott846882.txt, reversed_subproblem_solutions/deg-dist-ott611442.txt, reversed_subproblem_solutions/deg-dist-ott7067906.txt, reversed_subproblem_solutions/deg-dist-ott111029.txt, reversed_subproblem_solutions/deg-dist-ott966433.txt, reversed_subproblem_solutions/deg-dist-ott1066081.txt, reversed_subproblem_solutions/deg-dist-ott687488.txt, reversed_subproblem_solutions/deg-dist-ott113374.txt, reversed_subproblem_solutions/deg-dist-ott558425.txt, reversed_subproblem_solutions/deg-dist-ott951264.txt, reversed_subproblem_solutions/deg-dist-ott859140.txt, reversed_subproblem_solutions/deg-dist-ott744584.txt, reversed_subproblem_solutions/deg-dist-ott533619.txt, reversed_subproblem_solutions/deg-dist-ott846399.txt, reversed_subproblem_solutions/deg-dist-ott267985.txt, reversed_subproblem_solutions/deg-dist-ott447954.txt, reversed_subproblem_solutions/deg-dist-ott407052.txt, reversed_subproblem_solutions/deg-dist-ott171155.txt, reversed_subproblem_solutions/deg-dist-ott190922.txt, reversed_subproblem_solutions/deg-dist-ott1039975.txt, reversed_subproblem_solutions/deg-dist-ott690445.txt, reversed_subproblem_solutions/deg-dist-ott635025.txt, reversed_subproblem_solutions/deg-dist-ott493735.txt, reversed_subproblem_solutions/deg-dist-ott759861.txt, reversed_subproblem_solutions/deg-dist-ott346841.txt, reversed_subproblem_solutions/deg-dist-ott816685.txt, reversed_subproblem_solutions/deg-dist-ott351784.txt, reversed_subproblem_solutions/deg-dist-ott190919.txt, reversed_subproblem_solutions/deg-dist-ott351791.txt, reversed_subproblem_solutions/deg-dist-ott238415.txt, reversed_subproblem_solutions/deg-dist-ott89718.txt, reversed_subproblem_solutions/deg-dist-ott316928.txt, reversed_subproblem_solutions/deg-dist-ott5553994.txt, reversed_subproblem_solutions/deg-dist-ott1011481.txt, reversed_subproblem_solutions/deg-dist-ott635024.txt, reversed_subproblem_solutions/deg-dist-ott221784.txt, reversed_subproblem_solutions/deg-dist-ott353069.txt, reversed_subproblem_solutions/deg-dist-ott76936.txt, reversed_subproblem_solutions/deg-dist-ott546388.txt, reversed_subproblem_solutions/deg-dist-ott824869.txt, reversed_subproblem_solutions/deg-dist-ott505793.txt, reversed_subproblem_solutions/deg-dist-ott10326.txt, reversed_subproblem_solutions/deg-dist-ott1039979.txt, reversed_subproblem_solutions/deg-dist-ott300977.txt, reversed_subproblem_solutions/deg-dist-ott164525.txt, reversed_subproblem_solutions/deg-dist-ott1018309.txt, reversed_subproblem_solutions/deg-dist-ott76926.txt, reversed_subproblem_solutions/deg-dist-ott876512.txt, reversed_subproblem_solutions/deg-dist-ott687498.txt, reversed_subproblem_solutions/deg-dist-ott1041148.txt, reversed_subproblem_solutions/deg-dist-ott867388.txt, reversed_subproblem_solutions/deg-dist-ott574724.txt, reversed_subproblem_solutions/deg-dist-ott705008.txt, reversed_subproblem_solutions/deg-dist-ott842479.txt, reversed_subproblem_solutions/deg-dist-ott687492.txt, reversed_subproblem_solutions/deg-dist-ott269234.txt
+    output: reversed_subproblem_solutions/solution-degree-distributions.txt
+    jobid: 101
+    reason: Missing output files: reversed_subproblem_solutions/solution-degree-distributions.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:00 2026]
+Finished jobid: 1 (Rule: subproblems_deg_dist_concat_soln_deg_dist)
+1 of 3 steps (33%) done
+[Wed Dec  9 14:07:00 2026]
+Finished jobid: 101 (Rule: subproblems_deg_dist_concat_rev_soln_deg_dist)
+2 of 3 steps (67%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:07:00 2026]
+localrule calcdd:
+    input: subproblem_solutions/solution-degree-distributions.txt, reversed_subproblem_solutions/solution-degree-distributions.txt
+    jobid: 0
+    reason: Input files updated by another job: subproblem_solutions/solution-degree-distributions.txt, reversed_subproblem_solutions/solution-degree-distributions.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:07:00 2026]
+Finished jobid: 0 (Rule: calcdd)
+3 of 3 steps (100%) done
+Complete log(s): /home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/.snakemake/log/2026-12-09T140658.344650.snakemake.log

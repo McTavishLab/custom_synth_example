@@ -1,0 +1,1013 @@
+<html>
+<head>
+<link rel="stylesheet" href="https://opentreeoflife.github.io/css/main.css">
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+</style>
+
+    <div></div>
+</head>
+<body>
+    <div>
+<p>Propinquity output documentation. The top-level docs are <a href="../index.html">here</a>.</p>
+<p>The <em>exemplified_phylo</em> directory holds the results of the last step
+of the input preprocessing for the supertree pipeline.
+All of the leaves in these trees are mapped to terminal taxa in the taxonomy.
+This is accomplished by taking the cleaned input trees (see
+<a href="../cleaned_phylo/index.html">../cleaned_phylo/index.html</a> and
+<a href="../bumped_ott/index.html">../bumped_ott/index.html</a>) and choosing
+exemplar taxa to represent at for each tip that is mapped to a non-terminal taxon.
+See <a href="https://github.com/OpenTreeOfLife/propinquity/blob/master/exemplified_phylo/README.md" target="_blank"> for details on the procedure</a>.
+</p>
+<p>The result of the procedure is a set of trees that make statements about the same leaf set of terminal taxa, but which only encode phylogenetic information that is equivalent (in some sense)
+    to the information in the original trees (which may have variation with respect to the terminal
+taxa).</p>
+
+<strong>Next step: </strong>Decomposition of inputs into subproblems. See
+<a href="../subproblems/index.html">../subproblems/index.html</a> for details.
+
+<p><strong>Results: </strong>Below you will find tabular or itemized listings of:</p>
+<ul>
+    <li><a href="#exemptreefiles">Exemplified tree files</a></li>
+    <li><a href="#treetoidsreplaces">Exemplifications per tree</a></li>
+    <li><a href="#ottidtoexemplified">Higher taxon to exemplar mapping</a></li>
+</ul>
+
+<h3><a name="exemptreefiles">Exemplified tree files:</a></h3>
+<ul>
+    <li><a href="./tree_ot_3304@tree2.tre">tree_ot_3304@tree2.tre</a></li>
+    <li><a href="./tree_ot_3304@tree1.tre">tree_ot_3304@tree1.tre</a></li>
+    <li><a href="./tree_ot_3305@tree3.tre">tree_ot_3305@tree3.tre</a></li>
+    <li><a href="./tree_ot_3372@tree1.tre">tree_ot_3372@tree1.tre</a></li>
+    <li><a href="./tree_ot_2251@tree3.tre">tree_ot_2251@tree3.tre</a></li>
+    <li><a href="./tree_ot_2250@tree1.tre">tree_ot_2250@tree1.tre</a></li>
+    <li><a href="./tree_ot_1409@Tr87541.tre">tree_ot_1409@Tr87541.tre</a></li>
+    <li><a href="./tree_ot_254@Tr87680.tre">tree_ot_254@Tr87680.tre</a></li>
+    <li><a href="./tree_ot_2252@tree1.tre">tree_ot_2252@tree1.tre</a></li>
+    <li><a href="./tree_ot_2247@tree1.tre">tree_ot_2247@tree1.tre</a></li>
+    <li><a href="./tree_pg_1634@tree3303.tre">tree_pg_1634@tree3303.tre</a></li>
+    <li><a href="./tree_pg_2401@tree6387.tre">tree_pg_2401@tree6387.tre</a></li>
+    <li><a href="./tree_ot_3307@tree2.tre">tree_ot_3307@tree2.tre</a></li>
+    <li><a href="./tree_ot_1990@tree1.tre">tree_ot_1990@tree1.tre</a></li>
+    <li><a href="./taxonomy.tre">taxonomy.tre</a> -- the version of the taxonomy pruned down to
+    only contain the exemplar taxa. This taxonomy has 1,089 leaves.</li>
+</ul>
+
+<h3><a name="treetoidsreplaces">Exemplifications per tree</a></h3>
+<p>The following source input trees were affected by the exemplar step:</p>
+<table>
+    <tr><th>study_id + tree_id key</th><th>OTT IDs exemplified</th></tr>
+    <tr>
+        <td>tree_ot_3305@tree3</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_254@Tr87680</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1014495" title="Cynomops abrasus">1014495</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1034143" title="Pteropus seychellensis">1034143</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1039982" title="Artibeus planirostris">1039982</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047994" title="Rhinolophus rouxii">1047994</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047995" title="Rhinolophus sinicus">1047995</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1055363" title="Eptesicus bottae">1055363</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1076845" title="Hipposideros turpis">1076845</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1079628" title="Chaerephon pumilus">1079628</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080286" title="Myotis blythii">1080286</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156179" title="Pteropus rayneri">156179</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164528" title="Pteropus admiralitatum">164528</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=170073" title="Dasypterus intermedius">170073</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201391" title="Melonycteris woodfordi">201391</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217411" title="Rhinolophus lepidus">217411</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=221208" title="Hipposideros ater">221208</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235790" title="Myotis evotis">235790</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238425" title="Miniopterus schreibersii">238425</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=249359" title="Myotis horsfieldii">249359</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=264117" title="Plecotus teneriffae">264117</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267981" title="Rhinopoma hardwickii">267981</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289157" title="Artibeus jamaicensis">289157</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300974" title="Cynomops paranus">300974</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301603" title="Molossus molossus">301603</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307135" title="Myotis bocagii">307135</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=311767" title="Myotis bombinus">311767</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342710" title="Myotis adversus">342710</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342715" title="Myotis lucifugus">342715</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342721" title="Nyctalus leisleri">342721</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351782" title="Centurio senex">351782</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353460" title="Myotis brandtii">353460</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=362948" title="Lasiurus blossevillii">362948</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=369537" title="Aeorestes cinereus">369537</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=401293" title="Sturnira lilium">401293</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=407052" title="Myotis daubentonii">407052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=45655" title="Murina aurata">45655</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=493731" title="Hipposideros diadema">493731</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=50014" title="Plecotus macrobullaris">50014</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513426" title="Artibeus glaucus">513426</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=548118" title="Eumops glaucinus">548118</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554238" title="Pteronotus personatus">554238</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=579474" title="Natalus stramineus">579474</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=584454" title="Miniopterus griveaudi">584454</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589478" title="Eptesicus nasutus">589478</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=60265" title="Scotonycteris zenkeri">60265</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=609464" title="Pteropus capistratus">609464</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=611443" title="Nyctimene albiventer">611443</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61865" title="Murina huttoni">61865</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=665410" title="Rhinolophus macrotis">665410</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673800" title="Pteropus anetianus">673800</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687487" title="Melonycteris fardoulisi">687487</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687492" title="Myonycteris angolensis">687492</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687555" title="Myotis siligorensis">687555</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756131" title="Sturnira luisi">756131</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756659" title="Rhinolophus darlingi">756659</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759858" title="Pteronotus davyi">759858</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=780066" title="Platyrrhinus lineatus">780066</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=781186" title="Eumops bonariensis">781186</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787376" title="Hipposideros caffer">787376</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813034" title="Rousettus aegyptiacus">813034</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=819861" title="Scotophilus viridis">819861</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=826863" title="Pipistrellus javanicus">826863</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842471" title="Corynorhinus townsendii">842471</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=859140" title="Hipposideros alongensis">859140</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867405" title="Pteronotus parnellii">867405</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878677" title="Myotis muricola">878677</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878679" title="Myotis oxyotus">878679</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898241" title="Myotis nesopolus">898241</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=905428" title="Hipposideros pomona">905428</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=927279" title="Platyrrhinus helleri">927279</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=939105" title="Myotis martiniquensis">939105</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=951266" title="Lophostoma silvicolum">951266</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=957357" title="Eptesicus isabellinus">957357</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=966432" title="Myotis myotis">966432</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99583" title="Emballonura semicaudata">99583</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99588" title="Pteropus samoensis">99588</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_2252@tree1</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353460" title="Myotis brandtii">353460</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=407052" title="Myotis daubentonii">407052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a></td>
+    </tr>
+    <tr>
+        <td>tree_pg_1634@tree3303</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047995" title="Rhinolophus sinicus">1047995</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1079628" title="Chaerephon pumilus">1079628</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164532" title="Syconycteris">164532</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217411" title="Rhinolophus lepidus">217411</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=221208" title="Hipposideros ater">221208</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235790" title="Myotis evotis">235790</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=249359" title="Myotis horsfieldii">249359</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=264117" title="Plecotus teneriffae">264117</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267981" title="Rhinopoma hardwickii">267981</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300974" title="Cynomops paranus">300974</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301603" title="Molossus molossus">301603</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307135" title="Myotis bocagii">307135</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342710" title="Myotis adversus">342710</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342721" title="Nyctalus leisleri">342721</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353460" title="Myotis brandtii">353460</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=369537" title="Aeorestes cinereus">369537</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=493731" title="Hipposideros diadema">493731</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=50014" title="Plecotus macrobullaris">50014</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554238" title="Pteronotus personatus">554238</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=579474" title="Natalus stramineus">579474</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589478" title="Eptesicus nasutus">589478</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=611443" title="Nyctimene albiventer">611443</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=665410" title="Rhinolophus macrotis">665410</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687555" title="Myotis siligorensis">687555</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756659" title="Rhinolophus darlingi">756659</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759858" title="Pteronotus davyi">759858</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=780066" title="Platyrrhinus lineatus">780066</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787376" title="Hipposideros caffer">787376</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867405" title="Pteronotus parnellii">867405</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878679" title="Myotis oxyotus">878679</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=905428" title="Hipposideros pomona">905428</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=939105" title="Myotis martiniquensis">939105</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=951266" title="Lophostoma silvicolum">951266</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99583" title="Emballonura semicaudata">99583</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_3307@tree2</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047994" title="Rhinolophus rouxii">1047994</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047995" title="Rhinolophus sinicus">1047995</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1079628" title="Chaerephon pumilus">1079628</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156179" title="Pteropus rayneri">156179</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164528" title="Pteropus admiralitatum">164528</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=170073" title="Dasypterus intermedius">170073</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=221208" title="Hipposideros ater">221208</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=269234" title="Choeroniscus">269234</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300977" title="Cynomops">300977</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301603" title="Molossus molossus">301603</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342721" title="Nyctalus leisleri">342721</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353460" title="Myotis brandtii">353460</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=362948" title="Lasiurus blossevillii">362948</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=369537" title="Aeorestes cinereus">369537</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=407052" title="Myotis daubentonii">407052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=45655" title="Murina aurata">45655</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=493731" title="Hipposideros diadema">493731</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=50014" title="Plecotus macrobullaris">50014</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539630" title="Cheiromeles">539630</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554238" title="Pteronotus personatus">554238</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=584454" title="Miniopterus griveaudi">584454</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=608040" title="Pteropus dasymallus">608040</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=611443" title="Nyctimene albiventer">611443</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61865" title="Murina huttoni">61865</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=665410" title="Rhinolophus macrotis">665410</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673800" title="Pteropus anetianus">673800</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687487" title="Melonycteris fardoulisi">687487</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756131" title="Sturnira luisi">756131</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759858" title="Pteronotus davyi">759858</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=781186" title="Eumops bonariensis">781186</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813034" title="Rousettus aegyptiacus">813034</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=826863" title="Pipistrellus javanicus">826863</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867405" title="Pteronotus parnellii">867405</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878679" title="Myotis oxyotus">878679</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=902783" title="Saccolaimus">902783</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=905428" title="Hipposideros pomona">905428</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=966432" title="Myotis myotis">966432</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99583" title="Emballonura semicaudata">99583</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_1990@tree1</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1014495" title="Cynomops abrasus">1014495</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1034143" title="Pteropus seychellensis">1034143</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1039982" title="Artibeus planirostris">1039982</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047994" title="Rhinolophus rouxii">1047994</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047995" title="Rhinolophus sinicus">1047995</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1055363" title="Eptesicus bottae">1055363</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1079628" title="Chaerephon pumilus">1079628</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080286" title="Myotis blythii">1080286</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156179" title="Pteropus rayneri">156179</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164528" title="Pteropus admiralitatum">164528</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=170073" title="Dasypterus intermedius">170073</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=179313" title="Brachyphylla nana">179313</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201391" title="Melonycteris woodfordi">201391</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217411" title="Rhinolophus lepidus">217411</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=221208" title="Hipposideros ater">221208</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235790" title="Myotis evotis">235790</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238425" title="Miniopterus schreibersii">238425</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=249359" title="Myotis horsfieldii">249359</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=264117" title="Plecotus teneriffae">264117</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267981" title="Rhinopoma hardwickii">267981</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289157" title="Artibeus jamaicensis">289157</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300974" title="Cynomops paranus">300974</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301603" title="Molossus molossus">301603</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307135" title="Myotis bocagii">307135</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=311767" title="Myotis bombinus">311767</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342710" title="Myotis adversus">342710</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342715" title="Myotis lucifugus">342715</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342721" title="Nyctalus leisleri">342721</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351782" title="Centurio senex">351782</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353460" title="Myotis brandtii">353460</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613502" title="Pteropus pelewensis">3613502</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=362948" title="Lasiurus blossevillii">362948</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=369537" title="Aeorestes cinereus">369537</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=407052" title="Myotis daubentonii">407052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=45655" title="Murina aurata">45655</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=493731" title="Hipposideros diadema">493731</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=50014" title="Plecotus macrobullaris">50014</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554238" title="Pteronotus personatus">554238</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=579474" title="Natalus stramineus">579474</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=584454" title="Miniopterus griveaudi">584454</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589478" title="Eptesicus nasutus">589478</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=608040" title="Pteropus dasymallus">608040</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=609464" title="Pteropus capistratus">609464</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=611443" title="Nyctimene albiventer">611443</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61865" title="Murina huttoni">61865</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=665410" title="Rhinolophus macrotis">665410</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673800" title="Pteropus anetianus">673800</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687487" title="Melonycteris fardoulisi">687487</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687492" title="Myonycteris angolensis">687492</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687555" title="Myotis siligorensis">687555</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756131" title="Sturnira luisi">756131</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756659" title="Rhinolophus darlingi">756659</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759858" title="Pteronotus davyi">759858</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=780066" title="Platyrrhinus lineatus">780066</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=781186" title="Eumops bonariensis">781186</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787376" title="Hipposideros caffer">787376</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813034" title="Rousettus aegyptiacus">813034</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=819861" title="Scotophilus viridis">819861</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=826863" title="Pipistrellus javanicus">826863</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842471" title="Corynorhinus townsendii">842471</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=859140" title="Hipposideros alongensis">859140</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867405" title="Pteronotus parnellii">867405</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878677" title="Myotis muricola">878677</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878679" title="Myotis oxyotus">878679</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898241" title="Myotis nesopolus">898241</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=905428" title="Hipposideros pomona">905428</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=927279" title="Platyrrhinus helleri">927279</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=939105" title="Myotis martiniquensis">939105</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=951266" title="Lophostoma silvicolum">951266</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=957357" title="Eptesicus isabellinus">957357</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=966432" title="Myotis myotis">966432</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99583" title="Emballonura semicaudata">99583</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99588" title="Pteropus samoensis">99588</a></td>
+    </tr>
+    <tr>
+        <td>tree_pg_2401@tree6387</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1018272" title="Nycteridae">1018272</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1018309" title="Natalidae">1018309</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1055363" title="Eptesicus bottae">1055363</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060468" title="Furipteridae">1060468</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=15443" title="Eptesicus serotinus">15443</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=170073" title="Dasypterus intermedius">170073</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190905" title="Murina">190905</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238416" title="Molossidae">238416</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238419" title="Myotis">238419</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=264117" title="Plecotus teneriffae">264117</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267980" title="Thyropteridae">267980</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267981" title="Rhinopoma hardwickii">267981</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289151" title="Phyllostomidae">289151</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=292475" title="Mormoopidae">292475</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=32051" title="Craseonycteridae">32051</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342721" title="Nyctalus leisleri">342721</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=369537" title="Aeorestes cinereus">369537</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=574742" title="Pteropodidae">574742</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=581454" title="Emballonuridae">581454</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589478" title="Eptesicus nasutus">589478</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635025" title="Rhinolophidae">635025</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6788" title="Myzopodidae">6788</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759857" title="Mystacinidae">759857</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759861" title="Noctilionidae">759861</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813048" title="Megadermatidae">813048</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=819861" title="Scotophilus viridis">819861</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842471" title="Corynorhinus townsendii">842471</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=846399" title="Miniopterinae">846399</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_1409@Tr87541</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1039982" title="Artibeus planirostris">1039982</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=179313" title="Brachyphylla nana">179313</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289157" title="Artibeus jamaicensis">289157</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351782" title="Centurio senex">351782</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756131" title="Sturnira luisi">756131</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=951266" title="Lophostoma silvicolum">951266</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_3304@tree2</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047995" title="Rhinolophus sinicus">1047995</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235790" title="Myotis evotis">235790</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238425" title="Miniopterus schreibersii">238425</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301603" title="Molossus molossus">301603</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342715" title="Myotis lucifugus">342715</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351782" title="Centurio senex">351782</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=407052" title="Myotis daubentonii">407052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787376" title="Hipposideros caffer">787376</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813034" title="Rousettus aegyptiacus">813034</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842471" title="Corynorhinus townsendii">842471</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=966432" title="Myotis myotis">966432</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_3372@tree1</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1055363" title="Eptesicus bottae">1055363</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_3304@tree1</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342715" title="Myotis lucifugus">342715</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787376" title="Hipposideros caffer">787376</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813034" title="Rousettus aegyptiacus">813034</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_2251@tree3</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235790" title="Myotis evotis">235790</a></td>
+    </tr>
+    <tr>
+        <td>tree_ot_2250@tree1</td>
+<td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a></td>
+    </tr>
+</table>
+
+<h3><a name="ottidtoexemplified">Higher taxon to exemplar mapping</a></h3>
+<p>The following table shows the exemplars for each of the 111 OTT Ids that were exemplified:</p>
+<table>
+    <tr><th>higher taxon OTT ID</th><th>exemplars used</th></tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008252" title="Myotis nattereri">1008252</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067892" title="Myotis nattereri helverseni">7067892</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1014495" title="Cynomops abrasus">1014495</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067777" title="Cynomops abrasus mastivus">7067777</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1018272" title="Nycteridae">1018272</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=215195" title="Nycteris grandis">215195</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342726" title="Nycteris thebaica">342726</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=498178" title="Nycteris tragata">498178</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539628" title="Nycteris hispida">539628</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=648835" title="Nycteris arge">648835</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787378" title="Nycteris javanica">787378</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1073070" title="Nycteris macrotis">1073070</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1018309" title="Natalidae">1018309</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6795" title="Chilonatalus micropus">6795</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=120203" title="Nyctiellus lepidus">120203</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=120205" title="Natalus saturatus">120205</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=120209" title="Natalus major">120209</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=120212" title="Natalus jamaicensis">120212</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=120235" title="Chilonatalus tumidifrons">120235</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190917" title="Natalus tumidirostris">190917</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3614036" title="Natalus stramineus mexicanus">3614036</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1034143" title="Pteropus seychellensis">1034143</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=379794" title="Pteropus seychellensis seychellensis">379794</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=508054" title="Pteropus seychellensis comorensis">508054</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1039982" title="Artibeus planirostris">1039982</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62482" title="Artibeus planirostris trinitatis">62482</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62485" title="Artibeus planirostris planirostris">62485</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62486" title="Artibeus planirostris hercules">62486</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635755" title="Artibeus planirostris fallax">635755</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635756" title="Artibeus planirostris grenadensis">635756</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047994" title="Rhinolophus rouxii">1047994</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=145561" title="Rhinolophus rouxii rouxii">145561</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1047995" title="Rhinolophus sinicus">1047995</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5846388" title="Rhinolophus sinicus sinicus">5846388</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1055363" title="Eptesicus bottae">1055363</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=68496" title="Eptesicus bottae taftanimontis">68496</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=68497" title="Eptesicus bottae innesi">68497</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=68498" title="Eptesicus bottae hingstoni">68498</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589483" title="Eptesicus bottae ognevi">589483</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=626352" title="Eptesicus bottae anatolicus">626352</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6521475" title="Eptesicus bottae bottae">6521475</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060468" title="Furipteridae">1060468</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060469" title="Furipterus horrens">1060469</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1076845" title="Hipposideros turpis">1076845</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=339602" title="Hipposideros turpis turpis">339602</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1022383" title="Hipposideros turpis pendelburyi">1022383</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1079628" title="Chaerephon pumilus">1079628</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839520" title="Chaerephon pumilus elphicki">5839520</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080286" title="Myotis blythii">1080286</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=569193" title="Myotis blythii ancilla">569193</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610511" title="Myotis blythii blythii">610511</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1038701" title="Myotis blythii omari">1038701</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080291" title="Plecotus austriacus">1080291</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1055359" title="Plecotus austriacus austriacus">1055359</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=15443" title="Eptesicus serotinus">15443</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589481" title="Eptesicus serotinus andersoni">589481</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589485" title="Eptesicus serotinus mirza">589485</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589487" title="Eptesicus serotinus turcomanus">589487</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5266422" title="Eptesicus serotinus pachyomus">5266422</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5266423" title="Eptesicus serotinus pallens">5266423</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5266424" title="Eptesicus serotinus serotinus">5266424</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156179" title="Pteropus rayneri">156179</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557498" title="Pteropus rayneri grandis">5557498</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164528" title="Pteropus admiralitatum">164528</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557501" title="Pteropus admiralitatum colonus">5557501</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164532" title="Syconycteris">164532</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164533" title="Syconycteris australis">164533</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=170073" title="Dasypterus intermedius">170073</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067854" title="Dasypterus intermedius floridanus">7067854</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=179313" title="Brachyphylla nana">179313</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=179312" title="Brachyphylla nana pumila">179312</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18887" title="Miniopterus natalensis">18887</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067864" title="Miniopterus natalensis arenarius">7067864</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190905" title="Murina">190905</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=176327" title="Murina cyclotis">176327</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=180044" title="Murina harpioloides">180044</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190903" title="Murina suilla">190903</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=233915" title="Murina tubinaris">233915</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=259900" title="Murina ussuriensis">259900</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=325191" title="Murina jaintiana">325191</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=325199" title="Murina cineracea">325199</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=349625" title="Murina bicolor">349625</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=366333" title="Murina lorelieae">366333</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=391988" title="Murina pluvialis">391988</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434674" title="Murina leucogaster">434674</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434676" title="Murina florium">434676</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434680" title="Murina ryukyuna">434680</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434682" title="Murina puta">434682</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=448966" title="Murina hilgendorfi">448966</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=448968" title="Murina aenea">448968</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=505794" title="Murina rozendaali">505794</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=575947" title="Murina eleryi">575947</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=772158" title="Murina gracilis">772158</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=772161" title="Murina peninsularis">772161</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=772163" title="Murina tiensa">772163</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=835358" title="Murina sp. GGJ-2006">835358</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1053246" title="Murina cf. cyclotis">1053246</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1059715" title="Murina sp. hn1151">1059715</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613775" title="Murina recondita">3613775</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613778" title="Murina ryukyuana">3613778</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5925644" title="Murina huttoni rubella">5925644</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146512" title="Murina annamitica">6146512</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146513" title="Murina aurata feae">6146513</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146516" title="Murina chrysochaetes">6146516</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146517" title="Murina fionae">6146517</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146520" title="Murina shuipuensis">6146520</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146523" title="Murina walstoni">6146523</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201391" title="Melonycteris woodfordi">201391</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201402" title="Melonycteris woodfordi woodfordi">201402</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217411" title="Rhinolophus lepidus">217411</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=467533" title="Rhinolophus lepidus cuneatus">467533</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=221208" title="Hipposideros ater">221208</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=415588" title="Hipposideros ater gilberti">415588</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235790" title="Myotis evotis">235790</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613666" title="Myotis evotis milleri">3613666</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238412" title="Tadarida brasiliensis">238412</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=541661" title="Tadarida brasiliensis brasiliensis">541661</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238416" title="Molossidae">238416</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=130215" title="Cynomops planirostris">130215</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=131230" title="Mormopterus acetabulosus">131230</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=132211" title="Molossops mattogrossensis">132211</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=171153" title="Otomops martiensseni">171153</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=171156" title="Nyctinomops femorosaccus">171156</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=171158" title="Mormopterus planiceps">171158</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190910" title="Tadarida teniotis">190910</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=205258" title="Otomops madagascariensis">205258</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=263936" title="Tadarida aegyptiaca">263936</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267989" title="Nyctinomops macrotis">267989</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267993" title="Molossus rufus">267993</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=294575" title="Mormopterus sp. BBvV-2008">294575</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301606" title="Eumops perotis">301606</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301608" title="Nyctinomops laticaudatus">301608</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301610" title="Mormopterus kalinowskii">301610</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301613" title="Promops centralis">301613</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=435174" title="Chaerephon jobimena">435174</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=435177" title="Mormopterus jugularis">435177</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=446277" title="Eumops sp. MMM-2008">446277</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=446280" title="Eumops underwoodi">446280</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=446282" title="Eumops glaucinus floridanus">446282</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=482055" title="Chaerephon pusillus">482055</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=482058" title="Chaerephon atsinanana">482058</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=485768" title="Molossus coibensis">485768</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539633" title="Cheiromeles torquatus">539633</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539635" title="Cheiromeles parvidens">539635</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=541661" title="Tadarida brasiliensis brasiliensis">541661</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=598195" title="Mops mops">598195</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=599542" title="Eumops hansae">599542</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=609829" title="Tadarida fulminans">609829</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=633522" title="Molossops temminckii">633522</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=633528" title="Eumops maurus">633528</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=661824" title="Chaerephon jobensis">661824</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=661827" title="Chaerephon nigeriae">661827</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=661833" title="Chaerephon chapini">661833</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=663933" title="Myopterus daubentonii">663933</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=682737" title="Chaerephon plicatus">682737</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687490" title="Molossus sinaloae">687490</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=705003" title="Nyctinomops aurispinosus">705003</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=764469" title="Otomops cf. formosus">764469</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=764470" title="Otomops wroughtoni">764470</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=779246" title="Eumops dabbenei">779246</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=839610" title="Eumops wilsoni">839610</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=839628" title="Eumops ferox">839628</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=839631" title="Eumops patagonicus">839631</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842476" title="Eumops auripendulus">842476</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=856222" title="Molossops neglectus">856222</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=873208" title="Mops bakarii">873208</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=876506" title="Tomopeas ravus">876506</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=943303" title="Chaerephon leucogaster">943303</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=956751" title="Mops leucostigma">956751</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=956753" title="Mops midas">956753</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=999061" title="Chaerephon ansorgei">999061</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1011475" title="Tadarida insignis">1011475</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1015438" title="Mops condylurus">1015438</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1015513" title="Sauromys petrophilus">1015513</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1066066" title="Molossus ater">1066066</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1066068" title="Mormopterus beccarii">1066068</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613948" title="Tadarida australis">3613948</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613993" title="Mormopterus norfolkensis">3613993</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613996" title="Mormopterus loriae">3613996</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223237" title="Eumops bonariensis nanus">5223237</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835534" title="Chaerephon pumilus s.l. TN-2014">5835534</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835535" title="Mormopterus halli">5835535</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835536" title="Mormopterus petersi">5835536</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835537" title="Mormopterus kitcheneri">5835537</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835538" title="Mormopterus ridei">5835538</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835539" title="Mormopterus lumsdenae">5835539</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835540" title="Mormopterus cobourgianus">5835540</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835541" title="Mormopterus eleryi">5835541</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839520" title="Chaerephon pumilus elphicki">5839520</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146429" title="Molossus alvarezi">6146429</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067777" title="Cynomops abrasus mastivus">7067777</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067778" title="Cynomops paranus milleri">7067778</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067791" title="Molossus molossus molossus">7067791</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238419" title="Myotis">238419</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=31968" title="Myotis ricketti">31968</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=31985" title="Myotis goudoti">31985</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61869" title="Myotis elegans">61869</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=76756" title="Myotis gomantongensis">76756</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=80282" title="Myotis flavus">80282</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=80285" title="Myotis watasei">80285</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=95269" title="Myotis petax">95269</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=149594" title="Myotis aurascens">149594</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=175290" title="Myotis atacamensis">175290</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=175299" title="Myotis chiloensis">175299</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=213632" title="Myotis grisescens">213632</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217241" title="Myotis leibii">217241</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=235788" title="Myotis californicus">235788</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238420" title="Myotis velifer">238420</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=249353" title="Myotis macropus">249353</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267991" title="Myotis riparius">267991</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=292390" title="Myotis gracilis">292390</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=293052" title="Myotis adversus tanimbarensis">293052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307132" title="Myotis thysanodes">307132</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307133" title="Myotis nigricans">307133</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307134" title="Myotis levis">307134</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=311768" title="Myotis bombinus amurensis">311768</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342718" title="Myotis bechsteinii">342718</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353431" title="Myotis capaccinii">353431</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353458" title="Myotis mystacinus">353458</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353886" title="Myotis macrotarsus">353886</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353888" title="Myotis montivagus">353888</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353889" title="Myotis albescens">353889</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353891" title="Myotis hasseltii">353891</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353894" title="Myotis keaysi">353894</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353897" title="Myotis dasycneme">353897</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=363026" title="Myotis austroriparius">363026</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=363061" title="Myotis ridleyi">363061</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=363081" title="Myotis fortidens">363081</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=379806" title="Myotis altarium">379806</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=423040" title="Myotis pruinosus">423040</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434436" title="Myotis anjouanensis">434436</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434671" title="Myotis frater">434671</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434678" title="Myotis yanbarensis">434678</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=434679" title="Myotis macrodactylus">434679</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=450621" title="Myotis tricolor">450621</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=476750" title="Myotis sicarius">476750</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=476752" title="Myotis scotti">476752</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=488513" title="Myotis annectans">488513</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=498123" title="Myotis auriculus">498123</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=500877" title="Myotis siligorensis alticraniatus">500877</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=505486" title="Myotis formosus">505486</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=507837" title="Myotis lucifugus alascensis">507837</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=514767" title="Myotis vivesi">514767</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=535369" title="Myotis chinensis">535369</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=546484" title="Myotis adversus taiwanensis">546484</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=569191" title="Myotis pequinius">569191</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=569192" title="Myotis cf. pequinius">569192</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=569193" title="Myotis blythii ancilla">569193</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=569194" title="Myotis tschuliensis">569194</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=586288" title="Myotis ciliolabrum">586288</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=586294" title="Myotis keenii">586294</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=588213" title="Myotis lucifugus carissima">588213</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610509" title="Myotis myotis myotis">610509</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610511" title="Myotis blythii blythii">610511</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=620439" title="Myotis ikonnikovi">620439</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=620441" title="Myotis alcathoe">620441</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=626682" title="Myotis ater">626682</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=636386" title="Myotis cf. nipalensis kukunorensis">636386</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687557" title="Myotis septentrionalis">687557</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=743482" title="Myotis oxygnathus">743482</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=746782" title="Myotis welwitschii">746782</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=771907" title="Myotis cf. punicus">771907</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=828078" title="Myotis daubentonii nathalinae">828078</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=840250" title="Myotis nipalensis">840250</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=849319" title="Myotis davidii">849319</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=857143" title="Myotis daubentonii daubentonii">857143</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=860274" title="Myotis longipes">860274</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=864246" title="Myotis lucifugus lucifugus">864246</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=864251" title="Myotis lucifugus relictus">864251</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878676" title="Myotis muricola browni">878676</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878678" title="Myotis ruber">878678</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878680" title="Myotis volans">878680</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878681" title="Myotis schaubi">878681</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878682" title="Myotis yumanensis">878682</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=885003" title="Myotis fimbriatus">885003</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=888165" title="Myotis hajastanicus">888165</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898239" title="Myotis nesopolus nesopolus">898239</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898244" title="Myotis martiniquensis nyctor">898244</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=911474" title="Myotis laniger">911474</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=939110" title="Myotis sodalis">939110</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=964597" title="Myotis annamiticus">964597</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=964599" title="Myotis csorbai">964599</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=964601" title="Myotis rosseti">964601</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1015040" title="Myotis punicus">1015040</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1022617" title="Myotis dominicensis">1022617</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1038701" title="Myotis blythii omari">1038701</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1066079" title="Myotis simus">1066079</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080294" title="Myotis emarginatus">1080294</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613639" title="Myotis planiceps">3613639</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613645" title="Myotis rufoniger">3613645</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613666" title="Myotis evotis milleri">3613666</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613677" title="Myotis occultus">3613677</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613687" title="Myotis melanorhinus">3613687</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=4118280" title="Myotis phanluongi">4118280</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223239" title="Myotis horsfieldii deignani">5223239</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223240" title="Myotis bocagii cupreolus">5223240</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835521" title="Myotis aff. alcathoe">5835521</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835524" title="Myotis secundus">5835524</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146532" title="Myotis oxyotus gardneri">6146532</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146533" title="Myotis brandtii brandtii">6146533</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067887" title="Myotis crypticus">7067887</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067888" title="Myotis escalerai cabrerae">7067888</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067892" title="Myotis nattereri helverseni">7067892</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067899" title="Myotis zenatius">7067899</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238425" title="Miniopterus schreibersii">238425</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=319315" title="Miniopterus schreibersii pallidus">319315</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=366155" title="Miniopterus schreibersii schreibersii">366155</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002668" title="Miniopterus schreibersii blepotis">1002668</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002683" title="Miniopterus schreibersii orianae">1002683</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=249359" title="Myotis horsfieldii">249359</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223239" title="Myotis horsfieldii deignani">5223239</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=264117" title="Plecotus teneriffae">264117</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=875924" title="Plecotus teneriffae gaisleri">875924</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267980" title="Thyropteridae">267980</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=263938" title="Thyroptera lavali">263938</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267977" title="Thyroptera tricolor">267977</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=579473" title="Thyroptera discifera">579473</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267981" title="Rhinopoma hardwickii">267981</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=79793" title="Rhinopoma hardwickii cystops">79793</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=269234" title="Choeroniscus">269234</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=503371" title="Choeroniscus godmani">503371</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=596426" title="Choeroniscus minor">596426</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289151" title="Phyllostomidae">289151</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=9379" title="Artibeus jamaicensis paulus">9379</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=50391" title="Phyllonycteris obtusa">50391</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62481" title="Artibeus schwartzi">62481</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62482" title="Artibeus planirostris trinitatis">62482</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62485" title="Artibeus planirostris planirostris">62485</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=62486" title="Artibeus planirostris hercules">62486</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=78017" title="Lophostoma brasiliense">78017</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=78020" title="Lophostoma schulzi">78020</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=111030" title="Leptonycteris curasoae">111030</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=120236" title="Erophylla bombifrons">120236</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=130223" title="Anoura latidens">130223</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=130225" title="Dermanura bogotensis">130225</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=132184" title="Platyrrhinus aurarius">132184</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=136686" title="Sturnira hondurensis">136686</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=136687" title="Sturnira ludovici">136687</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=136690" title="Sturnira bogotensis">136690</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=136691" title="Sturnira erythromos">136691</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=153983" title="Sturnira sp. CAI-2003A">153983</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=153984" title="Sturnira sp. CAI-2003B">153984</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=167314" title="Centurio senex greenhalli">167314</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=179312" title="Brachyphylla nana pumila">179312</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201779" title="Glyphonycteris daviesi">201779</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201782" title="Micronycteris brachyotis">201782</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201785" title="Macrophyllum macrophyllum">201785</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=218135" title="Micronycteris schmidtorum">218135</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=218136" title="Micronycteris nicefori">218136</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=218139" title="Micronycteris minuta">218139</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=218140" title="Micronycteris megalotis">218140</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=218141" title="Micronycteris hirsuta">218141</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=218142" title="Lonchorhina aurita">218142</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=227303" title="Glossophaga leachii">227303</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=227307" title="Glossophaga longirostris">227307</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=227308" title="Glossophaga morenoi">227308</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=227309" title="Monophyllus plethodon">227309</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=238431" title="Desmodus rotundus">238431</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=248893" title="Lonchophylla handleyi">248893</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=248894" title="Lonchophylla robusta">248894</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=248895" title="Lonchophylla mordax">248895</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=267994" title="Macrotus waterhousii">267994</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=269230" title="Vampyrodes caraccioli">269230</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=269233" title="Vampyressa pusilla">269233</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=270258" title="Sturnira perla">270258</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289162" title="Macrotus californicus">289162</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=295631" title="Lonchorhina orinocensis">295631</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=295643" title="Platyrrhinus brachycephalus">295643</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=296450" title="Micronycteris giovanniae">296450</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=341452" title="Micronycteris buriri">341452</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=348435" title="Platyrrhinus infuscus">348435</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=348438" title="Platyrrhinus recifinus">348438</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=348440" title="Platyrrhinus vittatus">348440</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=348442" title="Platyrrhinus lineatus nigellus">348442</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351785" title="Chiroderma salvini">351785</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351787" title="Chiroderma trinitatum">351787</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351792" title="Anoura caudifer">351792</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=352930" title="Sturnira nana">352930</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353066" title="Vampyrum spectrum">353066</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=362821" title="Artibeus toltecus">362821</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=375137" title="Lophostoma evotis">375137</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=393952" title="Vampyressa melissa">393952</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=393959" title="Vampyressa thyone">393959</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=401290" title="Uroderma bilobatum">401290</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=401295" title="Sturnira tildae">401295</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=431860" title="Artibeus inopinatus">431860</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=456416" title="Micronycteris matses">456416</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=456419" title="Micronycteris cf. schmidtorum">456419</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=456526" title="Brachyphylla cavernarum">456526</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=459982" title="Phyllostomus discolor">459982</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=467634" title="Artibeus cf. jamaicensis">467634</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=471374" title="Lonchophylla chocoana">471374</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=485774" title="Anoura cultrata">485774</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=493740" title="Leptonycteris nivalis">493740</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=498257" title="Platyrrhinus masu">498257</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=498259" title="Platyrrhinus matapalensis">498259</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=503371" title="Choeroniscus godmani">503371</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513416" title="Artibeus concolor">513416</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513419" title="Artibeus cinereus">513419</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513423" title="Artibeus glaucus gnomus">513423</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513447" title="Artibeus phaeotis">513447</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513451" title="Artibeus obscurus">513451</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=520999" title="Artibeus jamaicensis jamaicensis">520999</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=521002" title="Artibeus jamaicensis parvipes">521002</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526954" title="Sturnira luisi angeli">526954</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526955" title="Sturnira lilium paulsoni">526955</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526956" title="Sturnira luisi serotinus">526956</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526957" title="Sturnira luisi thomasi">526957</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526958" title="Sturnira luisi vulcanensis">526958</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526959" title="Sturnira luisi zygomaticus">526959</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=530708" title="Artibeus jamaicensis richardsoni">530708</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=534168" title="Erophylla sezekorni">534168</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=534169" title="Stenoderma rufum">534169</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=534170" title="Lionycteris spurrelli">534170</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=534178" title="Mesophylla macconnelli">534178</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=546391" title="Phyllonycteris aphylla">546391</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=546392" title="Hsunycteris thomasi">546392</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=546394" title="Rhinophylla pumilio">546394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=546395" title="Rhinophylla fischerae">546395</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=556347" title="Artibeus glaucus rosenbergii">556347</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=565586" title="Chiroderma villosum">565586</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=565588" title="Chiroderma doriae">565588</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=565590" title="Chiroderma improvisum">565590</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=569768" title="Vampyrodes major">569768</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=587100" title="Carollia subrufa">587100</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=596426" title="Choeroniscus minor">596426</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=596437" title="Micronycteris homezi">596437</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=596443" title="Micronycteris microtis">596443</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=599548" title="Glyphonycteris sylvestris">599548</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=605658" title="Uroderma magnirostrum">605658</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=626271" title="Leptonycteris yerbabuenae">626271</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=633519" title="Lichonycteris obscura">633519</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635755" title="Artibeus planirostris fallax">635755</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635756" title="Artibeus planirostris grenadensis">635756</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635768" title="Artibeus jamaicensis aequatorialis">635768</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=655347" title="Vampyressa brocki">655347</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=655351" title="Sturnira parvidens">655351</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=658352" title="Monophyllus redmani">658352</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=658353" title="Musonycteris harrisoni">658353</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=658354" title="Choeronycteris mexicana">658354</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=658357" title="Hylonycteris underwoodi">658357</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=658640" title="Dermanura incomitata">658640</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=688667" title="Anoura geoffroyi">688667</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=690455" title="Sphaeronycteris toxophyllum">690455</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756132" title="Sturnira magna">756132</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756133" title="Sturnira aratathomasi">756133</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756134" title="Sturnira bidens">756134</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756141" title="Sturnira mordax">756141</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=758569" title="Carollia brevicauda">758569</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=761775" title="Phyllostomus hastatus">761775</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=761780" title="Tonatia bidens">761780</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=780063" title="Artibeus cf. obscurus">780063</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=780064" title="Mimon bennettii">780064</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=792611" title="Gardnerycteris crenulatum">792611</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=792612" title="Phylloderma stenops">792612</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=792613" title="Trachops cirrhosus">792613</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=801225" title="Glossophaga commissarisi">801225</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805974" title="Artibeus fimbriatus">805974</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805976" title="Artibeus fraterculus">805976</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805978" title="Artibeus hirsutus">805978</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805981" title="Artibeus intermedius">805981</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805983" title="Artibeus anderseni">805983</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805986" title="Artibeus glaucus watsoni">805986</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=823391" title="Platalina genovensium">823391</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842058" title="Ariteus flavescens">842058</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842061" title="Ectophylla alba">842061</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842098" title="Vampyressa bidens">842098</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=856227" title="Lonchorhina inusitata">856227</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=856239" title="Lophostoma carrikeri">856239</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=857633" title="Artibeus lituratus">857633</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=860216" title="Phyllostomus latifolius">860216</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=860220" title="Mimon cozumelae">860220</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=873028" title="Platyrrhinus ismaeli">873028</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=873030" title="Platyrrhinus albericoi">873030</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=873032" title="Platyrrhinus helleri incarum">873032</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=876514" title="Glossophaga soricina">876514</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=894926" title="Ardops nichollsi">894926</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=894971" title="Pygoderma bilabiatum">894971</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=895014" title="Ametrida centurio">895014</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=900091" title="Artibeus amplus">900091</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=907486" title="Artibeus jamaicensis triomylus">907486</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=907487" title="Artibeus jamaicensis yucatanicus">907487</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=927292" title="Artibeus hartii">927292</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=941570" title="Rhinophylla alethina">941570</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=941606" title="Carollia castanea">941606</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=958288" title="Carollia sowelli">958288</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=981722" title="Platyrrhinus dorsalis">981722</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=981726" title="Vampyressa nymphaea">981726</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=989361" title="Micronycteris brosseti">989361</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=992663" title="Carollia benkeithi">992663</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1011474" title="Phyllostomus elongatus">1011474</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1016359" title="Dermanura rava">1016359</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1030188" title="Lophostoma silvicolum occidentalis">1030188</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1039980" title="Carollia perspicillata">1039980</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1039987" title="Artibeus aztecus">1039987</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1044422" title="Artibeus sp. FURB">1044422</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060472" title="Diaemus youngi">1060472</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060474" title="Chrotopterus auritus">1060474</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060475" title="Diphylla ecaudata">1060475</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1066070" title="Phyllops falcatus">1066070</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1066076" title="Phyllonycteris poeyi">1066076</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1074690" title="Tonatia saurophila">1074690</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1080435" title="Sturnira oporaphilum">1080435</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1083027" title="Micronycteris sp. TK136752">1083027</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613603" title="Carollia manu">3613603</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613605" title="Lonchophylla concava">3613605</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613606" title="Lonchophylla dekeyseri">3613606</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613607" title="Lonchophylla hesperia">3613607</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=4118395" title="Xeronycteris vieirai">4118395</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223251" title="Micronycteris yatesi">5223251</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5555347" title="Hsunycteris pattoni">5555347</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5555348" title="Hsunycteris cadenai">5555348</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5555349" title="Lonchophylla orienticollina">5555349</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5555350" title="Platyrrhinus guianensis">5555350</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146457" title="Notonycteris magdalenensis">6146457</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146466" title="Sturnira angeli">6146466</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146467" title="Sturnira bakeri">6146467</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146468" title="Sturnira burtonlimi">6146468</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146469" title="Sturnira koopmanhilli">6146469</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146470" title="Uroderma bakeri">6146470</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146471" title="Uroderma convexum">6146471</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6521392" title="Platyrrhinus fusciventris">6521392</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6521393" title="Platyrrhinus angustirostris">6521393</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289157" title="Artibeus jamaicensis">289157</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=9379" title="Artibeus jamaicensis paulus">9379</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=520999" title="Artibeus jamaicensis jamaicensis">520999</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=521002" title="Artibeus jamaicensis parvipes">521002</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=530708" title="Artibeus jamaicensis richardsoni">530708</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635768" title="Artibeus jamaicensis aequatorialis">635768</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=907486" title="Artibeus jamaicensis triomylus">907486</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=907487" title="Artibeus jamaicensis yucatanicus">907487</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=292475" title="Mormoopidae">292475</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=167316" title="Pteronotus pusillus">167316</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342713" title="Mormoops megalophylla">342713</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554240" title="Pteronotus gymnonotus">554240</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554242" title="Pteronotus quadridens">554242</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554244" title="Pteronotus macleayii">554244</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554248" title="Mormoops blainvillei">554248</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=994100" title="Pteronotus rubiginosus">994100</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146435" title="Pteronotus davyi fulvus">6146435</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146439" title="Pteronotus parnellii portoricensis">6146439</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146440" title="Pteronotus personatus psilotis">6146440</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300974" title="Cynomops paranus">300974</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067778" title="Cynomops paranus milleri">7067778</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300977" title="Cynomops">300977</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=130215" title="Cynomops planirostris">130215</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067777" title="Cynomops abrasus mastivus">7067777</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067778" title="Cynomops paranus milleri">7067778</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=301603" title="Molossus molossus">301603</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067791" title="Molossus molossus molossus">7067791</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=307135" title="Myotis bocagii">307135</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223240" title="Myotis bocagii cupreolus">5223240</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=311767" title="Myotis bombinus">311767</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=311768" title="Myotis bombinus amurensis">311768</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=32051" title="Craseonycteridae">32051</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432482" title="Craseonycteris thonglongyai">432482</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342710" title="Myotis adversus">342710</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=293052" title="Myotis adversus tanimbarensis">293052</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=546484" title="Myotis adversus taiwanensis">546484</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342715" title="Myotis lucifugus">342715</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=507837" title="Myotis lucifugus alascensis">507837</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=588213" title="Myotis lucifugus carissima">588213</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=864246" title="Myotis lucifugus lucifugus">864246</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=864251" title="Myotis lucifugus relictus">864251</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=342721" title="Nyctalus leisleri">342721</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=277064" title="Nyctalus leisleri verrucosus">277064</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=351782" title="Centurio senex">351782</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=167314" title="Centurio senex greenhalli">167314</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353460" title="Myotis brandtii">353460</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146533" title="Myotis brandtii brandtii">6146533</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613502" title="Pteropus pelewensis">3613502</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557499" title="Pteropus pelewensis pelewensis">5557499</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=362948" title="Lasiurus blossevillii">362948</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5925640" title="Lasiurus blossevillii frantzii">5925640</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=369537" title="Aeorestes cinereus">369537</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839505" title="Aeorestes cinereus cinereus">5839505</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=401293" title="Sturnira lilium">401293</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526955" title="Sturnira lilium paulsoni">526955</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=407052" title="Myotis daubentonii">407052</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=828078" title="Myotis daubentonii nathalinae">828078</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=857143" title="Myotis daubentonii daubentonii">857143</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=45655" title="Murina aurata">45655</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146513" title="Murina aurata feae">6146513</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=493731" title="Hipposideros diadema">493731</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067769" title="Hipposideros diadema masoni">7067769</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=50014" title="Plecotus macrobullaris">50014</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=826475" title="Plecotus macrobullaris macrobullaris">826475</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513426" title="Artibeus glaucus">513426</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=513423" title="Artibeus glaucus gnomus">513423</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=556347" title="Artibeus glaucus rosenbergii">556347</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=805986" title="Artibeus glaucus watsoni">805986</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539630" title="Cheiromeles">539630</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539633" title="Cheiromeles torquatus">539633</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539635" title="Cheiromeles parvidens">539635</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=548118" title="Eumops glaucinus">548118</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=446282" title="Eumops glaucinus floridanus">446282</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=554238" title="Pteronotus personatus">554238</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146440" title="Pteronotus personatus psilotis">6146440</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=574742" title="Pteropodidae">574742</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=10730" title="Macroglossus minimus">10730</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=20425" title="Rousettus obliviosus">20425</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37727" title="Balionycteris maculata">37727</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37731" title="Aethalops alecto">37731</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37736" title="Rousettus madagascariensis">37736</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37738" title="Rousettus lanosus">37738</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37742" title="Rousettus aegyptiacus princeps">37742</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37744" title="Rousettus aegyptiacus aegyptiacus">37744</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48401" title="Mirimiri acrodonta">48401</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48402" title="Dobsonia viridis">48402</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48403" title="Dobsonia praedatrix">48403</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48407" title="Dobsonia pannietensis">48407</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48408" title="Dobsonia minor">48408</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48409" title="Dobsonia inermis">48409</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48411" title="Nyctimene vizcaccia">48411</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=48412" title="Nyctimene certans">48412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=67622" title="Pteropus conspicillatus">67622</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=86855" title="Megaloglossus azagnyi">86855</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=89711" title="Styloctenium mindorensis">89711</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=89715" title="Eonycteris robusta">89715</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99586" title="Chironax melanocephalus">99586</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99587" title="Pteropus vetulus">99587</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99590" title="Pteropus woodfordi">99590</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=113368" title="Epomophorus wahlbergi">113368</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=113372" title="Eonycteris spelaea">113372</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=113376" title="Eidolon dupreanum">113376</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=113380" title="Cynopterus brachyotis">113380</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=146346" title="Megaerops wetmorei">146346</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=146354" title="Rousettus spinalatus">146354</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164526" title="Pteralopex atrata">164526</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164530" title="Rousettus amplexicaudatus">164530</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164533" title="Syconycteris australis">164533</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164535" title="Thoopterus nigrescens">164535</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=192010" title="Nyctimene major">192010</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=192012" title="Myonycteris torquata">192012</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=192015" title="Myonycteris relicta">192015</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=200150" title="Ptenochirus minor">200150</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=200154" title="Otopteropus cartilagonodus">200154</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201389" title="Melonycteris fardoulisi maccoyi">201389</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201393" title="Melonycteris fardoulisi mengermani">201393</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201394" title="Melonycteris fardoulisi fardoulisi">201394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201395" title="Melonycteris fardoulisi schouteni">201395</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201402" title="Melonycteris woodfordi woodfordi">201402</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=251394" title="Pteropus pumilus">251394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=251395" title="Pteropus speciosus">251395</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=265188" title="Hypsignathus monstrosus">265188</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=268704" title="Desmalopex microleucopterus">268704</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=270517" title="Sphaerias blanfordi">270517</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=300431" title="Harpyionycteris whiteheadi">300431</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=308607" title="Aethalops aequalis">308607</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=340692" title="Pteropus mariannus">340692</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=340694" title="Pteropus molossinus">340694</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=374689" title="Myonycteris angolensis smithii">374689</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=374690" title="Myonycteris leptodon">374690</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=374695" title="Myonycteris angolensis ruwenzorii">374695</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=375229" title="Megaerops kusnotoi">375229</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=379794" title="Pteropus seychellensis seychellensis">379794</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=383385" title="Pteropus faunulus">383385</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=395328" title="Pteropus scapulatus">395328</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=417528" title="Latidens salimalii">417528</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=423030" title="Pteropus rufus">423030</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=448931" title="Ptenochirus jagori">448931</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=448935" title="Pteropus vampyrus">448935</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=491371" title="Alionycteris paucidentata">491371</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=505801" title="Eonycteris major">505801</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=508054" title="Pteropus seychellensis comorensis">508054</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=509297" title="Cynopterus horsfieldii">509297</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=553120" title="Nanonycteris veldkampii">553120</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=558417" title="Epomops franqueti">558417</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=558420" title="Megaerops niphanae">558420</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=558423" title="Micropteropus pusillus">558423</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=558427" title="Myonycteris brachycephala">558427</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=588290" title="Pteropus giganteus">588290</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=606018" title="Macroglossus sobrinus">606018</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=606019" title="Dyacopterus spadiceus">606019</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610858" title="Pteropus rodricensis">610858</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610860" title="Pteropus tonganus">610860</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610862" title="Eidolon helvum">610862</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610865" title="Melonycteris melanops">610865</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=621143" title="Nyctimene cephalotes">621143</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=630309" title="Pteropus lylei">630309</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635014" title="Aproteles bulmerae">635014</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635022" title="Acerodon celebensis">635022</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=663912" title="Casinycteris argynnis">663912</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673796" title="Pteropus ornatus">673796</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673797" title="Pteropus neohibernicus">673797</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673798" title="Pteropus niger">673798</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673801" title="Pteropus capistratus ennisae">673801</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673804" title="Pteropus personatus">673804</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687483" title="Nyctimene robinsoni">687483</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687485" title="Notopteris macdonaldi">687485</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687496" title="Megaloglossus woermanni">687496</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=695394" title="Harpyionycteris celebensis">695394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=718815" title="Acerodon jubatus">718815</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=740197" title="Desmalopex leucopterus">740197</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=744706" title="Pteropus pohlei">744706</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=767030" title="Haplonycteris fischeri">767030</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787381" title="Epomophorus minor">787381</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=790965" title="Epomophorus gambianus">790965</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=798253" title="Boneia bidens">798253</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=798255" title="Nyctimene aello">798255</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=798258" title="Paranyctimene raptor">798258</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=812217" title="Pteropus dasymallus formosus">812217</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813025" title="Pteropus poliocephalus">813025</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813028" title="Pteropus alecto">813028</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813031" title="Cynopterus sphinx">813031</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813040" title="Pteropus hypomelanus">813040</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813043" title="Pteropus temminckii">813043</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813050" title="Rousettus leschenaultii">813050</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=839849" title="Pteropus macrotis">839849</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1004006" title="Epomophorus labiatus">1004006</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1008968" title="Penthetor lucasi">1008968</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1032365" title="Dobsonia moluccensis">1032365</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1034137" title="Pteropus voeltzkowi">1034137</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1034139" title="Pteropus livingstonii">1034139</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1034141" title="Pteropus aldabrensis">1034141</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1035548" title="Megaerops ecaudatus">1035548</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1072696" title="Cynopterus titthaecheilus">1072696</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613472" title="Pteropus gilliardorum">3613472</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613478" title="Pteropus tuberculatus">3613478</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613479" title="Pteropus tokudae">3613479</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613483" title="Pteropus nitendiensis">3613483</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613491" title="Pteropus pelagicus">3613491</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613494" title="Pteropus yapensis">3613494</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613496" title="Pteropus mahaganus">3613496</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613497" title="Pteropus lombocensis">3613497</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613499" title="Pteropus griseus">3613499</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613517" title="Styloctenium wallacei">3613517</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613524" title="Pteralopex taki">3613524</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613529" title="Scotonycteris ophiodon">3613529</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5553995" title="Casinycteris campomaanensis">5553995</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557498" title="Pteropus rayneri grandis">5557498</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557499" title="Pteropus pelewensis pelewensis">5557499</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557500" title="Pteropus samoensis nawaiensis">5557500</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557501" title="Pteropus admiralitatum colonus">5557501</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557502" title="Pteropus anetianus eotinus">5557502</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5835514" title="Scotonycteris bergmansi">5835514</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839500" title="Scotonycteris zenkeri occidentalis">5839500</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5925630" title="Nyctimene albiventer papuanus">5925630</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=579474" title="Natalus stramineus">579474</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3614036" title="Natalus stramineus mexicanus">3614036</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=581454" title="Emballonuridae">581454</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=73572" title="Coleura seychellensis">73572</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75160" title="Peropteryx kappleri">75160</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75163" title="Peropteryx macrotis">75163</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75166" title="Rhynchonycteris naso">75166</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75168" title="Balantiopteryx plicata">75168</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75171" title="Cormura brevirostris">75171</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75192" title="Saccopteryx leptura">75192</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=75194" title="Taphozous nudiventris">75194</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156176" title="Emballonura atrata">156176</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=164472" title="Emballonura tiavato">164472</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190912" title="Saccopteryx bilineata">190912</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=232377" title="Saccopteryx gymnura">232377</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=232381" title="Saccopteryx canescens">232381</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=391954" title="Diclidurus scutatus">391954</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=426050" title="Emballonura dianae">426050</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432520" title="Balantiopteryx io">432520</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432527" title="Diclidurus ingens">432527</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432529" title="Balantiopteryx infusca">432529</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432531" title="Centronycteris centralis">432531</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432533" title="Peropteryx trinitatis">432533</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=432535" title="Taphozous longimanus">432535</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=451724" title="Taphozous hildegardeae">451724</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=464407" title="Mosia nigrescens">464407</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=464409" title="Emballonura serii">464409</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=468429" title="Saccolaimus flaviventris">468429</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=505799" title="Saccolaimus saccolaimus">505799</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=514588" title="Emballonura raffrayana">514588</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=514592" title="Taphozous australis">514592</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=514602" title="Emballonura beccarii">514602</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=514605" title="Taphozous hilli">514605</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=599538" title="Diclidurus isabellus">599538</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=599540" title="Cyttarops alecto">599540</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=637419" title="Coleura afra">637419</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=652339" title="Taphozous georgianus">652339</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=755426" title="Peropteryx leucoptera">755426</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=846879" title="Centronycteris maximiliani">846879</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=879091" title="Taphozous mauritianus">879091</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1009283" title="Peropteryx sp. ROM 104396">1009283</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1009284" title="Peropteryx sp. RSV 2330">1009284</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1011473" title="Emballonura alecto">1011473</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1011486" title="Taphozous melanopogon">1011486</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1060477" title="Diclidurus albus">1060477</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1073068" title="Emballonura monticola">1073068</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3613554" title="Taphozous perforatus">3613554</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223252" title="Emballonura semicaudata rotensis">5223252</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839514" title="Coleura kibomalandy">5839514</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146405" title="Dhofarella thaleri">6146405</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7656300" title="Peropteryx pallidoptera">7656300</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=584454" title="Miniopterus griveaudi">584454</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=419868" title="Miniopterus griveaudi griveaudi">419868</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=589478" title="Eptesicus nasutus">589478</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5266427" title="Eptesicus nasutus nasutus">5266427</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=60265" title="Scotonycteris zenkeri">60265</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839500" title="Scotonycteris zenkeri occidentalis">5839500</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=608040" title="Pteropus dasymallus">608040</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=812217" title="Pteropus dasymallus formosus">812217</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=609464" title="Pteropus capistratus">609464</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673801" title="Pteropus capistratus ennisae">673801</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=611443" title="Nyctimene albiventer">611443</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5925630" title="Nyctimene albiventer papuanus">5925630</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61865" title="Murina huttoni">61865</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5925644" title="Murina huttoni rubella">5925644</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=635025" title="Rhinolophidae">635025</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37373" title="Rhinolophus simulator">37373</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37375" title="Rhinolophus ruwenzorii">37375</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=71984" title="Rhinolophus monoceros">71984</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=80280" title="Rhinolophus sp. 2 KS-2008">80280</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=80281" title="Rhinolophus sp. 1 KS-2008">80281</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=103773" title="Rhinolophus formosae">103773</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=123718" title="Rhinolophus ferrumequinum korai">123718</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=145561" title="Rhinolophus rouxii rouxii">145561</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=155028" title="Rhinolophus swinnyi">155028</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=155030" title="Rhinolophus shameli">155030</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156729" title="Rhinolophus maclaudi">156729</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=156758" title="Rhinolophus malayanus">156758</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=180047" title="Rhinolophus siamensis">180047</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=180050" title="Rhinolophus chaseni">180050</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=180053" title="Rhinolophus coelophyllus">180053</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=190915" title="Rhinolophus sedulus">190915</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=215186" title="Rhinolophus creaghi">215186</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217409" title="Rhinolophus pearsonii">217409</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=217412" title="Rhinolophus rex">217412</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=263942" title="Rhinolophus fumigatus">263942</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=263944" title="Rhinolophus hildebrandti">263944</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=316933" title="Rhinolophus perditus">316933</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=327527" title="Rhinolophus stheno">327527</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=353435" title="Rhinolophus euryale">353435</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=423033" title="Rhinolophus cornutus">423033</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=460792" title="Rhinolophus paradoxolophus">460792</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=467533" title="Rhinolophus lepidus cuneatus">467533</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=505797" title="Rhinolophus robinsoni">505797</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=597927" title="Rhinolophus alcyone">597927</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610867" title="Rhinolophus hipposideros">610867</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=624281" title="Rhinolophus virgo">624281</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=626350" title="Rhinolophus mehelyi">626350</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=656402" title="Rhinolophus celebensis">656402</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=656410" title="Rhinolophus inops">656410</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=657546" title="Rhinolophus marshalli">657546</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=657548" title="Rhinolophus thomasi">657548</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=662126" title="Rhinolophus borneensis">662126</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=662128" title="Rhinolophus luctus">662128</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=678436" title="Rhinolophus pusillus">678436</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=678438" title="Rhinolophus pumilus">678438</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=747752" title="Rhinolophus rufus">747752</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=747754" title="Rhinolophus subrufus">747754</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759458" title="Rhinolophus denti">759458</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=766060" title="Rhinolophus eloquens">766060</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=766062" title="Rhinolophus landeri">766062</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=766065" title="Rhinolophus blasii">766065</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787393" title="Rhinolophus capensis">787393</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=800388" title="Rhinolophus ferrumequinum quelpartis">800388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=863506" title="Rhinolophus trifoliatus">863506</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867386" title="Rhinolophus clivosus">867386</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867408" title="Rhinolophus affinis">867408</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=880237" title="Rhinolophus yunnanensis">880237</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=914898" title="Rhinolophus blythi">914898</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=994640" title="Rhinolophus beddomei">994640</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1052591" title="Rhinolophus euryotis">1052591</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1052593" title="Rhinolophus arcuatus">1052593</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1052596" title="Rhinolophus philippinensis">1052596</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1052598" title="Rhinolophus megaphyllus">1052598</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1094798" title="Rhinolophus acuminatus">1094798</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1097174" title="Rhinolophus xinanzhongguoensis">1097174</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3614113" title="Rhinolophus yunanensis">3614113</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=3614115" title="Rhinolophus cognatus">3614115</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5340352" title="Rhinolophus darlingi damarensis">5340352</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5340354" title="Rhinolophus darlingi barbetonensis">5340354</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5846388" title="Rhinolophus sinicus sinicus">5846388</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146479" title="Rhinolophus cohenae">6146479</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146483" title="Rhinolophus mabuensis">6146483</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146487" title="Rhinolophus mossambicus">6146487</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146490" title="Rhinolophus smithersi">6146490</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067840" title="Rhinolophus macrotis episcopus">7067840</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=665410" title="Rhinolophus macrotis">665410</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067840" title="Rhinolophus macrotis episcopus">7067840</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=673800" title="Pteropus anetianus">673800</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557502" title="Pteropus anetianus eotinus">5557502</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6788" title="Myzopodidae">6788</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6794" title="Myzopoda aurita">6794</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=660559" title="Myzopoda schliemanni">660559</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687487" title="Melonycteris fardoulisi">687487</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201389" title="Melonycteris fardoulisi maccoyi">201389</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201393" title="Melonycteris fardoulisi mengermani">201393</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201394" title="Melonycteris fardoulisi fardoulisi">201394</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=201395" title="Melonycteris fardoulisi schouteni">201395</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687492" title="Myonycteris angolensis">687492</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=374689" title="Myonycteris angolensis smithii">374689</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=374695" title="Myonycteris angolensis ruwenzorii">374695</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=687555" title="Myotis siligorensis">687555</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=500877" title="Myotis siligorensis alticraniatus">500877</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=716071" title="Eptesicus hottentotus">716071</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5266428" title="Eptesicus hottentotus pallidior">5266428</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756131" title="Sturnira luisi">756131</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526954" title="Sturnira luisi angeli">526954</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526956" title="Sturnira luisi serotinus">526956</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526957" title="Sturnira luisi thomasi">526957</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526958" title="Sturnira luisi vulcanensis">526958</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=526959" title="Sturnira luisi zygomaticus">526959</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756577" title="Myotis escalerai">756577</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067888" title="Myotis escalerai cabrerae">7067888</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=756659" title="Rhinolophus darlingi">756659</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5340352" title="Rhinolophus darlingi damarensis">5340352</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5340354" title="Rhinolophus darlingi barbetonensis">5340354</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759857" title="Mystacinidae">759857</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=604409" title="Mystacina tuberculata">604409</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759858" title="Pteronotus davyi">759858</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146435" title="Pteronotus davyi fulvus">6146435</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=759861" title="Noctilionidae">759861</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=604404" title="Noctilio leporinus">604404</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=604407" title="Noctilio albiventris">604407</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=780066" title="Platyrrhinus lineatus">780066</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=348442" title="Platyrrhinus lineatus nigellus">348442</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=781186" title="Eumops bonariensis">781186</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223237" title="Eumops bonariensis nanus">5223237</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=787376" title="Hipposideros caffer">787376</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=828828" title="Hipposideros caffer tephrus">828828</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813034" title="Rousettus aegyptiacus">813034</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37742" title="Rousettus aegyptiacus princeps">37742</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=37744" title="Rousettus aegyptiacus aegyptiacus">37744</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=813048" title="Megadermatidae">813048</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289141" title="Macroderma gigas">289141</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289146" title="Megaderma lyra">289146</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=289149" title="Megaderma spasma">289149</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=539631" title="Cardioderma cor">539631</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=4118407" title="Saharaderma pseudovampyrus">4118407</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=819861" title="Scotophilus viridis">819861</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=333805" title="Scotophilus viridis nigritellus">333805</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=826863" title="Pipistrellus javanicus">826863</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=703409" title="Pipistrellus javanicus babu">703409</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=842471" title="Corynorhinus townsendii">842471</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=4118324" title="Corynorhinus townsendii australis">4118324</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=846399" title="Miniopterinae">846399</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18883" title="Miniopterus manavi">18883</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=18885" title="Miniopterus macrocneme">18885</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=49458" title="Miniopterus griffithsi">49458</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61862" title="Miniopterus fraterculus">61862</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=61867" title="Miniopterus pusillus">61867</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=198429" title="Miniopterus sororculus">198429</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=306577" title="Miniopterus inflatus">306577</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=306579" title="Miniopterus minor">306579</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=306581" title="Miniopterus propitristis">306581</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=306583" title="Miniopterus tristis">306583</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=316411" title="Miniopterus aelleni">316411</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=316419" title="Miniopterus petersoni">316419</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=319315" title="Miniopterus schreibersii pallidus">319315</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=350059" title="Miniopterus sp. sororculus">350059</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=350060" title="Miniopterus majori">350060</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=350062" title="Miniopterus gleni">350062</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=354311" title="Miniopterus newtonii">354311</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=366155" title="Miniopterus schreibersii schreibersii">366155</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=419868" title="Miniopterus griveaudi griveaudi">419868</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=419869" title="Miniopterus sp. FMNH 172602">419869</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=479523" title="Miniopterus sp. FMNH 167450">479523</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=522098" title="Miniopterus sp. Comoros clade 2">522098</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=598189" title="Miniopterus medius">598189</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=829941" title="Miniopterus magnater">829941</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=996932" title="Miniopterus africanus">996932</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002666" title="Miniopterus orianae oceanensis">1002666</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002668" title="Miniopterus schreibersii blepotis">1002668</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002669" title="Miniopterus orianae bassanii">1002669</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002681" title="Miniopterus australis">1002681</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1002683" title="Miniopterus schreibersii orianae">1002683</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1011476" title="Miniopterus fuliginosus">1011476</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1011491" title="Miniopterus fuscus">1011491</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839510" title="Miniopterus maghrebensis">5839510</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=7067864" title="Miniopterus natalensis arenarius">7067864</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=859140" title="Hipposideros alongensis">859140</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=284367" title="Hipposideros alongensis alongensis">284367</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=596982" title="Hipposideros alongensis sungi">596982</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867388" title="Rhinolophus ferrumequinum">867388</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=123718" title="Rhinolophus ferrumequinum korai">123718</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=800388" title="Rhinolophus ferrumequinum quelpartis">800388</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867394" title="Pipistrellus kuhlii">867394</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5839508" title="Pipistrellus kuhlii kuhlii">5839508</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=867405" title="Pteronotus parnellii">867405</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146439" title="Pteronotus parnellii portoricensis">6146439</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878677" title="Myotis muricola">878677</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878676" title="Myotis muricola browni">878676</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=878679" title="Myotis oxyotus">878679</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=6146532" title="Myotis oxyotus gardneri">6146532</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898241" title="Myotis nesopolus">898241</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898239" title="Myotis nesopolus nesopolus">898239</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=902783" title="Saccolaimus">902783</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=468429" title="Saccolaimus flaviventris">468429</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=505799" title="Saccolaimus saccolaimus">505799</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=905428" title="Hipposideros pomona">905428</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223253" title="Hipposideros pomona gentilis">5223253</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=927279" title="Platyrrhinus helleri">927279</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=873032" title="Platyrrhinus helleri incarum">873032</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=939105" title="Myotis martiniquensis">939105</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=898244" title="Myotis martiniquensis nyctor">898244</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=951266" title="Lophostoma silvicolum">951266</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1030188" title="Lophostoma silvicolum occidentalis">1030188</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=957357" title="Eptesicus isabellinus">957357</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=68493" title="Eptesicus isabellinus isabellinus">68493</a>, <a href="https://tree.opentreeoflife.org/taxonomy/browse?id=68494" title="Eptesicus isabellinus boscai">68494</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=966432" title="Myotis myotis">966432</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=610509" title="Myotis myotis myotis">610509</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=971918" title="Rhinopoma microphyllum">971918</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=1003924" title="Rhinopoma microphyllum kinneari">1003924</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99583" title="Emballonura semicaudata">99583</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5223252" title="Emballonura semicaudata rotensis">5223252</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <al:block><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=99588" title="Pteropus samoensis">99588</a>
+            </al:block>
+        </td>
+        <td><a href="https://tree.opentreeoflife.org/taxonomy/browse?id=5557500" title="Pteropus samoensis nawaiensis">5557500</a>
+        </td>
+    </tr>
+</table>
+</div>
+</body>
+</html>
+

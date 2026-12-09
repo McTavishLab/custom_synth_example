@@ -1,0 +1,335 @@
+ott1011481.tre
+Out-degree	Count
+0	2
+2	1
+ott1018272.tre
+Out-degree	Count
+0	7
+2	6
+ott1018309.tre
+Out-degree	Count
+0	4
+2	3
+ott10326.tre
+Out-degree	Count
+0	6
+2	2
+4	1
+ott1039975.tre
+Out-degree	Count
+0	3
+2	2
+ott1039976.tre
+Out-degree	Count
+0	72
+2	71
+ott1039979.tre
+Out-degree	Count
+0	7
+2	6
+ott1041148.tre
+Out-degree	Count
+0	2
+2	1
+ott1066081.tre
+Out-degree	Count
+0	4
+2	1
+3	1
+ott111029.tre
+Out-degree	Count
+0	3
+2	2
+ott113374.tre
+Out-degree	Count
+0	2
+2	1
+ott113463.tre
+Out-degree	Count
+0	2
+2	1
+ott11533.tre
+Out-degree	Count
+0	4
+2	1
+3	1
+ott158193.tre
+Out-degree	Count
+0	3
+2	2
+ott164525.tre
+Out-degree	Count
+0	2
+2	1
+ott171155.tre
+Out-degree	Count
+0	4
+2	3
+ott190914.tre
+Out-degree	Count
+0	4
+2	3
+ott190919.tre
+Out-degree	Count
+0	5
+2	4
+ott190922.tre
+Out-degree	Count
+0	2
+2	1
+ott221784.tre
+Out-degree	Count
+0	5
+2	2
+3	1
+ott238415.tre
+Out-degree	Count
+0	2
+2	1
+ott267980.tre
+Out-degree	Count
+0	3
+2	2
+ott267985.tre
+Out-degree	Count
+0	4
+2	3
+ott267987.tre
+Out-degree	Count
+0	2
+2	1
+ott268705.tre
+Out-degree	Count
+0	2
+2	1
+ott269229.tre
+Out-degree	Count
+0	2
+2	1
+ott269234.tre
+Out-degree	Count
+0	2
+2	1
+ott289160.tre
+Out-degree	Count
+0	2
+2	1
+ott300977.tre
+Out-degree	Count
+0	3
+2	2
+ott316928.tre
+Out-degree	Count
+0	57
+2	50
+3	3
+ott346841.tre
+Out-degree	Count
+0	3
+2	2
+ott351784.tre
+Out-degree	Count
+0	5
+2	4
+ott351791.tre
+Out-degree	Count
+0	4
+2	3
+ott353068.tre
+Out-degree	Count
+0	4
+2	3
+ott353069.tre
+Out-degree	Count
+0	3
+2	2
+ott401289.tre
+Out-degree	Count
+0	4
+2	1
+3	1
+ott407052.tre
+Out-degree	Count
+0	2
+2	1
+ott447954.tre
+Out-degree	Count
+0	5
+2	2
+3	1
+ott493735.tre
+Out-degree	Count
+0	12
+2	9
+3	1
+ott505793.tre
+Out-degree	Count
+0	4
+2	1
+3	1
+ott533619.tre
+Out-degree	Count
+0	2
+2	1
+ott546388.tre
+Out-degree	Count
+0	3
+2	2
+ott546389.tre
+Out-degree	Count
+0	2
+2	1
+ott5553994.tre
+Out-degree	Count
+0	3
+2	2
+ott558425.tre
+Out-degree	Count
+0	5
+2	4
+ott566103.tre
+Out-degree	Count
+0	3
+3	1
+ott574724.tre
+Out-degree	Count
+0	647
+2	554
+3	21
+4	3
+5	3
+6	1
+25	1
+ott5827928.tre
+Out-degree	Count
+0	2
+2	1
+ott611442.tre
+Out-degree	Count
+0	7
+2	6
+ott635024.tre
+Out-degree	Count
+0	2
+2	1
+ott635025.tre
+Out-degree	Count
+0	69
+2	64
+3	2
+ott663915.tre
+Out-degree	Count
+0	2
+2	1
+ott673514.tre
+Out-degree	Count
+0	3
+2	2
+ott6788.tre
+Out-degree	Count
+0	2
+2	1
+ott687488.tre
+Out-degree	Count
+0	6
+2	5
+ott687492.tre
+Out-degree	Count
+0	2
+2	1
+ott687498.tre
+Out-degree	Count
+0	2
+2	1
+ott690445.tre
+Out-degree	Count
+0	2
+2	1
+ott705008.tre
+Out-degree	Count
+0	4
+2	3
+ott7067906.tre
+Out-degree	Count
+0	2
+2	1
+ott744584.tre
+Out-degree	Count
+0	2
+2	1
+ott759861.tre
+Out-degree	Count
+0	2
+2	1
+ott76926.tre
+Out-degree	Count
+0	2
+2	1
+ott76936.tre
+Out-degree	Count
+0	16
+2	15
+ott813048.tre
+Out-degree	Count
+0	5
+2	2
+3	1
+ott816685.tre
+Out-degree	Count
+0	2
+2	1
+ott824869.tre
+Out-degree	Count
+0	2
+2	1
+ott842479.tre
+Out-degree	Count
+0	2
+2	1
+ott846399.tre
+Out-degree	Count
+0	34
+2	27
+3	3
+ott846882.tre
+Out-degree	Count
+0	3
+2	2
+ott846883.tre
+Out-degree	Count
+0	2
+2	1
+ott859140.tre
+Out-degree	Count
+0	2
+2	1
+ott867388.tre
+Out-degree	Count
+0	2
+2	1
+ott867413.tre
+Out-degree	Count
+0	8
+2	7
+ott876512.tre
+Out-degree	Count
+0	5
+2	4
+ott89718.tre
+Out-degree	Count
+0	2
+2	1
+ott927278.tre
+Out-degree	Count
+0	25
+2	22
+3	1
+ott951264.tre
+Out-degree	Count
+0	5
+2	4
+ott966433.tre
+Out-degree	Count
+0	8
+2	5
+3	1

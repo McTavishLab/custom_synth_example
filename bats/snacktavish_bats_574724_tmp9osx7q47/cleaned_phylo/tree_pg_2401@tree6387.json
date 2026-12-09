@@ -1,0 +1,119 @@
+{
+"became_trivial": {
+"edges": [
+"edge1112261",
+"edge1112282",
+"edge1112063",
+"edge1112071",
+"edge1112102",
+"edge1112146",
+"edge1112045",
+"edge1112214",
+"edge1112308"
+],
+"nodes": [
+"node1112261",
+"node1112282",
+"node1112063",
+"node1112071",
+"node1112102",
+"node1112146",
+"node1112045",
+"node1112214",
+"node1112308"
+]
+},
+"flagged": {
+"edges": [
+"edge1112025",
+"edge1112027",
+"edge1112046"
+],
+"nodes": [
+"node1112025",
+"node1112027",
+"node1112046"
+]
+},
+"mapped_to_taxon_containing_other_mapped_tips": {
+"edges": [
+"edge1112273",
+"edge1112021",
+"edge1112220",
+"edge1112255"
+],
+"nodes": [
+"node1112273",
+"node1112021",
+"node1112220",
+"node1112255"
+]
+},
+"outgroup": {
+"edges": [
+"edge1112008",
+"edge1112315"
+],
+"nodes": [
+"node1112315"
+]
+},
+"replaced_by_arbitrary_node": {
+"edges": [
+"edge1112310"
+],
+"nodes": [
+"node1112310"
+]
+},
+"unmapped_otu": {
+"edges": [
+"edge1112263",
+"edge1112283"
+],
+"nodes": [
+"node1112283",
+"node1112263"
+]
+},
+"unrecognized_ott_id": {
+"edges": [
+"edge1112038",
+"edge1112047",
+"edge1112053",
+"edge1112067",
+"edge1112073",
+"edge1112083",
+"edge1112084",
+"edge1112103",
+"edge1112104",
+"edge1112121",
+"edge1112148",
+"edge1112182",
+"edge1112186",
+"edge1112187",
+"edge1112188",
+"edge1112189",
+"edge1112190"
+],
+"nodes": [
+"node1112038",
+"node1112047",
+"node1112053",
+"node1112067",
+"node1112073",
+"node1112083",
+"node1112084",
+"node1112103",
+"node1112104",
+"node1112121",
+"node1112148",
+"node1112182",
+"node1112186",
+"node1112187",
+"node1112188",
+"node1112189",
+"node1112190"
+]
+}
+}

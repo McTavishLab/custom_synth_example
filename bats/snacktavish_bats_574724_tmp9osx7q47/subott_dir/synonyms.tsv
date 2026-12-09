@@ -1,0 +1,1446 @@
+name	|	uid	|	type	|	uniqname	|	sourceinfo	|	
+? brachyotis	|	201782	|		|		|	gbif:4265427	|	
+? brandti	|	353460	|		|		|	gbif:7261875	|	
+? brevicauda	|	758569	|		|		|	gbif:2433177	|	
+? planirostris	|	1039982	|		|		|	gbif:2433271	|	
+Acerdon	|	635024	|		|		|	gbif:5218701,irmng:1284527	|	
+Adelonycteris	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Aello	|	816685	|		|		|	gbif:2432758,irmng:1016237	|	
+Aeorestes	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Aeorestes cinereus semotus	|	5839506	|		|		|	ncbi:2045283	|	
+Aeorestes cinereus villosissimus	|	5839507	|		|		|	ncbi:2045284	|	
+Aethalodes	|	37733	|		|		|	gbif:2432973,irmng:1292655	|	
+Afropipistrellus	|	977395	|		|		|	gbif:2432218	|	
+Alectops	|	761777	|		|		|	gbif:2433278,irmng:1306267	|	
+Allomops	|	1015445	|		|		|	gbif:2433065,irmng:1017190	|	
+Alobus	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Amblyotis	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Anamygdon	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Anopaia	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Anoura caudifera	|	351792	|		|		|	gbif:5963040,irmng:10458846	|	
+Anoura geoffroyi peruana	|	6146453	|		|		|	gbif:8140031	|	
+Anthorhina	|	761778	|		|		|	gbif:2433199,irmng:1364795	|	
+Anura	|	351791	|		|		|	gbif:5963037,irmng:1299161	|	
+Aquias	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Archaeonycterididae	|	3614147	|		|		|	gbif:4832027,irmng:118353	|	
+Arctibeus	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Arctibius	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Aristippe	|	190922	|		|		|	gbif:2432562,irmng:1023306	|	
+Artibacus	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Artibaeus	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Artibeus (Dermanura) incomitatus	|	658640	|		|		|	ncbi:594609	|	
+Artibeus aequatorialis	|	635768	|		|		|	gbif:8022257	|	
+Artibeus aztecus major	|	1039987	|		|		|	gbif:7632206	|	
+Artibeus bogotensis	|	130225	|		|		|	ncbi:409017,gbif:7793116	|	
+Artibeus cinereus bogotensis	|	130225	|		|		|	ncbi:409017,gbif:7793116	|	
+Artibeus cinereus rosenbergii	|	556347	|		|		|	ncbi:362872	|	
+Artibeus fuliginosus	|	513451	|		|		|	ncbi:40228,gbif:2433259	|	
+Artibeus glaucus bogotensis	|	130225	|		|		|	ncbi:409017	|	
+Artibeus glaucus rosenbergi	|	556347	|		|		|	ncbi:362872	|	
+Artibeus gnomus	|	513423	|		|		|	ncbi:40227,gbif:4832191	|	
+Artibeus incomitatus	|	658640	|		|		|	ncbi:594609	|	
+Artibeus jamaicensis planirostris	|	1039982	|		|		|	gbif:2433271	|	
+Artibeus jamaicensis schwartzi	|	62481	|		|		|	gbif:8038457	|	
+Artibeus jamaicensis trinitatis	|	62482	|		|		|	ncbi:406812	|	
+Artibeus lituratus intermedius	|	805981	|		|		|	ncbi:51014	|	
+Artibeus nanus	|	513447	|		|		|	gbif:8263789	|	
+Artibeus phaeotis nanus	|	513447	|		|		|	gbif:8263789	|	
+Artibeus phaeotis palatinus	|	513447	|		|		|	gbif:8263789	|	
+Artibeus phaeotis phaeotis	|	513447	|		|		|	gbif:8263789	|	
+Artibeus phaeotis ravus	|	1016359	|		|		|	gbif:7439917	|	
+Artibeus rava	|	1016359	|		|		|	gbif:7439917	|	
+Artibeus rosenbergi	|	556347	|		|		|	gbif:7719378	|	
+Artibeus rosenbergii	|	556347	|		|		|	ncbi:362872	|	
+Artibeus sp. PAL-2006	|	130225	|		|		|	ncbi:409017	|	
+Artibeus toltecus hesperus	|	362821	|		|		|	gbif:4832190	|	
+Artibeus toltecus toltecus	|	362821	|		|		|	gbif:4832190	|	
+Artibeus watsoni	|	805986	|		|		|	ncbi:51016	|	
+Artibius	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Artiboeus	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Artobius	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Artrozous	|	238415	|		|		|	gbif:2432337,irmng:1275782	|	
+Asellia stoliczkana	|	791905	|		|		|	gbif:2432598	|	
+Asellia tridens italosomalica	|	6146412	|		|		|	gbif:8123704	|	
+Atalapha	|	447954	|		|		|	gbif:2432584,irmng:1294744	|	
+Atalapha borealis	|	61860	|		|		|	gbif:5218543	|	
+Atalapha borealis seminola	|	635121	|		|		|	gbif:5218539	|	
+Atalapha egregia	|	297963	|		|		|	gbif:5218547	|	
+Atalapha pfeifferi	|	3613709	|		|		|	gbif:5707209	|	
+Atalpha borealis seminola	|	635121	|		|		|	gbif:5218539	|	
+Attalepharca	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Aussipterus	|	3614191	|		|		|	gbif:3239733,irmng:1023224	|	
+Austronomus	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Austronomus australis	|	3613948	|		|		|	ncbi:1582105	|	
+Aëllo	|	816685	|		|		|	irmng:1016237	|	
+Baeodon	|	76932	|		|		|	gbif:2432269,irmng:1003520	|	
+Baeodon alleni	|	76933	|		|		|	ncbi:153295	|	
+Balionycteris seimundi	|	37727	|		|		|	ncbi:77229	|	
+Barbastella communis	|	647747	|		|		|	gbif:2432582	|	
+Barbastella daubentoni	|	647747	|		|		|	gbif:2432582	|	
+Barbastella leucomelas darjelingensis	|	709474	|		|		|	ncbi:999320	|	
+Barbastella sp. KK-2018	|	7067850	|		|		|	ncbi:2505956	|	
+Barbastella sp. beijingensis	|	911449	|		|		|	ncbi:452650	|	
+Barbastellus	|	867401	|		|		|	gbif:2432515,irmng:1346871	|	
+Bare-backed rousette	|	146354	|		|		|	ncbi:414523	|	
+Barticonycteris	|	599551	|		|		|	gbif:4265378,irmng:1167467	|	
+Barticonycteris daviesi	|	201779	|		|		|	gbif:4265381	|	
+Bauereus dubiaquercus	|	127235	|		|		|	ncbi:249033	|	
+Bauerus dubiaquercus	|	127235	|		|		|	ncbi:249033,gbif:4265862,irmng:10710255	|	
+Bdelygma	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Boneia	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Brachyotis	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Brachyotus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Brachyphylla pumila	|	179312	|		|		|	ncbi:290571	|	
+Brachyphyllum	|	761774	|		|		|	gbif:2433231,irmng:1037943	|	
+Cabreramops	|	127239	|		|		|	gbif:2433000,irmng:1028441	|	
+Caelops	|	1011481	|		|		|	gbif:2432605,irmng:1355553	|	
+Callinycteris	|	113370	|		|		|	gbif:2432966,irmng:1041475	|	
+Capaccinus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Carollia colombiana	|	758569	|		|		|	gbif:2433177	|	
+Carponycteris	|	10725	|		|		|	gbif:2432780,irmng:1287938	|	
+Casinycteris ophiodon	|	3613529	|		|		|	gbif:7642785	|	
+Cateorus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Celaeno	|	759856	|		|		|	gbif:2433342,irmng:1112354	|	
+Celano	|	759856	|		|		|	gbif:2433342,irmng:1112354	|	
+Centurio greenhalli	|	167314	|		|		|	ncbi:280973	|	
+Cephalotes	|	611442	|		|		|	irmng:1272224	|	
+Cephalotes aello	|	798255	|		|		|	gbif:5218630	|	
+Cephalotes minor	|	48408	|		|		|	gbif:2432825	|	
+Cephalotes teniotis	|	190910	|		|		|	gbif:2433009	|	
+Cephalotes viridis	|	48402	|		|		|	gbif:2432827	|	
+Cephalotus	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Cercopterus	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Cerivoula	|	493735	|		|		|	gbif:2432534,irmng:1199337	|	
+Chaerephon bivittata	|	3613970	|		|		|	irmng:10460476	|	
+Chaerephon elphicki	|	5839520	|		|		|	ncbi:1495468	|	
+Chaerephon langi	|	5839518	|		|		|	ncbi:1495466	|	
+Chaerephon leucostigma	|	956751	|		|		|	gbif:4266488	|	
+Chaerephon limbatus	|	5839521	|		|		|	ncbi:1495464	|	
+Chaerephon naivashae	|	5839519	|		|		|	ncbi:1495465	|	
+Chaerephon plicata	|	682737	|		|		|	irmng:10598182	|	
+Chaerephon pumila	|	1079628	|		|		|	ncbi:242384,irmng:11369654	|	
+Chaerephon russata	|	3613962	|		|		|	irmng:10233700	|	
+Chaerephon sp. TTN-2010a	|	482058	|		|		|	ncbi:797723	|	
+Chaerophon	|	417717	|		|		|	gbif:2433028,irmng:1200069	|	
+Chalinolobus alboguttatus	|	3613630	|		|		|	gbif:4266157,irmng:10691559	|	
+Chalinolobus argentatus	|	235402	|		|		|	ncbi:909367,gbif:4266162,irmng:10710256	|	
+Chalinolobus beatrix	|	176329	|		|		|	ncbi:177182,gbif:4266153,irmng:10594947	|	
+Chalinolobus egeria	|	235416	|		|		|	gbif:4266163,irmng:10228592	|	
+Chalinolobus gleni	|	3613629	|		|		|	gbif:4266154,irmng:10594948	|	
+Chalinolobus gouldi	|	119979	|		|		|	ncbi:258889	|	
+Chalinolobus kenyacola	|	3613627	|		|		|	gbif:4266164,irmng:11260012	|	
+Chalinolobus poensis	|	582931	|		|		|	ncbi:258909,gbif:4266160,irmng:10662747	|	
+Chalinolobus signifer	|	905052	|		|		|	irmng:10769275	|	
+Chalinolobus superbus	|	3613633	|		|		|	gbif:7811464,irmng:10598897	|	
+Chalinolobus variegatus	|	62950	|		|		|	ncbi:909369,irmng:10226470	|	
+Chilonatalus micropus brevimanus	|	6795	|		|		|	gbif:7261725	|	
+Chilonatalus micropus macer	|	6146444	|		|		|	gbif:7977021	|	
+Chilonatalus micropus micropus	|	6795	|		|		|	gbif:7261725	|	
+Chilonycteris	|	867413	|		|		|	gbif:2432761,irmng:1386269	|	
+Chilonycteris gymnonotus	|	554240	|		|		|	gbif:5218624	|	
+Chilophylla	|	1011481	|		|		|	gbif:2432605,irmng:1355553	|	
+Chiroderma bidens	|	842098	|		|		|	gbif:8412031	|	
+Chiromeles	|	539630	|		|		|	gbif:2433026,irmng:1279602	|	
+Chiropetes	|	539630	|		|		|	gbif:2433026,irmng:1279602	|	
+Chiropotes	|	539630	|		|		|	irmng:1279602	|	
+Chiroptera environmental sample	|	7067931	|		|		|	ncbi:1617258	|	
+Choeroniscus intermedius	|	596426	|		|		|	gbif:2433158,irmng:11215795	|	
+Choeroniscus sp. ELC-2011	|	485771	|		|		|	ncbi:999943	|	
+Choeronycteris godmani	|	503371	|		|		|	gbif:2433161	|	
+Choeronycteris minor	|	596426	|		|		|	gbif:2433158	|	
+Chrotoptems	|	792614	|		|		|	gbif:2433181,irmng:1278140	|	
+Chrotopterus	|	658345	|		|		|	gbif:2433308,irmng:1017327	|	
+Chrotopterus	|	951264	|		|		|	gbif:3239770,irmng:1362234	|	
+Chrotopterus carrikeri	|	856239	|		|		|	gbif:5706811	|	
+Chrysonycteris	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Chrysopteron	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Cistugo leseuri	|	488515	|		|		|	ncbi:265731	|	
+Cistugo seabrai	|	533601	|		|		|	ncbi:712048,irmng:10674473	|	
+Cnephaeus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Coelophyllus	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Coelops frithi	|	1011482	|		|		|	ncbi:187002,irmng:10238612	|	
+Coleura sp. SJP-2012	|	5839514	|		|		|	ncbi:1244808	|	
+Colëura	|	846882	|		|		|	irmng:1360098	|	
+Comastes	|	238419	|		|		|	gbif:2432384,irmng:1282615,irmng:1199626	|	
+Common sheathtail bat	|	652339	|		|		|	ncbi:13281	|	
+Complexe mystacinus brandti	|	353460	|		|		|	gbif:7261875	|	
+Corinorhinus	|	346841	|		|		|	gbif:2432583,irmng:1354721	|	
+Corvira	|	927278	|		|		|	gbif:2433322,irmng:1207574	|	
+Corvira bidens	|	756134	|		|		|	gbif:2433323	|	
+Corynorhinus megalotis mexicanus	|	226087	|		|		|	gbif:2432488	|	
+Corynorhinus phyllotis	|	401287	|		|		|	gbif:2432525	|	
+Cyanopterus	|	574740	|		|		|	gbif:2432832,irmng:1432272	|	
+Cyclorhina	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Cynomops greenhalli mexicanus	|	3613953	|		|		|	ncbi:1833835	|	
+Cynomops mastivus	|	7067777	|		|		|	ncbi:1833836	|	
+Cynomops milleri	|	7067778	|		|		|	ncbi:1833840,gbif:8818135	|	
+Cynonicteris	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Cynonycteris	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Cynonycteris brachycephala	|	558427	|		|		|	gbif:2432941	|	
+Cynonycteris torquata	|	192012	|		|		|	gbif:2432942	|	
+Cynopterus JLE sp. A BOLD:AAA9308	|	4118413	|		|		|	ncbi:1158921	|	
+Cynopterus blanfordi	|	270517	|		|		|	gbif:2432915	|	
+Cynopterus horsfieldi	|	509297	|		|		|	ncbi:298109,irmng:10231644	|	
+Cynopterus lucasi	|	1008968	|		|		|	gbif:2432933	|	
+Cynopterus marginatus nigrescens	|	164535	|		|		|	gbif:2432784	|	
+Cynopterus spadiceus	|	606019	|		|		|	gbif:2432776	|	
+Cynopterus titthaecheileus	|	1072696	|		|		|	gbif:2432833,irmng:10231645	|	
+Dasypterus	|	447954	|		|		|	gbif:2432584,irmng:1294744	|	
+Dasypterus ega xanthinus	|	447957	|		|		|	gbif:5218541	|	
+Dasypterus intermedius floridanus (Miller, 1902)	|	7067854	|		|		|	ncbi:2066583	|	
+Declidurus	|	353068	|		|		|	gbif:2433089,irmng:1208598	|	
+Depanycteris	|	353068	|		|		|	gbif:2433089,irmng:1208598	|	
+Depanycteris isabella	|	599538	|		|		|	gbif:2433093	|	
+Dermanura	|	289155	|		|		|	irmng:1385055	|	
+Dermanura anderseni	|	805983	|		|		|	ncbi:51015,gbif:4832188,irmng:10676055	|	
+Dermanura azteca	|	1039987	|		|		|	ncbi:40239,gbif:7632206	|	
+Dermanura cinerea	|	513419	|		|		|	ncbi:40224,gbif:8234645	|	
+Dermanura eva	|	289157	|		|		|	gbif:2433272	|	
+Dermanura glauca	|	513426	|		|		|	ncbi:40226,gbif:4832192,irmng:10674306	|	
+Dermanura glauca rosenbergi	|	556347	|		|		|	ncbi:362872	|	
+Dermanura gnoma	|	513423	|		|		|	ncbi:40227,gbif:4832191,irmng:10685184	|	
+Dermanura phaeotis	|	513447	|		|		|	ncbi:40229,gbif:8263789	|	
+Dermanura rosenbergi	|	556347	|		|		|	ncbi:362872,gbif:7719378	|	
+Dermanura tolteca	|	362821	|		|		|	ncbi:40240,gbif:4832190,irmng:10672788	|	
+Dermanura watsoni	|	805986	|		|		|	ncbi:51016,irmng:10679133	|	
+Dermonotus	|	867413	|		|		|	gbif:2432761,irmng:1386269	|	
+Desmalopex	|	813030	|		|		|	irmng:1362106	|	
+Desmodon	|	456414	|		|		|	irmng:1304751	|	
+Desmodus magnus	|	3613585	|		|		|	gbif:4969129	|	
+Desmodus youngi	|	1060472	|		|		|	gbif:2433319	|	
+Dichromyotis	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Dinops	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Diphidia	|	792616	|		|		|	gbif:2433172,irmng:1417890	|	
+Diphilla	|	792616	|		|		|	gbif:2433172,irmng:1417890	|	
+Diphydia	|	792616	|		|		|	gbif:2433172,irmng:1417890	|	
+Dirias	|	759856	|		|		|	gbif:2433342,irmng:1112354	|	
+Discopus	|	264809	|		|		|	gbif:2432560,irmng:1034898	|	
+Discopus denticulus	|	388462	|		|		|	gbif:2432561	|	
+Disopes	|	266856	|		|		|	gbif:2433042,irmng:1377965	|	
+Dolichophyllum	|	658351	|		|		|	gbif:2433179,irmng:1305280	|	
+Dolychophyllum	|	658351	|		|		|	gbif:2433179,irmng:1305280	|	
+Drepanycteris	|	353068	|		|		|	gbif:2433089,irmng:1208598	|	
+Dynops	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Dysopes	|	127239	|		|		|	gbif:2433000,irmng:1028441	|	
+Dysopes	|	266856	|		|		|	gbif:2433042,irmng:1377965	|	
+Dysopes aurispinosus	|	705003	|		|		|	gbif:2433061	|	
+Dysopes glaucinus	|	548118	|		|		|	gbif:2432991	|	
+Dysopes mops	|	598195	|		|		|	gbif:2433072	|	
+Dysopes pumilus	|	1079628	|		|		|	gbif:5707216	|	
+Dysops	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Dysopus	|	266856	|		|		|	gbif:2433042,irmng:1377965	|	
+Edostoma	|	456414	|		|		|	irmng:1304751	|	
+Eidolon dupraenum	|	113376	|		|		|	ncbi:58063	|	
+Eidolon helvum dupraenum	|	113376	|		|		|	ncbi:58063	|	
+Eleutherura	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Embalanura	|	781536	|		|		|	gbif:2433119,irmng:1033474	|	
+Emballontura	|	781536	|		|		|	gbif:2433119,irmng:1033474	|	
+Emballonura afra	|	637419	|		|		|	gbif:2433088	|	
+Emballonura brevirostris	|	75171	|		|		|	gbif:2433102	|	
+Emballonura macrotis	|	75163	|		|		|	gbif:2433140	|	
+Emballonura sulcata	|	99583	|		|		|	irmng:10998063	|	
+Enchisthenes hartii	|	927292	|		|		|	ncbi:27654,gbif:4265356,irmng:11320779	|	
+Eomops	|	839608	|		|		|	gbif:5218708,irmng:1286369	|	
+Epomophorus anchietae	|	3613544	|		|		|	gbif:4265711	|	
+Epomophorus buettikoferi	|	3613510	|		|		|	gbif:2432803	|	
+Epomophorus dobsonii	|	3613509	|		|		|	gbif:4265627	|	
+Epomophorus franqueti	|	558417	|		|		|	gbif:2432802	|	
+Epomophorus macrocephalus angolensis	|	3613513	|		|		|	gbif:2432786	|	
+Epomophorus pusillus	|	558423	|		|		|	gbif:2432978	|	
+Epomophorus veldkampii	|	553120	|		|		|	gbif:4265712	|	
+Epomops dobsoni	|	3613509	|		|		|	ncbi:1812330,irmng:10419463	|	
+Eppsinycteris anglica	|	4118401	|		|		|	gbif:9339659	|	
+Eptesicops	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Eptesicus JLE sp. A	|	1022379	|		|		|	ncbi:867837	|	
+Eptesicus alaschanicus	|	709480	|		|		|	gbif:4266280	|	
+Eptesicus anatolicus	|	626352	|		|		|	ncbi:342861,gbif:5787592	|	
+Eptesicus andersoni	|	589481	|		|		|	ncbi:568173	|	
+Eptesicus andersoni andersoni	|	589481	|		|		|	ncbi:568173	|	
+Eptesicus atratus	|	493714	|		|		|	gbif:7261816	|	
+Eptesicus baverstocki	|	3613796	|		|		|	gbif:4266269,irmng:11353588	|	
+Eptesicus bobrinskii	|	873668	|		|		|	irmng:10226471	|	
+Eptesicus borealis	|	493714	|		|		|	gbif:7261816	|	
+Eptesicus boscai	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus brunneus	|	176321	|		|		|	ncbi:177184,gbif:7868202,irmng:10938336	|	
+Eptesicus capensis	|	781533	|		|		|	ncbi:110938,irmng:10226492	|	
+Eptesicus darlingtoni	|	739212	|		|		|	gbif:4266263,irmng:10792243	|	
+Eptesicus demissus	|	1059877	|		|		|	gbif:4266017,irmng:11234963	|	
+Eptesicus dimissus	|	1059877	|		|		|	ncbi:712050,gbif:4266017	|	
+Eptesicus douglasi	|	3613801	|		|		|	gbif:4266268	|	
+Eptesicus douglasorum	|	3613801	|		|		|	gbif:4266268,irmng:11038590	|	
+Eptesicus finlaysoni	|	3614139	|		|		|	gbif:4266265,irmng:10531303	|	
+Eptesicus flavescens	|	3613788	|		|		|	gbif:4265926,irmng:10226494	|	
+Eptesicus guineensis	|	3613785	|		|		|	ncbi:1332054,irmng:10228890	|	
+Eptesicus incisivus	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus insularis	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus intermedius	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus isabellinus	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus kuhlii	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus malagasyensis	|	450562	|		|		|	ncbi:1162379	|	
+Eptesicus matroka	|	514381	|		|		|	ncbi:1162378,gbif:4266014	|	
+Eptesicus melckorum	|	7067901	|		|		|	ncbi:1578731	|	
+Eptesicus melckorum	|	781533	|		|		|	gbif:4265910	|	
+Eptesicus meridionalis	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus mirza	|	589485	|		|		|	ncbi:568171	|	
+Eptesicus nilsonii	|	493714	|		|		|	ncbi:59451	|	
+Eptesicus nilssoni	|	493714	|		|		|	ncbi:59451,irmng:10979896	|	
+Eptesicus ognevi	|	589483	|		|		|	ncbi:568172	|	
+Eptesicus okenii	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus pachyomus andersoni	|	589481	|		|		|	ncbi:568173	|	
+Eptesicus pachyomus pachyomus	|	5266422	|		|		|	ncbi:1332049	|	
+Eptesicus pachyomus pallens	|	5266423	|		|		|	ncbi:1332050	|	
+Eptesicus pallidior	|	716071	|		|		|	ncbi:258906	|	
+Eptesicus pumilus	|	3613800	|		|		|	gbif:4266262,irmng:10940780	|	
+Eptesicus pumilus caurinus	|	3614199	|		|		|	gbif:4266266	|	
+Eptesicus pumilus vulturnus	|	687559	|		|		|	gbif:4266261	|	
+Eptesicus rendalli	|	687562	|		|		|	ncbi:258943,irmng:10228895	|	
+Eptesicus rufescens	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus serotine	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus somalicus	|	826854	|		|		|	ncbi:258944,irmng:10952907	|	
+Eptesicus somalicus malagasyensis	|	450562	|		|		|	ncbi:1162379	|	
+Eptesicus tenuipinnis	|	450792	|		|		|	ncbi:1238368,irmng:11220181	|	
+Eptesicus transylvanus	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus troughtoni	|	3614182	|		|		|	gbif:4266264,irmng:11388098	|	
+Eptesicus turcomanus	|	589487	|		|		|	ncbi:568170	|	
+Eptesicus typus	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus wiedii	|	15443	|		|		|	gbif:2432359	|	
+Eptesicus zuluensis	|	450569	|		|		|	ncbi:1162377,gbif:4265935	|	
+Erophylla bombifrons	|	534168	|		|		|	irmng:10590506	|	
+Eucheira	|	289145	|		|		|	gbif:2433350,irmng:1379450	|	
+Eudmna	|	76924	|		|		|	gbif:2432578,irmng:1290618	|	
+Eumops bonariensis bonariensis	|	781186	|		|		|	gbif:2432996	|	
+Eumops bonariensis delticus	|	6146426	|		|		|	gbif:8298670	|	
+Eumops floridanus	|	446282	|		|		|	ncbi:507607,gbif:5787307	|	
+Eumops geijskesi	|	633528	|		|		|	gbif:2432992	|	
+Eumops glaucinus glaucinus	|	548118	|		|		|	gbif:2432991	|	
+Eumops nanus	|	5223237	|		|		|	ncbi:1246553,gbif:8033239	|	
+Eunycteris	|	813030	|		|		|	gbif:2432854,irmng:1362106	|	
+Euryalus	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Euvespertilio	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Euvesperugo	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Exochurus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Falsistrellus petersi	|	3614193	|		|		|	ncbi:1310230,gbif:4266078,irmng:10544945	|	
+Furia	|	1060467	|		|		|	gbif:2432768,irmng:1013718	|	
+Furia horrens	|	1060469	|		|		|	gbif:2432769	|	
+Furripterus	|	1060467	|		|		|	gbif:2432768,irmng:1013718	|	
+Gelasinus	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Glauconycteris alboguttatus	|	3613630	|		|		|	irmng:10595594	|	
+Glauconycteris floweri	|	3613787	|		|		|	gbif:2432374	|	
+Glauconycteris superba	|	3613633	|		|		|	gbif:7811464	|	
+Glischropus rosseti	|	964601	|		|		|	gbif:2432460	|	
+Gloionycteris	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Glossonycteris	|	351791	|		|		|	gbif:5963037,irmng:1299161	|	
+Glossophaga caudifer	|	351792	|		|		|	gbif:5963040	|	
+Glossophaga leachi	|	227303	|		|		|	ncbi:177160	|	
+Glossophagus	|	876512	|		|		|	gbif:2433191,irmng:1013335	|	
+Guandira	|	843661	|		|		|	gbif:2433170,irmng:1305121	|	
+Haematonycteris	|	792616	|		|		|	gbif:2433172,irmng:1417890	|	
+Harpiocephalus tubinaris	|	233915	|		|		|	gbif:2432332	|	
+Harpiola	|	190905	|		|		|	irmng:1299585	|	
+Harpya	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Harpyia	|	611442	|		|		|	irmng:1272224	|	
+Harpyiocephalus	|	842479	|		|		|	gbif:2432379,irmng:1281261	|	
+Harpyiocephalus hilgendorfi	|	448966	|		|		|	gbif:4266033	|	
+Harpyja	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Hemiderma	|	1039979	|		|		|	gbif:2433174,irmng:1384754	|	
+Hemiderma brevicauda	|	1039980	|		|		|	gbif:2433176	|	
+Hemiderma perspicillatum	|	1039980	|		|		|	gbif:2433176	|	
+Hemiderma subrufum	|	587100	|		|		|	gbif:2433175	|	
+Hesperomyotis	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Hipposiderinae	|	316928	|		|		|	ncbi:186994	|	
+Hipposideros CMF sp. C	|	1022381	|		|		|	ncbi:867830	|	
+Hipposideros armiger terasensis	|	316918	|		|		|	ncbi:186991	|	
+Hipposideros ater nicobarulae	|	6146419	|		|		|	gbif:5787300	|	
+Hipposideros bicolor 131	|	619171	|		|		|	ncbi:869068	|	
+Hipposideros bicolor 131 KHz	|	619171	|		|		|	ncbi:869068	|	
+Hipposideros bicolor 142	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros bicolor 142 KHz	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros bicolor atrox	|	6146415	|		|		|	gbif:8379834	|	
+Hipposideros bicolor macrobullatus	|	3614060	|		|		|	gbif:5218567	|	
+Hipposideros bicolor-131	|	619171	|		|		|	ncbi:869068	|	
+Hipposideros bicolor-142	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros bicolor31	|	619171	|		|		|	ncbi:869068	|	
+Hipposideros caffer ruber	|	432538	|		|		|	ncbi:463808	|	
+Hipposideros cf. bicolor ABBM049-05	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros cf. bicolor ABBSI008-04	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros cf. bicolor BOLD:AAC0445	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros cf. bicolor CMF-2010	|	619159	|		|		|	ncbi:869067	|	
+Hipposideros cf. pomona BOLD:AAM0883	|	1092749	|		|		|	ncbi:1007696	|	
+Hipposideros cineraceus durgadasi	|	3614076	|		|		|	gbif:5706909	|	
+Hipposideros collongensis	|	3614056	|		|		|	gbif:9445174	|	
+Hipposideros cryptovalorona	|	5835516	|		|		|	ncbi:1699535	|	
+Hipposideros diadema inornatus	|	3614061	|		|		|	gbif:5706883	|	
+Hipposideros gentilis atrox	|	6146415	|		|		|	gbif:8379834	|	
+Hipposideros larvatus grandis	|	566106	|		|		|	gbif:5706907	|	
+Hipposideros pendleburyi	|	1022383	|		|		|	ncbi:867831,gbif:7523862	|	
+Hipposideros sabanus	|	486451	|		|		|	gbif:5218603,irmng:10768256	|	
+Hipposideros schistaceus	|	485282	|		|		|	gbif:5218555,irmng:10238918	|	
+Hipposideros sp. FMNH 175970	|	5835516	|		|		|	ncbi:1699535	|	
+Hipposideros sp. FMNH 184173	|	5835516	|		|		|	ncbi:1699535	|	
+Hipposideros sp. bicolor31	|	619171	|		|		|	ncbi:869068	|	
+Hipposideros turpis pendleburyi	|	1022383	|		|		|	gbif:7523862	|	
+Hipposideros turpis turpis	|	1076845	|		|		|	gbif:5218595	|	
+Hipposiderus	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Histiophorus	|	843662	|		|		|	irmng:1423213	|	
+Histiops	|	842067	|		|		|	gbif:5429070,irmng:1292052	|	
+Histiotus maculatus	|	76925	|		|		|	gbif:2432579	|	
+Histiotus stocki	|	3613720	|		|		|	gbif:9203757	|	
+Hyonycteris	|	267979	|		|		|	gbif:2432772,irmng:1301963	|	
+Hypoderma	|	988790	|		|		|	gbif:2432820,irmng:1382076	|	
+Hypoderma moluccensis	|	1032365	|		|		|	gbif:2432822	|	
+Hypodermis	|	988790	|		|		|	gbif:2432820,irmng:1382076	|	
+Hypsignatus	|	265191	|		|		|	gbif:2432957,irmng:1283894	|	
+Hypsugo CMF sp. A	|	1022387	|		|		|	ncbi:867833	|	
+Hypsugo alashanicus	|	709480	|		|		|	ncbi:999321	|	
+Hypsugo crassulus	|	136222	|		|		|	ncbi:1286224,gbif:4266290	|	
+Hypsugo crassulus bellieri	|	136262	|		|		|	ncbi:2608640	|	
+Hypsugo eisentrauti	|	635106	|		|		|	ncbi:258920,gbif:4266296	|	
+Hypsugo nanus	|	286103	|		|		|	ncbi:568927	|	
+Hypsugo sp. KMN-2014	|	5835527	|		|		|	ncbi:1578732	|	
+Hysignathus	|	265191	|		|		|	gbif:2432957,irmng:1283894	|	
+Ischnoglossa	|	111029	|		|		|	gbif:2433311,irmng:1034864	|	
+Ischnoglossa nivalis	|	493740	|		|		|	gbif:2433317	|	
+Isotus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Istiophora	|	843662	|		|		|	gbif:2433299,irmng:1423213	|	
+Istiophorus	|	843662	|		|		|	gbif:2433299,irmng:1423213	|	
+Istiophorus flavescens	|	842058	|		|		|	gbif:2433307	|	
+Kehelvoulha	|	493735	|		|		|	gbif:2432534,irmng:1199337	|	
+Kerivoula aerosa	|	3613694	|		|		|	gbif:4266272,irmng:10226458	|	
+Kerivoula atrox	|	3613695	|		|		|	gbif:4266274,irmng:10909966	|	
+Kerivoula hardwickei	|	6790	|		|		|	irmng:10228863	|	
+Kerivoula jagori	|	25394	|		|		|	gbif:4266273,irmng:10228865	|	
+Kerivoula jagorii	|	25394	|		|		|	irmng:10228865	|	
+Kerivoula papilosa	|	493736	|		|		|	ncbi:59455	|	
+Kerivoula papuensis	|	3613696	|		|		|	gbif:4266271,irmng:10228867	|	
+Kerivoula poensis	|	582931	|		|		|	gbif:4266160	|	
+Kerivoula smithi	|	3613766	|		|		|	irmng:10858847	|	
+Kerivoulha	|	493735	|		|		|	gbif:2432534,irmng:1199337	|	
+Kiodotus	|	10725	|		|		|	gbif:2432780,irmng:1287938	|	
+Kirivoula	|	493735	|		|		|	gbif:2432534,irmng:1199337	|	
+Koopmania	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Koopmania concolor	|	513416	|		|		|	ncbi:40225,irmng:10920181	|	
+Laephotis namibiensis	|	11548	|		|		|	ncbi:258927	|	
+Lamingtona	|	867401	|		|		|	gbif:2432515,irmng:1346871	|	
+Lampronycteris brachyotis	|	201782	|		|		|	ncbi:148063,gbif:4265427	|	
+Lasiurus borealis salinae	|	3613713	|		|		|	gbif:5707203	|	
+Lasiurus cinereus	|	369537	|		|		|	ncbi:257879,gbif:5218544,irmng:10588615	|	
+Lasiurus cinereus cinereus	|	5839505	|		|		|	ncbi:1673613	|	
+Lasiurus cinereus semotus	|	5839506	|		|		|	ncbi:2045283	|	
+Lasiurus cinereus villosissimus	|	5839507	|		|		|	ncbi:2045284	|	
+Lasiurus ega	|	635119	|		|		|	ncbi:258928,gbif:5218540	|	
+Lasiurus egregius	|	297963	|		|		|	ncbi:461400,gbif:5218547,irmng:10226499	|	
+Lasiurus frantzii	|	5925640	|		|		|	ncbi:1691932	|	
+Lasiurus golliheri	|	3613708	|		|		|	gbif:9333140	|	
+Lasiurus insularis	|	3613711	|		|		|	ncbi:1691930,gbif:5707198,irmng:11389765	|	
+Lasiurus intermedius	|	170073	|		|		|	ncbi:592573,gbif:5218549,irmng:10976609	|	
+Lasiurus intermedius floridanus	|	7067854	|		|		|	ncbi:2066583	|	
+Lasiurus intermedius insularis	|	3613711	|		|		|	ncbi:1691930,gbif:5707198	|	
+Lasiurus seminolus pfeifferi	|	3613709	|		|		|	ncbi:1691931	|	
+Lasiurus xanthinus	|	447957	|		|		|	ncbi:72131,gbif:5218541	|	
+Leiponyx	|	113374	|		|		|	irmng:1056985	|	
+Leptonycteris curasoae yerbabuenae	|	626271	|		|		|	ncbi:700936,gbif:2433312	|	
+Leptonycteris nivalis yerbabuenae	|	626271	|		|		|	gbif:2433312	|	
+Leptonycteris sanborni	|	626271	|		|		|	gbif:2433312,irmng:10453673	|	
+Leuconoe	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Leuconycteris	|	658344	|		|		|	gbif:2433283	|	
+Liponycteris	|	652342	|		|		|	gbif:2433105,irmng:1022496	|	
+Liponyx	|	113374	|		|		|	irmng:1056985	|	
+Lissonycteris	|	558425	|		|		|	ncbi:77236,gbif:4265637,irmng:1138388	|	
+Lissonycteris angolensis	|	687492	|		|		|	ncbi:58071,gbif:7261733	|	
+Livia	|	3613569	|		|		|	gbif:2433353,irmng:1299952	|	
+Lobostoma	|	867413	|		|		|	gbif:2432761,irmng:1386269	|	
+Lonchoglossa	|	351791	|		|		|	gbif:5963037,irmng:1299161	|	
+Lonchophylla cadenai	|	5555348	|		|		|	ncbi:1470804,gbif:7894202	|	
+Lonchophylla mordax concava	|	3613605	|		|		|	ncbi:1303335,gbif:4832212	|	
+Lonchophylla mordax mordax	|	248895	|		|		|	gbif:2433227	|	
+Lonchophylla pattoni	|	5555347	|		|		|	ncbi:1470994,gbif:7798118	|	
+Lonchophylla thomasi	|	546392	|		|		|	ncbi:138705,gbif:7394262,irmng:11071206	|	
+Lophomops	|	417717	|		|		|	gbif:2433028,irmng:1200069	|	
+Lophostoma occidentalis	|	1030188	|		|		|	ncbi:1038732,gbif:8069316	|	
+Lyroderma	|	289145	|		|		|	gbif:2433350,irmng:1379450	|	
+Macroglossa	|	10725	|		|		|	gbif:2432780,irmng:1287938	|	
+Macroglossum	|	10725	|		|		|	gbif:2432780,irmng:1287938	|	
+Macrotus	|	977399	|		|		|	gbif:5428957,irmng:1265274	|	
+Macrotus waterhousi	|	267994	|		|		|	ncbi:124750	|	
+Marsipolaemus	|	190922	|		|		|	gbif:2432562,irmng:1023306	|	
+Medateus	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Megaderma cor	|	539631	|		|		|	gbif:2433356	|	
+Megaderma gigas	|	289141	|		|		|	gbif:5218772,irmng:10236627	|	
+Megaderma lugdunensis	|	3613567	|		|		|	gbif:9312159	|	
+Megaera	|	558419	|		|		|	gbif:2432916,irmng:1355603	|	
+Megapipistrellus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Melonycteris aurantius	|	798260	|		|		|	ncbi:270786,irmng:10995247	|	
+Melonycteris fardoulisi maccoyii	|	201389	|		|		|	ncbi:319526	|	
+Mesophyllum	|	658351	|		|		|	gbif:2433179,irmng:1305280	|	
+Metavampyressa	|	690443	|		|		|	gbif:2433185,irmng:1212898	|	
+Metavampyressa nymphaea	|	981726	|		|		|	ncbi:362824	|	
+Meteorus	|	190922	|		|		|	gbif:2432562,irmng:1023306	|	
+Micronomus	|	301605	|		|		|	gbif:2433048,irmng:1095810	|	
+Micronycteris behnii	|	3613571	|		|		|	gbif:4265379,irmng:10457088	|	
+Micronycteris daviesi	|	201779	|		|		|	ncbi:148064,gbif:4265381,irmng:10601014	|	
+Micronycteris homezi	|	218139	|		|		|	gbif:2433286	|	
+Micronycteris homezorum	|	218139	|		|		|	gbif:2433286	|	
+Micronycteris megalotis homezi	|	218139	|		|		|	gbif:2433286	|	
+Micronycteris megalotis homezorum	|	218139	|		|		|	gbif:2433286	|	
+Micronycteris pusilla	|	3613584	|		|		|	gbif:4265411,irmng:10231660	|	
+Micronycteris sp. 1 LS-2013	|	5223251	|		|		|	ncbi:1365274	|	
+Micronycteris sp. PAL-2011	|	341452	|		|		|	ncbi:948073	|	
+Micronycteris sp. TK104673	|	296450	|		|		|	ncbi:260821	|	
+Micronycteris sylvestris	|	599548	|		|		|	ncbi:409029,gbif:4265380,irmng:10231661	|	
+Micropterus grandis	|	3613514	|		|		|	gbif:2432788	|	
+Milithronycteris	|	505805	|		|		|	gbif:2432528,irmng:1027574	|	
+Mimetops	|	351784	|		|		|	gbif:2433162,irmng:1426916	|	
+Mimon crenulatum	|	792611	|		|		|	ncbi:148071,gbif:2433310,irmng:11338763	|	
+Mimon koepckeae	|	3613579	|		|		|	gbif:4265291	|	
+Miniopteris	|	238423	|		|		|	gbif:2432501,irmng:1307078	|	
+Miniopterus aelleni A	|	5555344	|		|		|	ncbi:1477904	|	
+Miniopterus aelleni B	|	5555345	|		|		|	ncbi:1477905	|	
+Miniopterus arenarius	|	7067864	|		|		|	ncbi:1286218	|	
+Miniopterus australis robustior	|	3613704	|		|		|	gbif:2432502	|	
+Miniopterus australis shortridgei	|	3613705	|		|		|	gbif:4266209	|	
+Miniopterus italicus	|	238425	|		|		|	gbif:9796816	|	
+Miniopterus manavi griveaudi	|	584454	|		|		|	ncbi:568717,gbif:5787700	|	
+Miniopterus manavi manavi	|	18883	|		|		|	gbif:4266178	|	
+Miniopterus minor griveaudi	|	584454	|		|		|	gbif:5787700	|	
+Miniopterus minor newtoni	|	354311	|		|		|	gbif:5787704	|	
+Miniopterus newtoni	|	354311	|		|		|	ncbi:442103,gbif:5787704	|	
+Miniopterus oceanensis	|	238425	|		|		|	gbif:9796816	|	
+Miniopterus oreinii	|	238425	|		|		|	gbif:9796816	|	
+Miniopterus pallidus	|	319315	|		|		|	ncbi:291299,gbif:7500714	|	
+Miniopterus schreibersi	|	238425	|		|		|	ncbi:9433,irmng:10859617	|	
+Miniopterus schreibersi baussensis	|	238425	|		|		|	gbif:9796816	|	
+Miniopterus schreibersii bassanii	|	1002669	|		|		|	ncbi:117601	|	
+Miniopterus schreibersii fuliginosus	|	1011476	|		|		|	ncbi:187007	|	
+Miniopterus schreibersii natalensis	|	18887	|		|		|	ncbi:291302	|	
+Miniopterus schreibersii oceanensis	|	1002666	|		|		|	ncbi:117603	|	
+Miniopterus sp. 1 BRA-2013	|	5340004	|		|		|	ncbi:1434095	|	
+Miniopterus sp. BBRA-2009a	|	316419	|		|		|	ncbi:647617	|	
+Miniopterus sp. BBRA-2009b	|	316411	|		|		|	ncbi:647618	|	
+Miniopterus sp. BBRA-2009d	|	890864	|		|		|	ncbi:647620	|	
+Miniopterus sp. SJP-2014a	|	5839510	|		|		|	ncbi:1471367	|	
+Miniopterus sp. SMG-2014b	|	5925642	|		|		|	ncbi:1574122	|	
+Miniopterus sp. petersoni	|	316419	|		|		|	ncbi:647617	|	
+Miniopterus ursinii	|	238425	|		|		|	gbif:9796816	|	
+Minneopterus	|	238423	|		|		|	gbif:2432501,irmng:1307078	|	
+Minopterus inexpectatus	|	238425	|		|		|	gbif:9796816	|	
+Minyopterus	|	238423	|		|		|	gbif:2432501,irmng:1307078	|	
+Mollossus	|	266856	|		|		|	gbif:2433042,irmng:1377965	|	
+Mollosus	|	266856	|		|		|	gbif:2433042,irmng:1377965	|	
+Molossides floridanus	|	446282	|		|		|	gbif:5787307	|	
+Molossops abrasus	|	1014495	|		|		|	ncbi:748910,irmng:10865785	|	
+Molossops greenhalli	|	3613954	|		|		|	gbif:4266508,irmng:10234261	|	
+Molossops greenhalli mexicanus	|	3613953	|		|		|	gbif:4266504	|	
+Molossops paranus	|	300974	|		|		|	gbif:4266510	|	
+Molossops planirostris	|	130215	|		|		|	gbif:4266507,irmng:10233987	|	
+Molossus ater	|	267993	|		|		|	gbif:5707248	|	
+Molossus australis	|	3613948	|		|		|	gbif:2433013	|	
+Molossus bondae	|	3614003	|		|		|	ncbi:1554505,irmng:10598319	|	
+Molossus johorenis	|	3613967	|		|		|	gbif:5218715	|	
+Molossus maurus	|	633528	|		|		|	gbif:2432992	|	
+Molossus norfolkensis	|	3613993	|		|		|	gbif:2433058,irmng:11015078	|	
+Molossus planirostris	|	130215	|		|		|	gbif:4266507	|	
+Molossus planirostris paranus	|	300974	|		|		|	gbif:4266510	|	
+Molossus sp. BCBNT388-06	|	704862	|		|		|	ncbi:409060	|	
+Molossus sp. ROM 109176	|	704862	|		|		|	ncbi:409060	|	
+Molossus tropidorhynchus	|	7067792	|		|		|	ncbi:1554503	|	
+Molossus wilcoxii	|	3613993	|		|		|	irmng:11015078	|	
+Monophylla	|	269229	|		|		|	gbif:2433238,irmng:1354341	|	
+Monophyllus leachii	|	227303	|		|		|	gbif:2433195	|	
+Mops angolensis niveiventer	|	3613975	|		|		|	gbif:2433073	|	
+Mops condylurus leucostigma	|	956751	|		|		|	gbif:4266488	|	
+Mormoops blainvillii	|	554248	|		|		|	ncbi:118852,gbif:2432760,irmng:11307049	|	
+Mormoops megaphylla	|	342713	|		|		|	gbif:2432759	|	
+Mormops	|	816685	|		|		|	gbif:2432758,irmng:1016237	|	
+Mormopterus francoismoutoui	|	294575	|		|		|	ncbi:524134,gbif:7440669	|	
+Mormopterus loriae cobourgiana	|	5835540	|		|		|	gbif:8629468	|	
+Mormopterus loriae loriae	|	3613996	|		|		|	gbif:4266547	|	
+Mormopterus loriae ridei	|	5835538	|		|		|	gbif:8580585	|	
+Mormopterus petrophilus	|	1015513	|		|		|	ncbi:258869,gbif:7261924,irmng:11055608	|	
+Mormopterus whitleyi	|	3613990	|		|		|	gbif:5218709	|	
+Murina CMF sp. A	|	598187	|		|		|	ncbi:867846	|	
+Murina CMF sp. B	|	598185	|		|		|	ncbi:867847	|	
+Murina CMF sp. D	|	598181	|		|		|	ncbi:867848	|	
+Murina JLE sp. E	|	598179	|		|		|	ncbi:867849	|	
+Murina JLE sp. F	|	76762	|		|		|	ncbi:867850	|	
+Murina JLE sp. H	|	76764	|		|		|	ncbi:867851	|	
+Murina cyclotis cyclotis	|	176327	|		|		|	gbif:2432329	|	
+Murina cyclotis eileenae	|	176327	|		|		|	gbif:2432329	|	
+Murina cyclotis peninsularis	|	772161	|		|		|	ncbi:685783,gbif:8230112	|	
+Murina eileenae	|	176327	|		|		|	gbif:2432329	|	
+Murina feae	|	6146513	|		|		|	ncbi:1453894	|	
+Murina grisea	|	3613626	|		|		|	gbif:5787724,irmng:11326608	|	
+Murina harrisoni	|	772163	|		|		|	gbif:5787680	|	
+Murina huttonii fusca	|	3613776	|		|		|	gbif:2432325	|	
+Murina rongjaingensis Chen, Liu, Deng, Xiao & Zhou, 2017	|	7067882	|		|		|	ncbi:2185265	|	
+Murina sp. B MR-2012	|	391988	|		|		|	ncbi:1167679	|	
+Murina sp. C MR-2012	|	325191	|		|		|	ncbi:1167681	|	
+Murina sp. FH-2015	|	5925643	|		|		|	ncbi:1752043	|	
+Murina sp. VTT-2015a	|	6146522	|		|		|	ncbi:1727179	|	
+Murina sp. a JLE-2011	|	366333	|		|		|	ncbi:1046851	|	
+Murina sp. n. HW-2018	|	7067882	|		|		|	ncbi:2185265	|	
+Myonycteris torquata leptodon	|	374690	|		|		|	ncbi:1245035	|	
+Myopteris	|	839608	|		|		|	gbif:5218708,irmng:1286369	|	
+Myopterus	|	127239	|		|		|	gbif:2433000,irmng:1028441	|	
+Myotis CMF sp. E	|	4118277	|		|		|	ncbi:867854	|	
+Myotis aedilus	|	407052	|		|		|	gbif:2432439	|	
+Myotis albus	|	407052	|		|		|	gbif:2432439	|	
+Myotis alpinus	|	966432	|		|		|	gbif:2432416	|	
+Myotis alticraniatus	|	500877	|		|		|	ncbi:572371	|	
+Myotis antiquus	|	3613652	|		|		|	gbif:9572167	|	
+Myotis bechsteini	|	342718	|		|		|	ncbi:59462,irmng:10228897	|	
+Myotis blasii	|	353431	|		|		|	gbif:2432430	|	
+Myotis blythi punicus	|	1015040	|		|		|	gbif:4266337	|	
+Myotis blythii oxyghnatus	|	743482	|		|		|	gbif:4266394	|	
+Myotis blythii oxygnathus	|	743482	|		|		|	ncbi:412095,gbif:4266394	|	
+Myotis blythii punicus	|	1015040	|		|		|	ncbi:386774	|	
+Myotis bocagei	|	307135	|		|		|	ncbi:153284,irmng:11058290	|	
+Myotis bombina	|	311767	|		|		|	irmng:10540582	|	
+Myotis brandtii brandtii	|	353460	|		|		|	gbif:7261875	|	
+Myotis brandtii gracilis	|	292390	|		|		|	ncbi:386771	|	
+Myotis budapestiensis	|	1080294	|		|		|	gbif:2432470	|	
+Myotis bulgaricus	|	353458	|		|		|	gbif:9754263	|	
+Myotis bureschi	|	353431	|		|		|	gbif:2432430	|	
+Myotis bylthii punicus	|	1015040	|		|		|	ncbi:386774	|	
+Myotis californica	|	235788	|		|		|	irmng:10917462	|	
+Myotis capucinellus	|	407052	|		|		|	gbif:2432439	|	
+Myotis ciliati	|	1080294	|		|		|	gbif:2432470	|	
+Myotis ciliolabrum	|	217241	|		|		|	irmng:10194091	|	
+Myotis collaris	|	353458	|		|		|	gbif:9754263	|	
+Myotis dasypus	|	353431	|		|		|	gbif:2432430	|	
+Myotis daubentoni	|	407052	|		|		|	ncbi:98922,irmng:10722907	|	
+Myotis daubentoni nathalinae	|	828078	|		|		|	ncbi:159318	|	
+Myotis daubentonii petax	|	95269	|		|		|	gbif:8149385	|	
+Myotis emarginata	|	1080294	|		|		|	irmng:10884352	|	
+Myotis escalerae	|	756577	|		|		|	ncbi:508772	|	
+Myotis espiritosantensis	|	3613952	|		|		|	gbif:7810095	|	
+Myotis favonicus	|	342718	|		|		|	gbif:2432427	|	
+Myotis fimbriata	|	885003	|		|		|	irmng:10887237	|	
+Myotis formosa	|	505486	|		|		|	irmng:10536601	|	
+Myotis formosus flavus	|	80282	|		|		|	ncbi:519446	|	
+Myotis formosus rufoniger	|	3613645	|		|		|	ncbi:1633875	|	
+Myotis formosus watasei	|	80285	|		|		|	ncbi:519445	|	
+Myotis ghidinii	|	342718	|		|		|	gbif:2432427	|	
+Myotis goudoti anjouanensis	|	434436	|		|		|	gbif:4266338	|	
+Myotis hasselti	|	353891	|		|		|	ncbi:159326	|	
+Myotis humeralis	|	353458	|		|		|	gbif:9754263	|	
+Myotis insignis	|	3613656	|		|		|	gbif:4969067	|	
+Myotis keeni	|	586294	|		|		|	ncbi:257881	|	
+Myotis lanatus	|	407052	|		|		|	gbif:2432439	|	
+Myotis latipennis	|	966432	|		|		|	gbif:2432416	|	
+Myotis latirostris	|	939109	|		|		|	ncbi:385037	|	
+Myotis lesueuri	|	488515	|		|		|	ncbi:265731,gbif:4266084,irmng:11042111	|	
+Myotis limnophilus	|	353897	|		|		|	gbif:2432452	|	
+Myotis lucifugus occultus	|	3613677	|		|		|	gbif:4266411	|	
+Myotis lugubris	|	353458	|		|		|	gbif:9754263	|	
+Myotis macrotarsa	|	353886	|		|		|	irmng:10524436	|	
+Myotis major	|	353897	|		|		|	gbif:2432452	|	
+Myotis majori	|	353431	|		|		|	gbif:2432430	|	
+Myotis megapodius	|	353431	|		|		|	gbif:2432430	|	
+Myotis milleri	|	3613666	|		|		|	ncbi:1442610,irmng:10925214	|	
+Myotis minutellus	|	407052	|		|		|	gbif:2432439	|	
+Myotis montivaga	|	353888	|		|		|	irmng:10538377	|	
+Myotis muricola latirostris	|	939109	|		|		|	ncbi:385037	|	
+Myotis murinoides	|	3613671	|		|		|	gbif:9378848	|	
+Myotis murinus	|	966432	|		|		|	gbif:2432416	|	
+Myotis mystacina	|	353458	|		|		|	irmng:11278834	|	
+Myotis mystacinus brandti	|	353460	|		|		|	gbif:7261875	|	
+Myotis mystacinus hajastanicus	|	888165	|		|		|	gbif:4266457	|	
+Myotis mystacinus latirostris	|	939109	|		|		|	ncbi:385037	|	
+Myotis mystacinus nipalensis	|	840250	|		|		|	ncbi:306062	|	
+Myotis naterreri	|	1008252	|		|		|	ncbi:109481	|	
+Myotis nathalinea	|	407052	|		|		|	gbif:2432439	|	
+Myotis nattereri escalerae	|	756577	|		|		|	ncbi:508772	|	
+Myotis nattereri tschuliensis	|	569194	|		|		|	ncbi:2510970	|	
+Myotis nattererii	|	1008252	|		|		|	ncbi:109481	|	
+Myotis neglectus	|	1080294	|		|		|	gbif:2432470	|	
+Myotis nigricans PS1 BOLD:AAE0345	|	104550	|		|		|	ncbi:1053984	|	
+Myotis nigrofuscus	|	353458	|		|		|	gbif:9754263	|	
+Myotis nyctor	|	898244	|		|		|	ncbi:1163725	|	
+Myotis oxyota	|	878679	|		|		|	irmng:11280608	|	
+Myotis pellucens	|	353431	|		|		|	gbif:2432430	|	
+Myotis pilosus	|	31968	|		|		|	ncbi:203696,gbif:5787545	|	
+Myotis pruinosa	|	423040	|		|		|	irmng:11050675	|	
+Myotis rectidentis	|	3613670	|		|		|	gbif:4969072	|	
+Myotis riparia	|	267991	|		|		|	irmng:10531889	|	
+Myotis rossetii	|	964601	|		|		|	ncbi:633647	|	
+Myotis rufescens	|	1080294	|		|		|	gbif:2432470	|	
+Myotis rufofuscus	|	353458	|		|		|	gbif:9754263	|	
+Myotis schinzii	|	353458	|		|		|	gbif:9754263	|	
+Myotis schrankii	|	1080294	|		|		|	gbif:2432470	|	
+Myotis schrankii	|	353458	|		|		|	gbif:9754263	|	
+Myotis seabrai	|	533601	|		|		|	ncbi:712048,gbif:4266085,irmng:10228929	|	
+Myotis septentrionalis	|	586294	|		|		|	irmng:10194353	|	
+Myotis sibiricus	|	6146533	|		|		|	ncbi:2516278	|	
+Myotis siligorensis 1 AVB-2008	|	500877	|		|		|	ncbi:572371	|	
+Myotis sima	|	1066079	|		|		|	irmng:10530740	|	
+Myotis simus riparius	|	267991	|		|		|	gbif:2432385	|	
+Myotis sp. AVB-2008	|	4118280	|		|		|	ncbi:572313	|	
+Myotis sp. XT-2007	|	80282	|		|		|	ncbi:519446	|	
+Myotis spelaeus	|	966432	|		|		|	gbif:2432416	|	
+Myotis spelaeus	|	1008252	|		|		|	gbif:2432389	|	
+Myotis staufferi	|	407052	|		|		|	gbif:2432439	|	
+Myotis submarinus	|	966432	|		|		|	gbif:2432416	|	
+Myotis taiwanensis	|	546484	|		|		|	ncbi:867861,gbif:7387516	|	
+Myotis typicus	|	1008252	|		|		|	gbif:2432389	|	
+Myotis typus	|	966432	|		|		|	gbif:2432416	|	
+Myotis velifer cobanensis	|	3613685	|		|		|	gbif:2432466	|	
+Myotis volgensis	|	407052	|		|		|	gbif:2432439	|	
+Myotis zenati	|	7067899	|		|		|	ncbi:2528592	|	
+Myotus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Myropteryx	|	75170	|		|		|	gbif:2433101,irmng:1363707	|	
+Mystacina tuberculata robusta	|	3613563	|		|		|	gbif:2433347	|	
+Mystacops	|	604411	|		|		|	gbif:2433345,irmng:1207227	|	
+Myxopoda	|	6789	|		|		|	gbif:2432986,irmng:1016050	|	
+Nannugo	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Natalis	|	190919	|		|		|	gbif:2432752,irmng:1422624	|	
+Natalus brevimanus	|	6795	|		|		|	gbif:7261725	|	
+Natalus espiritosantensis	|	3613952	|		|		|	gbif:7810095	|	
+Natalus lepidus	|	120203	|		|		|	gbif:4265593,irmng:10226170	|	
+Natalus macer	|	6146444	|		|		|	gbif:7977021	|	
+Natalus mexicanus	|	3614036	|		|		|	ncbi:1051665	|	
+Natalus micropus	|	6795	|		|		|	ncbi:155039,gbif:7261725,irmng:10226731	|	
+Natalus stramineus espiritosantensis	|	3613952	|		|		|	gbif:7810095	|	
+Natalus stramineus natalensis	|	3613952	|		|		|	gbif:7810095	|	
+Natalus stramineus saturatus	|	120205	|		|		|	ncbi:290564	|	
+Natalus stramineus stramineus	|	579474	|		|		|	gbif:2432756	|	
+Natalus stramineus tronchonii	|	190917	|		|		|	gbif:2432753	|	
+Natalus tumidifrons	|	120235	|		|		|	gbif:4265610,irmng:11433576	|	
+Natalus tumidirostris continentis	|	190917	|		|		|	gbif:2432753	|	
+Natalus tumidirostris haymani	|	190917	|		|		|	gbif:2432753	|	
+Natalus tumidirostris tumidirostris	|	190917	|		|		|	gbif:2432753	|	
+Neomplatymops	|	127239	|		|		|	gbif:2433000,irmng:1028441	|	
+Neoplatymops	|	127239	|		|		|	irmng:1028441	|	
+Neoplatymops mattogrossensis	|	132211	|		|		|	ncbi:1115885,gbif:2433006	|	
+Neoptryx	|	3613537	|		|		|	gbif:2432934,irmng:1042067	|	
+Neoromicia bruneus	|	176321	|		|		|	ncbi:177184	|	
+Neoromicia brunnea	|	176321	|		|		|	ncbi:177184,gbif:7868202	|	
+Neoromicia melckorum	|	781533	|		|		|	gbif:4265910	|	
+Neoromicia nana	|	286103	|		|		|	ncbi:568927,gbif:8390341	|	
+Neoromicia rueppellii	|	169161	|		|		|	ncbi:412089	|	
+Neoromicia somalica	|	826854	|		|		|	ncbi:258944,gbif:7990922	|	
+Neoromicia somalicus malagasyensis	|	450562	|		|		|	ncbi:1162379,gbif:8342395	|	
+Neoromicia sp. AH-2016	|	7067905	|		|		|	ncbi:1898424	|	
+Neoromicia sp. SRH-2012	|	1026886	|		|		|	ncbi:1162380	|	
+Nesonycteris	|	687488	|		|		|	gbif:2432794,irmng:1015868	|	
+Niadias	|	574740	|		|		|	gbif:2432832,irmng:1432272	|	
+Niadius	|	574740	|		|		|	gbif:2432832,irmng:1432272	|	
+Nicon	|	876512	|		|		|	gbif:2433191,irmng:1013335	|	
+Nicteris	|	342728	|		|		|	gbif:2432739,irmng:1379001	|	
+Nicticeius	|	401280	|		|		|	gbif:2432308,irmng:1339482	|	
+Nicticejus	|	401280	|		|		|	gbif:2432308,irmng:1339482	|	
+Nictinomes	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Noctileo	|	759856	|		|		|	gbif:2433342,irmng:1112354	|	
+Noctilinia	|	966433	|		|		|	gbif:5218521,irmng:1374195	|	
+Noctillo	|	759856	|		|		|	gbif:2433342,irmng:1112354	|	
+Noctitio	|	759856	|		|		|	gbif:2433342,irmng:1112354	|	
+Noctula	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Noctulina	|	966433	|		|		|	gbif:5218521,irmng:1374195	|	
+Noctulinia	|	966433	|		|		|	gbif:5218521,irmng:1374195	|	
+Nolossus	|	266856	|		|		|	gbif:2433042,irmng:1377965	|	
+Notopteris macdonaldi neocaledonica	|	3613449	|		|		|	gbif:4265651	|	
+Notopterus	|	687489	|		|		|	gbif:2432984,irmng:1324798	|	
+Nyctactes	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Nyctalus JLE sp. A	|	546482	|		|		|	ncbi:867862	|	
+Nyctalus altivolans	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus dasykarpos	|	342721	|		|		|	gbif:5218522	|	
+Nyctalus joffrei	|	3613846	|		|		|	gbif:4266291	|	
+Nyctalus lardarius	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus magnus	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus maxima	|	342724	|		|		|	gbif:5218525	|	
+Nyctalus minima	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus noctula plancyi	|	835354	|		|		|	ncbi:375553	|	
+Nyctalus pachygnatus	|	342721	|		|		|	gbif:5218522	|	
+Nyctalus palustris	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus princeps	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus proterus	|	261435	|		|		|	gbif:5218524	|	
+Nyctalus sicula	|	342724	|		|		|	gbif:5218525	|	
+Nycteris	|	447954	|		|		|	gbif:2432584,irmng:1294744	|	
+Nycteris javanicus	|	787378	|		|		|	ncbi:302404	|	
+Nycterobius gracilis	|	3614181	|		|		|	gbif:4969063	|	
+Nycticea	|	401280	|		|		|	gbif:2432308,irmng:1339482	|	
+Nycticeinops schlieffenii	|	598495	|		|		|	gbif:7765800	|	
+Nycticeius balstoni	|	3613883	|		|		|	gbif:4266469,irmng:11192455	|	
+Nycticeius greyii	|	3613884	|		|		|	gbif:4266468,irmng:10598318	|	
+Nycticeius macrotus	|	10323	|		|		|	gbif:2432300	|	
+Nycticeius rueppellii	|	3613887	|		|		|	gbif:4266042,irmng:10229495	|	
+Nycticeius sanborni	|	3613886	|		|		|	gbif:4266470,irmng:11097188	|	
+Nycticeius schlieffeni	|	598495	|		|		|	ncbi:153288,gbif:7765800,irmng:10980444	|	
+Nycticejus	|	401280	|		|		|	gbif:2432308,irmng:1339482	|	
+Nycticejus eriophorus	|	3613754	|		|		|	gbif:2432545	|	
+Nycticejus rueppellii	|	3613887	|		|		|	irmng:10910827	|	
+Nycticejus schlieffenii	|	598495	|		|		|	gbif:7765800	|	
+Nycticejus tickelli	|	445742	|		|		|	gbif:2432531	|	
+Nycticejus viridis	|	819861	|		|		|	gbif:5218531	|	
+Nycticellus	|	120208	|		|		|	gbif:4265592,irmng:1391235	|	
+Nycticeus	|	401280	|		|		|	gbif:2432308,irmng:1339482	|	
+Nycticeyx	|	401280	|		|		|	gbif:2432308,irmng:1339482	|	
+Nyctimene celaeno	|	798255	|		|		|	gbif:5218630,irmng:10231944	|	
+Nyctimene papuanus	|	5925630	|		|		|	ncbi:1538293	|	
+Nyctimene tryoni	|	687483	|		|		|	irmng:10768749	|	
+Nyctinoma	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Nyctinomia	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Nyctinomops femerosaccus	|	171156	|		|		|	ncbi:258865	|	
+Nyctinomus	|	417717	|		|		|	gbif:2433028,irmng:1200069,irmng:1035968	|	
+Nyctinomus aloysiisabaudiae	|	3613963	|		|		|	gbif:5218717	|	
+Nyctinomus ansorgei	|	999061	|		|		|	gbif:5218722	|	
+Nyctinomus bivittatus	|	3613970	|		|		|	gbif:5707233	|	
+Nyctinomus demonstrator	|	3613977	|		|		|	gbif:2433071	|	
+Nyctinomus femorosaccus	|	171156	|		|		|	gbif:2433064	|	
+Nyctinomus insignis	|	1011475	|		|		|	gbif:4266607	|	
+Nyctinomus jobensis	|	661824	|		|		|	irmng:11178045	|	
+Nyctinomus jugularis	|	435177	|		|		|	gbif:2433059	|	
+Nyctinomus kalinowskii	|	301610	|		|		|	gbif:2433055	|	
+Nyctinomus leucogaster	|	943303	|		|		|	gbif:5707228	|	
+Nyctinomus lobatus	|	3613950	|		|		|	gbif:2433012	|	
+Nyctinomus loriae	|	3613996	|		|		|	gbif:4266547	|	
+Nyctinomus macrotis	|	267989	|		|		|	gbif:2433062	|	
+Nyctinomus minutus	|	3613994	|		|		|	gbif:2433050	|	
+Nyctinomus petersi	|	5835536	|		|		|	gbif:8474532	|	
+Nyctinomus petersi	|	171158	|		|		|	irmng:10234269	|	
+Nyctinomus planiceps	|	171158	|		|		|	gbif:2433057,irmng:10234269	|	
+Nyctinomus pumilus	|	482055	|		|		|	gbif:5787333	|	
+Nyctinomus pumilus major	|	3613964	|		|		|	gbif:5218720	|	
+Nyctinomus pusillus	|	482055	|		|		|	gbif:5787333	|	
+Nyctinomus thersites	|	3613979	|		|		|	gbif:2433079	|	
+Nyctinomus ventralis	|	3613914	|		|		|	gbif:2433014	|	
+Nyctinomus wroughtoni	|	764470	|		|		|	gbif:2433021	|	
+Nyctiplanus	|	927278	|		|		|	gbif:2433322,irmng:1207574	|	
+Nyctiptenus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Nyctolophus	|	867401	|		|		|	gbif:2432515,irmng:1346871	|	
+Nyctonomops	|	705008	|		|		|	gbif:2433060	|	
+Nyctonomops laticaudatus	|	301608	|		|		|	gbif:2433063	|	
+Nyctophilus bifax bifax	|	3613743	|		|		|	gbif:7261844	|	
+Nyctophilus bifax daedalus	|	6146537	|		|		|	gbif:4831888	|	
+Nyctophilus daedalus	|	867402	|		|		|	irmng:11098189	|	
+Nyctophilus geofroyii	|	687566	|		|		|	ncbi:258945	|	
+Nyctophilus gouldii	|	867402	|		|		|	ncbi:59471	|	
+Nyctophilus nebulosa	|	3613746	|		|		|	irmng:10526086	|	
+Nyctophilus timoriensis sherrini	|	3613750	|		|		|	gbif:5787715	|	
+Nyctophilus timoriensis timoriensis	|	3613741	|		|		|	gbif:2432521	|	
+Nyctophylax	|	493735	|		|		|	gbif:2432534,irmng:1199337	|	
+Nyctophyllus	|	867401	|		|		|	gbif:2432515,irmng:1346871	|	
+Nyctoris	|	342728	|		|		|	gbif:2432739,irmng:1379001	|	
+Nyctymene	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Nyctymene robinsoni	|	687483	|		|		|	irmng:10768749	|	
+Nystactes	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Nysticeus varius	|	3613714	|		|		|	gbif:5707210	|	
+Ocypetes	|	190905	|		|		|	gbif:2432317,irmng:1299585	|	
+Odontonycteris	|	10725	|		|		|	gbif:2432780,irmng:1287938	|	
+Oello	|	816685	|		|		|	gbif:2432758,irmng:1016237	|	
+Oligotomus	|	3614191	|		|		|	gbif:3239733,irmng:1023224	|	
+Otomops sp. TMCR-2014a	|	5835532	|		|		|	ncbi:2218597	|	
+Otomops sp. TMCR-2014b	|	5835532	|		|		|	ncbi:2218597	|	
+Otonycteris hemprichi	|	76928	|		|		|	ncbi:153293,irmng:11125291	|	
+Otonycteris hemprichii leucophaea	|	544122	|		|		|	ncbi:798163	|	
+Otonycteris sp. VVG-2010	|	544122	|		|		|	ncbi:798163	|	
+Otopterus	|	92566	|		|		|	gbif:2432921,irmng:1035271	|	
+Otopterus	|	289160	|		|		|	gbif:2433294,irmng:1325846	|	
+Ozimops	|	301605	|		|		|	gbif:2433048	|	
+Pachyomus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Pachyotis temmincki celebensis	|	3613890	|		|		|	gbif:5218534	|	
+Pachyotus	|	76936	|		|		|	gbif:2432565,irmng:1378796	|	
+Pachysoma	|	574740	|		|		|	gbif:2432832,irmng:1432272	|	
+Pachysoma ecaudatum	|	1035548	|		|		|	gbif:2432920	|	
+Pachysoma jagori	|	448931	|		|		|	gbif:2432847	|	
+Pachysoma luzoniense	|	3613467	|		|		|	gbif:4265693	|	
+Panugo	|	966433	|		|		|	gbif:5218521,irmng:1374195	|	
+Paracoelops megalotis	|	905428	|		|		|	gbif:5218589,irmng:11174516	|	
+Paramyotis	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Parascotomanes	|	797469	|		|		|	gbif:2432576,irmng:1045133	|	
+Parastrellus	|	1080297	|		|		|	irmng:1107439	|	
+Paremballonura atrata	|	156176	|		|		|	gbif:7462894	|	
+Paremballonura tiavato	|	164472	|		|		|	gbif:7966097	|	
+Pareptesicus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Pelatia	|	342728	|		|		|	gbif:2432739,irmng:1379001	|	
+Peltorhinus	|	688693	|		|		|	gbif:2433306,irmng:1379079	|	
+Perimyotis	|	977395	|		|		|	irmng:1104758	|	
+Peronymus	|	75173	|		|		|	gbif:2433139,irmng:1335759	|	
+Peronymus leucopterus	|	755426	|		|		|	gbif:2433141	|	
+Peropteryx kapplerii	|	75160	|		|		|	ncbi:249014	|	
+Petalia	|	342728	|		|		|	gbif:2432739,irmng:1379001	|	
+Petalia aurita	|	3614047	|		|		|	gbif:5707268	|	
+Petalia gambiensis	|	3614041	|		|		|	gbif:5218611	|	
+Petalia major	|	3614043	|		|		|	gbif:5218613	|	
+Petalia nana	|	3614045	|		|		|	gbif:5218618	|	
+Petalia tragata	|	498178	|		|		|	gbif:5218610	|	
+Pharopus	|	813030	|		|		|	gbif:2432854,irmng:1362106	|	
+Philippinopterus	|	1015445	|		|		|	gbif:2433065,irmng:1017190	|	
+Phodotes	|	190919	|		|		|	gbif:2432752,irmng:1422624	|	
+Phodotes tumidirostris continentis	|	190917	|		|		|	gbif:2432753	|	
+Phygetis	|	558425	|		|		|	gbif:2432940,irmng:1040115	|	
+Phylletis	|	558425	|		|		|	gbif:2432940,irmng:1040115	|	
+Phyllodia	|	867413	|		|		|	gbif:2432761,irmng:1386269	|	
+Phyllodia parnellii	|	867405	|		|		|	gbif:5218620	|	
+Phyllophora	|	876512	|		|		|	gbif:2433191,irmng:1013335	|	
+Phyllophora megalotis	|	218140	|		|		|	gbif:2433289	|	
+Phyllops falcatus haitiensis	|	1066070	|		|		|	ncbi:270772	|	
+Phyllops haitiensis	|	1066070	|		|		|	ncbi:270772,irmng:10539931	|	
+Phyllorhina	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Phyllorhina	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Phyllorhina commersoni thomensis	|	3614066	|		|		|	gbif:5706910	|	
+Phyllorhina coronata	|	553022	|		|		|	gbif:5218563	|	
+Phyllorhina cyclops	|	648859	|		|		|	gbif:5218573	|	
+Phyllorhina doriae	|	486451	|		|		|	gbif:5218603	|	
+Phyllorhina fuliginosa	|	690301	|		|		|	gbif:5218569	|	
+Phyllorhina megalotis	|	3614080	|		|		|	gbif:5218594	|	
+Phyllorhina obscura	|	1066860	|		|		|	gbif:5218562	|	
+Phyllorhina papua	|	3614083	|		|		|	gbif:5218598	|	
+Phyllorhina vittata	|	3614059	|		|		|	gbif:5706879	|	
+Phyllorrhina	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Phyllorrhina muscina	|	3614071	|		|		|	gbif:5218585	|	
+Phyllostoma	|	761778	|		|		|	gbif:2433199,irmng:1364795	|	
+Phyllostoma	|	761777	|		|		|	gbif:2433278,irmng:1306267	|	
+Phyllostoma bennettii	|	780064	|		|		|	gbif:2433309	|	
+Phyllostoma bernicaudum	|	758569	|		|		|	gbif:2433177	|	
+Phyllostoma brevicaudum	|	1039980	|		|		|	gbif:2433176	|	
+Phyllostoma discolor	|	190920	|		|		|	gbif:2432564	|	
+Phyllostoma elongatum	|	1011474	|		|		|	gbif:2433281	|	
+Phyllostoma erythromos	|	136691	|		|		|	gbif:2433324	|	
+Phyllostoma latifolium	|	860216	|		|		|	gbif:2433282	|	
+Phyllostoma macrophyllum	|	201785	|		|		|	gbif:5218752	|	
+Phyllostoma obscurum	|	513451	|		|		|	gbif:2433259	|	
+Phyllostoma oporaphilum	|	1080435	|		|		|	gbif:4265407	|	
+Phyllostoma planirostre	|	1039982	|		|		|	gbif:2433271	|	
+Phyllostoma pusillum	|	269233	|		|		|	gbif:2433186	|	
+Phyllostoma rotundum	|	238431	|		|		|	gbif:2433298	|	
+Phyllostomatidae	|	289151	|		|		|	ncbi:9415,gbif:3239749,irmng:109980	|	
+Phyllotis	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Phylostoma	|	761777	|		|		|	gbif:2433278,irmng:1306267	|	
+Pipistrellus CMF sp. G	|	4118350	|		|		|	ncbi:867880	|	
+Pipistrellus aegyptius	|	169165	|		|		|	gbif:5707152,irmng:10595260	|	
+Pipistrellus affinis	|	3613838	|		|		|	gbif:4266079,irmng:11210189	|	
+Pipistrellus agilis	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus albicans	|	867394	|		|		|	gbif:5218464	|	
+Pipistrellus albolimbatus	|	867394	|		|		|	gbif:5218464	|	
+Pipistrellus anchietai	|	450573	|		|		|	gbif:4266288,irmng:10229987	|	
+Pipistrellus annectans	|	488513	|		|		|	gbif:2432395	|	
+Pipistrellus anthonyi	|	3613829	|		|		|	gbif:4266294,irmng:10595261	|	
+Pipistrellus arabicus	|	3613869	|		|		|	gbif:4266281,irmng:10973444	|	
+Pipistrellus ariel	|	743480	|		|		|	gbif:4266289,irmng:10595262	|	
+Pipistrellus aristippe	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus babu	|	703409	|		|		|	ncbi:867881,irmng:10697249	|	
+Pipistrellus bodenheimeri	|	3613837	|		|		|	gbif:4266295,irmng:10861884	|	
+Pipistrellus bonapartii	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus brachyotos	|	867410	|		|		|	gbif:5218465	|	
+Pipistrellus cadornae	|	626354	|		|		|	ncbi:342860,gbif:4266282,irmng:11237485	|	
+Pipistrellus calcarata	|	867394	|		|		|	gbif:5218464	|	
+Pipistrellus circumdatus	|	1072700	|		|		|	gbif:4265946,irmng:11238681	|	
+Pipistrellus crassulus	|	136222	|		|		|	gbif:4266290,irmng:10595772	|	
+Pipistrellus cuprosus	|	505791	|		|		|	gbif:4265949,irmng:10229224	|	
+Pipistrellus dormeri	|	3613855	|		|		|	gbif:4266480,irmng:10949141	|	
+Pipistrellus eisentrauti	|	635106	|		|		|	ncbi:258920,gbif:4266296,irmng:10229225	|	
+Pipistrellus flavescens	|	867410	|		|		|	gbif:5218465,irmng:10884378	|	
+Pipistrellus genei	|	867410	|		|		|	gbif:5218465	|	
+Pipistrellus helios	|	3613811	|		|		|	ncbi:1381466,gbif:4265918	|	
+Pipistrellus hesperus	|	1034632	|		|		|	ncbi:712816,gbif:8397398,irmng:10197484	|	
+Pipistrellus hesperus hesperus	|	1034632	|		|		|	gbif:8397398	|	
+Pipistrellus hesperus maximus	|	1034632	|		|		|	gbif:8397398	|	
+Pipistrellus imbricatus	|	3613840	|		|		|	gbif:4266283,irmng:11167067	|	
+Pipistrellus joffrei	|	3613846	|		|		|	gbif:4266291,irmng:10914649	|	
+Pipistrellus kitcheneri	|	3613853	|		|		|	gbif:4266297,irmng:11400970	|	
+Pipistrellus kuhli	|	867394	|		|		|	ncbi:59472	|	
+Pipistrellus kuhlii deserti	|	169165	|		|		|	ncbi:412088	|	
+Pipistrellus lepidus	|	1061091	|		|		|	ncbi:983528	|	
+Pipistrellus leucippe	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus limbatus	|	867410	|		|		|	gbif:5218465	|	
+Pipistrellus lophurus	|	3613863	|		|		|	gbif:4266284,irmng:10595773	|	
+Pipistrellus macrotis	|	3613831	|		|		|	ncbi:1788295,gbif:4266292,irmng:10229503	|	
+Pipistrellus marginatus	|	867394	|		|		|	gbif:5218464	|	
+Pipistrellus maurus	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus melanopterus	|	867410	|		|		|	gbif:5218465	|	
+Pipistrellus mordax	|	3613841	|		|		|	gbif:4266080,irmng:10723444	|	
+Pipistrellus murinus	|	867410	|		|		|	gbif:5218465	|	
+Pipistrellus musciculus	|	3613836	|		|		|	gbif:4266276,irmng:10595774	|	
+Pipistrellus nanus	|	286103	|		|		|	ncbi:568927,irmng:10856089	|	
+Pipistrellus nathusius	|	867399	|		|		|	ncbi:59473	|	
+Pipistrellus nigrans	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus nigricans	|	867410	|		|		|	gbif:5218465	|	
+Pipistrellus ochromixtus	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus pallidus	|	867394	|		|		|	gbif:5218464	|	
+Pipistrellus papuanus collinus	|	3613862	|		|		|	gbif:5707170	|	
+Pipistrellus petersi	|	3614193	|		|		|	ncbi:1310230,gbif:4266078,irmng:11114743	|	
+Pipistrellus pullatus	|	867394	|		|		|	gbif:5218464	|	
+Pipistrellus pulveratus	|	1022374	|		|		|	gbif:4266285,irmng:10234631	|	
+Pipistrellus ridleyi	|	363061	|		|		|	gbif:2432398	|	
+Pipistrellus ruepellii	|	169161	|		|		|	ncbi:412089	|	
+Pipistrellus savii	|	1080298	|		|		|	ncbi:109485,irmng:10234900	|	
+Pipistrellus savii savii	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus societatis	|	3613872	|		|		|	gbif:4265947,irmng:10601034	|	
+Pipistrellus subflavus	|	977400	|		|		|	ncbi:27672,irmng:11195205	|	
+Pipistrellus tasmaniensis	|	3613842	|		|		|	gbif:4266081,irmng:10234902	|	
+Pipistrellus tauricus	|	1080298	|		|		|	gbif:7261861	|	
+Pipistrellus tenuis westralis	|	3613859	|		|		|	gbif:5707129	|	
+Pipistrellus unicolor	|	867399	|		|		|	gbif:5218471	|	
+Pipistrellus vispistrellus	|	867394	|		|		|	gbif:5218464	|	
+Pizonyx	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Platymops petrophilus	|	1015513	|		|		|	gbif:7261924	|	
+Platyrhinus	|	927289	|		|		|	irmng:1051209	|	
+Platyrrhinus incarum	|	873032	|		|		|	ncbi:574072	|	
+Platyrrhinus metapalensis	|	498259	|		|		|	ncbi:574081	|	
+Platyrrhinus nigellus	|	348442	|		|		|	ncbi:574066	|	
+Plecotes auritus hispanicus	|	1080291	|		|		|	gbif:5739437	|	
+Plecotus alleganiensis	|	3613815	|		|		|	gbif:9131259	|	
+Plecotus alpinus	|	50014	|		|		|	ncbi:242915,gbif:5707180	|	
+Plecotus auritus homochrous	|	287104	|		|		|	ncbi:360157,gbif:7858917	|	
+Plecotus auritus kozlovi	|	287111	|		|		|	ncbi:360158	|	
+Plecotus auritus macrobullaris	|	50014	|		|		|	ncbi:242915	|	
+Plecotus auritus ognevi	|	911639	|		|		|	ncbi:360160	|	
+Plecotus auritus sacrimontis	|	287109	|		|		|	ncbi:360159,gbif:5787721	|	
+Plecotus auritus uenoi	|	911639	|		|		|	gbif:5787717	|	
+Plecotus austriacus ariel	|	6146542	|		|		|	gbif:7523053	|	
+Plecotus austriacus austriacus	|	1080291	|		|		|	gbif:5739437	|	
+Plecotus austriacus christiei	|	826476	|		|		|	ncbi:272803	|	
+Plecotus austriacus christii	|	826476	|		|		|	ncbi:272803,gbif:5787723	|	
+Plecotus austriacus kolombatovici	|	580539	|		|		|	ncbi:169060,gbif:5739445	|	
+Plecotus austriacus macrobullaris	|	50014	|		|		|	gbif:5787719	|	
+Plecotus austriacus turkmenicus	|	911641	|		|		|	ncbi:360161,gbif:7833037	|	
+Plecotus austriacus wardi	|	86271	|		|		|	gbif:8029052	|	
+Plecotus brevipes	|	1080291	|		|		|	gbif:5739437	|	
+Plecotus christiei	|	826476	|		|		|	ncbi:272803,gbif:5787723	|	
+Plecotus gaisleri	|	875924	|		|		|	ncbi:272799	|	
+Plecotus kirschbaumii	|	1080291	|		|		|	gbif:5739437	|	
+Plecotus leucophaeus	|	544122	|		|		|	ncbi:798163,gbif:7584928	|	
+Plecotus meridionalis	|	1080291	|		|		|	gbif:5739437	|	
+Plecotus mexicanus	|	226087	|		|		|	ncbi:712049,gbif:2432488,irmng:10208307	|	
+Plecotus microdontus	|	50014	|		|		|	gbif:5787719	|	
+Plecotus rafinesquii	|	977392	|		|		|	ncbi:27674,irmng:10736973	|	
+Plecotus teneriffae gailseri	|	875924	|		|		|	ncbi:272799	|	
+Plecotus tetralophodon	|	3613814	|		|		|	gbif:9469135	|	
+Plecotus townsendii	|	842471	|		|		|	ncbi:124745,irmng:11111723	|	
+Plecotus townsendii mexicanus	|	226087	|		|		|	gbif:2432488	|	
+Plecotus velatus	|	3613722	|		|		|	gbif:2432301	|	
+Plerotes anchietai	|	3613544	|		|		|	ncbi:1812310,gbif:4265711,irmng:10464943	|	
+Proboscidea	|	75165	|		|		|	irmng:1042803	|	
+Promops bonariensis	|	781186	|		|		|	gbif:2432996	|	
+Promops nanus	|	5223237	|		|		|	gbif:8033239	|	
+Promops trumbulli	|	3614008	|		|		|	gbif:4266572	|	
+Pselaphon	|	813030	|		|		|	gbif:2432854,irmng:1362106	|	
+Pseudorhinolophus egerkingensis	|	3614181	|		|		|	gbif:4969063	|	
+Pseudorhinolophus schlosseri	|	6146421	|		|		|	gbif:8658333	|	
+Pteralopex acrodonta	|	48401	|		|		|	ncbi:1496138,gbif:5787472,irmng:10231682	|	
+Pternopterus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Pterocyon	|	113374	|		|		|	irmng:1056985	|	
+Pteroderma	|	289155	|		|		|	gbif:2433258,irmng:1385055	|	
+Pterolopex	|	164525	|		|		|	gbif:2432961,irmng:1107592	|	
+Pteronotus	|	988790	|		|		|	gbif:2432820,irmng:1382076	|	
+Pteronotus davyii	|	759858	|		|		|	ncbi:94956	|	
+Pteronotus fulvus	|	6146435	|		|		|	ncbi:1884723	|	
+Pteronotus fuscus	|	6146436	|		|		|	ncbi:1884719	|	
+Pteronotus macleayi	|	554244	|		|		|	ncbi:118853	|	
+Pteronotus mesoamericanus	|	6146437	|		|		|	ncbi:1884717,gbif:9056185	|	
+Pteronotus mexicanus	|	6146438	|		|		|	ncbi:1884721	|	
+Pteronotus parnellii pusillus	|	167316	|		|		|	ncbi:280975	|	
+Pteronotus portoricensis	|	6146439	|		|		|	ncbi:1884718	|	
+Pteronotus psilotis	|	6146440	|		|		|	ncbi:1884722	|	
+Pteropidae	|	574742	|		|		|	gbif:9367,irmng:118828	|	
+Pteropteryx	|	75173	|		|		|	gbif:2433139,irmng:1335759	|	
+Pteropus KTJD-2011	|	666002	|		|		|	ncbi:1129003	|	
+Pteropus argentatus	|	3613473	|		|		|	gbif:5218698,irmng:11175466	|	
+Pteropus banakrisi	|	813028	|		|		|	gbif:5218686,irmng:11389294	|	
+Pteropus bankrisi	|	813028	|		|		|	irmng:11389294	|	
+Pteropus celebensis	|	635022	|		|		|	gbif:5218704	|	
+Pteropus dupreanus	|	113376	|		|		|	gbif:2432850	|	
+Pteropus elseyii	|	395328	|		|		|	irmng:10231688	|	
+Pteropus ennisae	|	673801	|		|		|	ncbi:170221	|	
+Pteropus giganteus chinghaiensis	|	588290	|		|		|	gbif:5218642	|	
+Pteropus gilliardi	|	3613472	|		|		|	gbif:5707059,irmng:10238882	|	
+Pteropus labiatus	|	1004006	|		|		|	gbif:2432791	|	
+Pteropus leschenaultii	|	813050	|		|		|	gbif:7261759	|	
+Pteropus leucopterus	|	740197	|		|		|	ncbi:505943,gbif:8384945,irmng:10464714	|	
+Pteropus livingstonei	|	1034139	|		|		|	irmng:11093978	|	
+Pteropus mackloti	|	3613523	|		|		|	gbif:5218702	|	
+Pteropus mariannus ualanus	|	3613490	|		|		|	ncbi:1495879	|	
+Pteropus mariannus yapensis	|	3613494	|		|		|	ncbi:1495872	|	
+Pteropus mearnsi	|	251395	|		|		|	gbif:5218691,irmng:11178058	|	
+Pteropus medius	|	588290	|		|		|	ncbi:143291	|	
+Pteropus pelewensis yapensis	|	3613494	|		|		|	ncbi:1495872	|	
+Pteropus phaeocephalus	|	3613491	|		|		|	ncbi:1495906,irmng:11076175	|	
+Pteropus sanctacrucis	|	3613483	|		|		|	gbif:5218643,irmng:10232246	|	
+Pteropus seychellensis comoroensis	|	508054	|		|		|	ncbi:589510	|	
+Pteropus temmincki	|	813043	|		|		|	ncbi:9404,irmng:11310993	|	
+Pteropus wahlbergi	|	113368	|		|		|	gbif:2432787	|	
+Pteropus wallacei	|	3613517	|		|		|	gbif:2432931	|	
+Pterygistes	|	966433	|		|		|	gbif:5218521,irmng:1374195	|	
+Pterygistes azoreum	|	286039	|		|		|	gbif:5218523	|	
+Pterygistes montanus	|	3613718	|		|		|	gbif:5218527	|	
+Ptychorhina	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Registrellus	|	3614135	|		|		|	irmng:1452573	|	
+Reithronycteris	|	546388	|		|		|	gbif:2433303,irmng:1020223	|	
+Reithronycteris aphylla	|	546391	|		|		|	gbif:2433305	|	
+Reropus	|	813030	|		|		|	gbif:2432854,irmng:1362106	|	
+Rheithronycteris	|	546388	|		|		|	gbif:2433303,irmng:1020223	|	
+Rhinchonycteris peruana	|	6146453	|		|		|	gbif:8140031	|	
+Rhinocrepis	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Rhinolophos	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Rhinolophus JLE sp. B	|	703416	|		|		|	ncbi:867885	|	
+Rhinolophus alpinus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus anderseni	|	1052593	|		|		|	gbif:2432676,irmng:11130004	|	
+Rhinolophus anomalus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus arcuatus mcintyrei	|	6146484	|		|		|	gbif:8105721	|	
+Rhinolophus arcuatus proconsulis	|	6146488	|		|		|	gbif:7397350	|	
+Rhinolophus atlanticus	|	353435	|		|		|	gbif:2432621	|	
+Rhinolophus aurantius	|	798260	|		|		|	gbif:2432738,irmng:10690254	|	
+Rhinolophus barbarus	|	353435	|		|		|	gbif:2432621	|	
+Rhinolophus bifer	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus bihastatus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus borneensis chaseni	|	180050	|		|		|	ncbi:867890	|	
+Rhinolophus cabrerae	|	353435	|		|		|	gbif:2432621	|	
+Rhinolophus carpetanus	|	626350	|		|		|	gbif:2432667	|	
+Rhinolophus clivosus hillorum	|	3614086	|		|		|	gbif:4266698	|	
+Rhinolophus coelophyllus shameli	|	155030	|		|		|	gbif:2432623	|	
+Rhinolophus commersonii	|	6146416	|		|		|	gbif:7575182	|	
+Rhinolophus crumeniferus	|	3614057	|		|		|	gbif:5218590	|	
+Rhinolophus cuneatus	|	467533	|		|		|	ncbi:512570	|	
+Rhinolophus damarensis	|	5340352	|		|		|	ncbi:1434703,gbif:8229484	|	
+Rhinolophus darlingi darlingi	|	756659	|		|		|	gbif:2432673	|	
+Rhinolophus darlingii	|	756659	|		|		|	ncbi:49443	|	
+Rhinolophus eggenhoffner	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus episcopus	|	7067840	|		|		|	ncbi:2590039	|	
+Rhinolophus episcopus caldwelli	|	7067839	|		|		|	ncbi:2590040	|	
+Rhinolophus episcopus episcopus	|	7067840	|		|		|	ncbi:2590039	|	
+Rhinolophus euryotis tatar	|	6146491	|		|		|	gbif:8083547	|	
+Rhinolophus ferrumequinum martinoi	|	867388	|		|		|	gbif:2432655	|	
+Rhinolophus gigas	|	690299	|		|		|	gbif:5706915	|	
+Rhinolophus helvetica	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus hildebrandti eloquens	|	766060	|		|		|	ncbi:519038	|	
+Rhinolophus hildebrandtii	|	263944	|		|		|	ncbi:302411,gbif:4266709	|	
+Rhinolophus inops or arcuatus	|	708633	|		|		|	ncbi:1078820	|	
+Rhinolophus inops or subrufus	|	708625	|		|		|	ncbi:1078825	|	
+Rhinolophus kisnyresiensis	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus landeri guineensis	|	3614101	|		|		|	gbif:2432634	|	
+Rhinolophus lepidus shortridgei	|	3614109	|		|		|	gbif:4266768	|	
+Rhinolophus luctus morio	|	5839512	|		|		|	ncbi:1704492	|	
+Rhinolophus macrotis siamensis	|	180047	|		|		|	gbif:4266763	|	
+Rhinolophus majori	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus minutus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus moravicus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus nordmanni	|	353435	|		|		|	gbif:2432621	|	
+Rhinolophus pallidus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus pearsoni	|	217409	|		|		|	ncbi:188571,irmng:10234003	|	
+Rhinolophus phasma	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus philippinensis montanus	|	3614096	|		|		|	gbif:4266843	|	
+Rhinolophus pusillus blythi	|	914898	|		|		|	ncbi:376555	|	
+Rhinolophus pygmaeus	|	31957	|		|		|	gbif:5218571	|	
+Rhinolophus refulgens cuneatus	|	467533	|		|		|	ncbi:512570	|	
+Rhinolophus rouxi	|	1047994	|		|		|	irmng:10771420	|	
+Rhinolophus rouxii sinicus	|	1047995	|		|		|	ncbi:89399	|	
+Rhinolophus simplex keyensis	|	3614111	|		|		|	gbif:2432638	|	
+Rhinolophus sp. GZNU20080502002	|	728261	|		|		|	ncbi:692277	|	
+Rhinolophus sp. ROM 117760	|	1097174	|		|		|	ncbi:563833	|	
+Rhinolophus stheno microglobosus	|	6146485	|		|		|	gbif:7703688	|	
+Rhinolophus stheno stheno	|	327527	|		|		|	gbif:2432636	|	
+Rhinolophus subrufus or arcuatus	|	4943052	|		|		|	ncbi:1078826	|	
+Rhinolophus toscanus	|	353435	|		|		|	gbif:2432621	|	
+Rhinolophus tridens	|	992342	|		|		|	gbif:2432602	|	
+Rhinolophus trogophilus	|	610867	|		|		|	gbif:2432614	|	
+Rhinolophus vespa	|	610867	|		|		|	gbif:2432614	|	
+Rhinolphus	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Rhinolphus quelpartis	|	800388	|		|		|	ncbi:1203030	|	
+Rhinomegalophus	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Rhinomegalophus paradoxolophus	|	460792	|		|		|	gbif:2432671	|	
+Rhinonicteridae	|	5819794	|		|		|	ncbi:1677019	|	
+Rhinonicteris aurantius	|	798260	|		|		|	irmng:10690254	|	
+Rhinonycteris	|	462738	|		|		|	ncbi:271602,gbif:2432737,irmng:1193995	|	
+Rhinonycteris aurantius	|	798260	|		|		|	ncbi:270786,gbif:2432738	|	
+Rhinophylla	|	113364	|		|		|	irmng:1196698	|	
+Rhinophyllotis	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Rhinopoma cystops	|	79793	|		|		|	ncbi:1034335,gbif:8361455	|	
+Rhinopoma cystops macinnesi	|	3614019	|		|		|	gbif:5707288	|	
+Rhinopomus	|	267985	|		|		|	gbif:7353281,irmng:1303614	|	
+Rhinops	|	1039979	|		|		|	gbif:2433174,irmng:1384754	|	
+Rhinopterus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Rhithronycteris	|	546388	|		|		|	gbif:2433303,irmng:1020223	|	
+Rhizomops	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Rhogeessa parvula aeneus	|	108227	|		|		|	gbif:4266462	|	
+Rhogeëssa	|	76932	|		|		|	irmng:1003520	|	
+Rhogoesa	|	76932	|		|		|	gbif:2432269,irmng:1003520	|	
+Rhogoësa	|	76932	|		|		|	irmng:1003520	|	
+Rhynchocyon	|	10725	|		|		|	irmng:1287938	|	
+Rhynchoniscus	|	75165	|		|		|	gbif:2433094,irmng:1042803	|	
+Rhyneptesicus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Rhyneptesicus nasutus	|	589478	|		|		|	ncbi:568178	|	
+Rhyneptesicus nasutus batinensis	|	5266425	|		|		|	ncbi:1332055	|	
+Rhyneptesicus nasutus matschiei	|	5266426	|		|		|	ncbi:1332056	|	
+Rhyneptesicus nasutus nasutus	|	5266427	|		|		|	ncbi:1332057	|	
+Rhynolophus	|	756634	|		|		|	gbif:2432611,irmng:1304933	|	
+Rickettia	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Romicia	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Romicius	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Rousettus aegypticus	|	813034	|		|		|	ncbi:9407	|	
+Rousettus angolensis	|	687492	|		|		|	ncbi:58071,irmng:11213690	|	
+Rousettus bidens	|	798253	|		|		|	gbif:4265740	|	
+Rousettus egyptiacus	|	813034	|		|		|	ncbi:9407,irmng:11170451	|	
+Rousettus egyptiacus egyptiacus	|	37744	|		|		|	ncbi:77220	|	
+Rousettus egyptiacus princeps	|	37742	|		|		|	ncbi:77221	|	
+Rousettus leschenaulti	|	813050	|		|		|	ncbi:9408,irmng:10238896	|	
+Roussettus	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Scabrifer	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Schizastoma	|	658344	|		|		|	gbif:2433283,irmng:1029222	|	
+Schizonycteris	|	658344	|		|		|	gbif:2433283	|	
+Schizostoma	|	658344	|		|		|	gbif:2433283,irmng:1029222	|	
+Schizostoma behnii	|	3613571	|		|		|	gbif:4265379	|	
+Schizostoma brachyote	|	201782	|		|		|	gbif:4265427	|	
+Schizostoma hirsutum	|	218141	|		|		|	gbif:2433287	|	
+Schizostoma minutum	|	218139	|		|		|	gbif:2433286	|	
+Scotaecus	|	673514	|		|		|	gbif:2432333,irmng:1289262	|	
+Scoteinus	|	113460	|		|		|	gbif:2432277,irmng:1099207	|	
+Scoteinus balstoni	|	3613883	|		|		|	gbif:4266469,irmng:10535789	|	
+Scoteinus influatus	|	3613883	|		|		|	irmng:10535789	|	
+Scoteinus orion	|	3614174	|		|		|	gbif:4266472,irmng:11108995	|	
+Scoteinus sanborni	|	3613886	|		|		|	gbif:4266470,irmng:11333039	|	
+Scotomanes emarginatus	|	759645	|		|		|	gbif:2432278,irmng:10234006	|	
+Scotonycteris occidentalis	|	5839500	|		|		|	ncbi:1609904	|	
+Scotophillus	|	76936	|		|		|	gbif:2432565,irmng:1378796	|	
+Scotophilus australis	|	905052	|		|		|	irmng:10769275	|	
+Scotophilus coromandra	|	687569	|		|		|	gbif:5218458	|	
+Scotophilus gouldii	|	119979	|		|		|	gbif:2432284	|	
+Scotophilus greyii	|	3613884	|		|		|	gbif:4266468,irmng:10530748	|	
+Scotophilus heathi	|	878673	|		|		|	ncbi:159339,irmng:11178321	|	
+Scotophilus hesperus	|	1034632	|		|		|	gbif:8397398	|	
+Scotophilus hirundo	|	759715	|		|		|	gbif:2432335	|	
+Scotophilus leucogaster nucella	|	3613893	|		|		|	ncbi:1850281	|	
+Scotophilus microdon	|	905052	|		|		|	irmng:10769275	|	
+Scotophilus morio	|	905052	|		|		|	gbif:2432295,irmng:10769275	|	
+Scotophilus nigrita nux	|	759736	|		|		|	gbif:5218537	|	
+Scotophilus nigritellus	|	333805	|		|		|	ncbi:565069	|	
+Scotophilus pallidus	|	3613730	|		|		|	gbif:2432334	|	
+Scotophilus picatus	|	3613740	|		|		|	gbif:2432291,irmng:10927431	|	
+Scotophilus pumilus	|	3613800	|		|		|	gbif:4266262,irmng:10953746	|	
+Scotophilus rusticus	|	790967	|		|		|	gbif:5218491	|	
+Scotophilus temmincki collinus	|	3613891	|		|		|	gbif:5707087	|	
+Scotophilus welwitschii	|	746782	|		|		|	gbif:2432469	|	
+Scotophylus	|	76936	|		|		|	gbif:2432565,irmng:1378796	|	
+Scutophilus	|	76936	|		|		|	gbif:2432565,irmng:1378796	|	
+Selysius	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Senonycteris	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Sericonycteris	|	813030	|		|		|	gbif:2432854,irmng:1362106	|	
+Setirostris	|	301605	|		|		|	gbif:2433048	|	
+Spasma	|	289145	|		|		|	gbif:2433350,irmng:1379450	|	
+Spectrellum	|	190919	|		|		|	gbif:2432752,irmng:1422624	|	
+Spectrellum macrourum	|	3613952	|		|		|	gbif:7810095	|	
+Spectrum	|	813030	|		|		|	gbif:2432854,irmng:1362106	|	
+Speorifera	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Sphyrocephalus	|	265191	|		|		|	gbif:2432957,irmng:1283894	|	
+Spyrocephalus	|	265191	|		|		|	gbif:2432957,irmng:1283894	|	
+Stenoderma	|	927278	|		|		|	gbif:2433322,irmng:1207574	|	
+Stenoderma tolteca	|	362821	|		|		|	gbif:4832190	|	
+Stenonycteris	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Stenonycteris lanosus	|	37738	|		|		|	ncbi:77222	|	
+Sturnia	|	927278	|		|		|	gbif:2433322,irmng:1207574	|	
+Sturnira lilium angeli	|	6146466	|		|		|	gbif:7843785	|	
+Sturnira lilium bogotensis	|	136690	|		|		|	gbif:2433331	|	
+Sturnira lilium parvidens	|	655351	|		|		|	ncbi:196700,gbif:7769716	|	
+Sturnira ludovici hondurensis	|	136686	|		|		|	gbif:7964865	|	
+Sturnira luisi paulsoni	|	526955	|		|		|	ncbi:1331069	|	
+Sturnira paulsoni	|	526955	|		|		|	ncbi:1331069,gbif:7655167	|	
+Sturnirops	|	927278	|		|		|	gbif:2433322,irmng:1207574	|	
+Sturnirops mordax	|	756141	|		|		|	gbif:2433333	|	
+Suaptenes	|	3614155	|		|		|	gbif:4831912	|	
+Suaptenes whitei	|	3614168	|		|		|	gbif:4969089	|	
+Sycophaga	|	688702	|		|		|	gbif:2433254,irmng:1224183	|	
+Syndesmotis	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Syndesmotus	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Synotis	|	647751	|		|		|	gbif:2432580,irmng:1306512	|	
+Synotus	|	647751	|		|		|	gbif:2432580,irmng:1306512	|	
+Tadarida acetabulosa	|	294575	|		|		|	gbif:7440669	|	
+Tadarida aurispinosa	|	705003	|		|		|	gbif:2433061	|	
+Tadarida cestoni	|	190910	|		|		|	gbif:2433009	|	
+Tadarida espiritosantensis	|	3613952	|		|		|	gbif:7810095,irmng:11386484	|	
+Tadarida gallagheri	|	3613930	|		|		|	gbif:5218714	|	
+Tadarida jobensis bregullae	|	3613969	|		|		|	gbif:5707225	|	
+Tadarida jobimena	|	435174	|		|		|	ncbi:999963	|	
+Tadarida loriae cobourgiana	|	5835540	|		|		|	gbif:8629468	|	
+Tadarida loriae ridei	|	5835538	|		|		|	gbif:8580585	|	
+Tadarida midas	|	190910	|		|		|	gbif:2433009	|	
+Tadarida nigeriae	|	661827	|		|		|	ncbi:288698	|	
+Tadarida nigrogriseus	|	190910	|		|		|	gbif:2433009	|	
+Tadarida petersoni	|	3613946	|		|		|	gbif:2433078	|	
+Tadarida plicata	|	682737	|		|		|	ncbi:478698	|	
+Tadarida plicatus	|	682737	|		|		|	gbif:5787361	|	
+Tadarida pumila	|	482055	|		|		|	gbif:5787333	|	
+Tadarida ruppellii	|	190910	|		|		|	gbif:2433009	|	
+Tadarida savii	|	190910	|		|		|	gbif:2433009	|	
+Tadarida tomensis	|	3613940	|		|		|	gbif:5707234	|	
+Tadarina	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Tadaris	|	238418	|		|		|	gbif:2433008,irmng:1306901	|	
+Taphonycteris	|	902783	|		|		|	gbif:2433080,irmng:1041987	|	
+Taphozous australis georgianus	|	652339	|		|		|	gbif:5218743	|	
+Taphozous flaviventris	|	468429	|		|		|	gbif:2433083,irmng:10980461	|	
+Taphozous fumosus	|	514592	|		|		|	irmng:11418603	|	
+Taphozous hargravei	|	468429	|		|		|	irmng:10980461	|	
+Taphozous peli	|	3613549	|		|		|	gbif:2433085	|	
+Taphozous saccolaimus	|	505799	|		|		|	irmng:10459737	|	
+Thainycteris	|	505796	|		|		|	gbif:4265944,irmng:1432043	|	
+Thainycteris aureocollaris	|	180056	|		|		|	ncbi:867897,gbif:4265948	|	
+Thiroptera	|	267979	|		|		|	gbif:2432772,irmng:1301963	|	
+Thyreoptera	|	267979	|		|		|	gbif:2432772,irmng:1301963	|	
+Thyreorhina	|	113364	|		|		|	gbif:5218553,irmng:1196698	|	
+Thyroptera lavalii	|	263938	|		|		|	ncbi:302413	|	
+Thyropterus	|	267979	|		|		|	gbif:2432772,irmng:1301963	|	
+Tonatia brasiliense	|	78017	|		|		|	ncbi:409031,gbif:5706814,irmng:10464696	|	
+Tonatia carrikeri	|	856239	|		|		|	ncbi:409032,gbif:5706811,irmng:10232956	|	
+Tonatia evotis	|	375137	|		|		|	ncbi:574022,gbif:5706817,irmng:10232957	|	
+Tonatia schulzi	|	78020	|		|		|	ncbi:409033,gbif:5706813,irmng:11257681	|	
+Tonatia silvicola	|	951266	|		|		|	ncbi:263451,gbif:5706810,irmng:11170447	|	
+Tonatia silvicola occidentalis	|	1030188	|		|		|	gbif:8069316	|	
+Tonatia sylvicola	|	951266	|		|		|	ncbi:263451	|	
+Trachyops	|	843662	|		|		|	gbif:2433299,irmng:1423213	|	
+Tralatitius	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Tralatitus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Triaenops auritus	|	1071075	|		|		|	ncbi:329872,gbif:7568662	|	
+Triaenops furcula	|	221782	|		|		|	gbif:8076939	|	
+Triaenops furculus	|	221782	|		|		|	ncbi:258843,irmng:10233988	|	
+Triaenops pauliani	|	6146495	|		|		|	gbif:7759860	|	
+Triaenops persicus afer	|	448412	|		|		|	ncbi:549403,gbif:8094400	|	
+Triaenops persicus majusculus	|	448412	|		|		|	gbif:8094400	|	
+Triaenops persicus persicus	|	1071077	|		|		|	gbif:2432682	|	
+Tribonophorus	|	988790	|		|		|	gbif:2432820,irmng:1382076	|	
+Trichocoryctes	|	351794	|		|		|	gbif:2433147,irmng:1065436	|	
+Trichocoryes	|	351794	|		|		|	gbif:2433147,irmng:1065436	|	
+Trichocorytes	|	351794	|		|		|	gbif:2433147,irmng:1065436	|	
+Trilatitus	|	238419	|		|		|	gbif:2432384,irmng:1199626	|	
+Trinycteris nicefori	|	218136	|		|		|	ncbi:148068,gbif:4265371	|	
+Trygenycteris	|	687498	|		|		|	gbif:2432798,irmng:1197880	|	
+Tuitatus	|	10727	|		|		|	gbif:2432345,irmng:1277001	|	
+Tylostoma	|	761778	|		|		|	gbif:2433199,irmng:1364795	|	
+Tylostoma	|	843662	|		|		|	gbif:2433299,irmng:1423213	|	
+Tylostomum	|	761778	|		|		|	gbif:2433199,irmng:1364795	|	
+Tyroptera	|	267979	|		|		|	gbif:2432772,irmng:1301963	|	
+Urocryptus	|	190914	|		|		|	irmng:1319774	|	
+Urocryptus bilineatus	|	190912	|		|		|	gbif:5218731	|	
+Uroderma bilobatum davisi	|	6146472	|		|		|	gbif:8316062	|	
+Urodmna	|	401289	|		|		|	gbif:2433154,irmng:1325483	|	
+Uronycteris	|	611442	|		|		|	gbif:2432804,irmng:1272224	|	
+Vampirella	|	658344	|		|		|	gbif:2433283,irmng:1029222	|	
+Vampirus	|	218144	|		|		|	irmng:1039708	|	
+Vampyrella	|	658344	|		|		|	gbif:2433283,irmng:1029222	|	
+Vampyressa (Metavampyressa) nymphaea	|	981726	|		|		|	ncbi:362824	|	
+Vampyriscus	|	690443	|		|		|	ncbi:148031,gbif:4832220,irmng:1212898	|	
+Vampyriscus bidens	|	842098	|		|		|	ncbi:148039,gbif:8412031	|	
+Vampyriscus brocki	|	655347	|		|		|	ncbi:196701,gbif:8370064	|	
+Vampyriscus nymphaea	|	981726	|		|		|	ncbi:362824,gbif:7923589	|	
+Vampyrodes caraccioli major	|	569768	|		|		|	ncbi:933072	|	
+Vampyrops	|	927289	|		|		|	irmng:1051209	|	
+Vampyrus	|	761778	|		|		|	gbif:2433199,irmng:1364795	|	
+Vampyrus	|	218144	|		|		|	irmng:1039708	|	
+Vampyrus	|	792614	|		|		|	gbif:2433181,irmng:1278140	|	
+Vampyrus	|	658345	|		|		|	gbif:2433308,irmng:1017327	|	
+Vampyrus auritus	|	1060474	|		|		|	gbif:5218753	|	
+Vampyrus bidens	|	761780	|		|		|	gbif:2433203	|	
+Vampyrus spectrum	|	353066	|		|		|	gbif:2433341	|	
+Vansonia	|	977395	|		|		|	gbif:2432218,irmng:1104758	|	
+Vansonia rueppellii	|	169161	|		|		|	ncbi:412089	|	
+Vespadelus darlingtoni	|	739212	|		|		|	gbif:4266263,irmng:10792243	|	
+Vespadelus regulus	|	383887	|		|		|	ncbi:138978,gbif:4266267	|	
+Vespadelus sagittula	|	739212	|		|		|	ncbi:258960,irmng:10547516	|	
+Vespadelus vulturnus	|	687559	|		|		|	ncbi:258942,gbif:4266261	|	
+Vesperides	|	401282	|		|		|	gbif:2432340,irmng:1424438	|	
+Vespertilio abramus	|	570453	|		|		|	gbif:5707125	|	
+Vespertilio acetabulosus	|	131230	|		|		|	gbif:2433052	|	
+Vespertilio aenobarbus	|	3613889	|		|		|	gbif:4266477	|	
+Vespertilio albescens	|	353889	|		|		|	gbif:2432424	|	
+Vespertilio albogularis	|	190920	|		|		|	gbif:2432564	|	
+Vespertilio atacamensis	|	175290	|		|		|	gbif:2432457	|	
+Vespertilio auritus austriacus	|	1080291	|		|		|	gbif:5739437	|	
+Vespertilio australis	|	3613644	|		|		|	gbif:2432442,irmng:10464924	|	
+Vespertilio austriacus	|	1080291	|		|		|	gbif:5739437	|	
+Vespertilio austroriparius	|	363026	|		|		|	gbif:2432451	|	
+Vespertilio bechsteinii	|	342718	|		|		|	gbif:2432427	|	
+Vespertilio blepotis	|	238425	|		|		|	irmng:11401205	|	
+Vespertilio bocagii	|	307135	|		|		|	gbif:7261886	|	
+Vespertilio borbonicus	|	759752	|		|		|	gbif:5218530	|	
+Vespertilio borealis	|	61860	|		|		|	gbif:5218543	|	
+Vespertilio brachypterus	|	546477	|		|		|	gbif:2432281	|	
+Vespertilio brandtii	|	353460	|		|		|	gbif:7261875	|	
+Vespertilio capaccinii	|	353431	|		|		|	gbif:2432430	|	
+Vespertilio cephalotes	|	621143	|		|		|	irmng:10231945	|	
+Vespertilio chiloensis	|	175299	|		|		|	gbif:2432419	|	
+Vespertilio chinensis	|	535369	|		|		|	gbif:2432403	|	
+Vespertilio ciliolabrum	|	586288	|		|		|	gbif:2432456	|	
+Vespertilio circumdatus	|	1072700	|		|		|	gbif:4265946	|	
+Vespertilio dasycneme	|	353897	|		|		|	gbif:2432452	|	
+Vespertilio davidii	|	849319	|		|		|	gbif:4266349	|	
+Vespertilio discolor	|	190920	|		|		|	gbif:2432564	|	
+Vespertilio eschscholtzii	|	238425	|		|		|	irmng:11401205	|	
+Vespertilio fimbriatus	|	885003	|		|		|	gbif:4266430	|	
+Vespertilio goudotii	|	31985	|		|		|	gbif:2432415	|	
+Vespertilio gryphus septentrionalis	|	687557	|		|		|	gbif:2432436	|	
+Vespertilio hardwickii	|	6790	|		|		|	gbif:2432546	|	
+Vespertilio hesperida	|	1053242	|		|		|	ncbi:294653	|	
+Vespertilio hispidus	|	539628	|		|		|	gbif:5218608	|	
+Vespertilio imbricatus	|	3613840	|		|		|	gbif:4266283	|	
+Vespertilio innoxius	|	3613782	|		|		|	gbif:2432353	|	
+Vespertilio insularum	|	3613641	|		|		|	gbif:2432447	|	
+Vespertilio jagorii	|	25394	|		|		|	gbif:4266273	|	
+Vespertilio keenii	|	586294	|		|		|	gbif:2432435	|	
+Vespertilio kraschennikovi	|	190920	|		|		|	gbif:2432564	|	
+Vespertilio laniger	|	911474	|		|		|	gbif:4266331	|	
+Vespertilio lasiopterus	|	342724	|		|		|	gbif:5218525	|	
+Vespertilio leibii	|	217241	|		|		|	gbif:2432455	|	
+Vespertilio lepidus	|	120203	|		|		|	gbif:4265593	|	
+Vespertilio lepturus	|	75192	|		|		|	gbif:5218730	|	
+Vespertilio leucomelas	|	1011492	|		|		|	ncbi:187009	|	
+Vespertilio longipes	|	860274	|		|		|	gbif:2432467	|	
+Vespertilio lucifugus austroriparius	|	363026	|		|		|	gbif:2432451	|	
+Vespertilio macropus	|	249353	|		|		|	gbif:4266391,irmng:10718247	|	
+Vespertilio macrotis	|	3613831	|		|		|	gbif:4266292	|	
+Vespertilio magellanicus	|	235397	|		|		|	gbif:4265953	|	
+Vespertilio matroka	|	514381	|		|		|	gbif:4266014	|	
+Vespertilio maximiliani	|	846879	|		|		|	gbif:2433136	|	
+Vespertilio mediterraneus	|	366823	|		|		|	gbif:5707150	|	
+Vespertilio melanorhinus	|	3613687	|		|		|	gbif:4266342	|	
+Vespertilio michnoi	|	190920	|		|		|	gbif:2432564	|	
+Vespertilio muelleri	|	905052	|		|		|	irmng:10769275	|	
+Vespertilio naso	|	75166	|		|		|	gbif:2433095	|	
+Vespertilio nathusii	|	867399	|		|		|	gbif:5218471	|	
+Vespertilio niger	|	673798	|		|		|	gbif:5218652	|	
+Vespertilio noctivagans	|	401283	|		|		|	gbif:2432341	|	
+Vespertilio oreias	|	3613655	|		|		|	gbif:2432433	|	
+Vespertilio oxygnathus	|	743482	|		|		|	gbif:4266394	|	
+Vespertilio pellucidus	|	11586	|		|		|	gbif:2432542	|	
+Vespertilio perspicillata	|	1039980	|		|		|	gbif:2433176	|	
+Vespertilio pipistrellus	|	867410	|		|		|	ncbi:59474	|	
+Vespertilio platyops	|	3613797	|		|		|	gbif:2432367	|	
+Vespertilio pygmaeus	|	366823	|		|		|	gbif:5707150	|	
+Vespertilio ricketti	|	31968	|		|		|	gbif:2432410	|	
+Vespertilio ruber	|	878678	|		|		|	gbif:2432445	|	
+Vespertilio schreibersii	|	238425	|		|		|	irmng:11401205	|	
+Vespertilio siculus	|	190920	|		|		|	gbif:2432564	|	
+Vespertilio spectrum	|	353066	|		|		|	gbif:2433341	|	
+Vespertilio speoris	|	73398	|		|		|	gbif:5218559	|	
+Vespertilio subulatus keenii	|	586294	|		|		|	gbif:2432435	|	
+Vespertilio superans	|	389101	|		|		|	ncbi:105273,gbif:7261801,irmng:10238888	|	
+Vespertilio tasmaniensis	|	3613842	|		|		|	gbif:4266081,irmng:10738038	|	
+Vespertilio timoriensis	|	3613741	|		|		|	gbif:2432521	|	
+Vespertilio tricolor	|	450621	|		|		|	gbif:2432405	|	
+Vespertilio tuberculatus	|	970126	|		|		|	gbif:2432286	|	
+Vespertilio vampyrus niger	|	673798	|		|		|	gbif:5218652	|	
+Vespertilio vampyrus subniger	|	3613498	|		|		|	gbif:5218682	|	
+Vespertiloi lasiopterus	|	342724	|		|		|	gbif:5218525	|	
+Vesperugo	|	190922	|		|		|	gbif:2432562,irmng:1023306	|	
+Vesperugo affinis	|	3613838	|		|		|	gbif:4266079	|	
+Vesperugo blanfordi	|	445745	|		|		|	gbif:2432533	|	
+Vesperugo brunneus	|	176321	|		|		|	gbif:7868202	|	
+Vesperugo flavescens	|	3613788	|		|		|	gbif:4265926	|	
+Vesperugo krefftii	|	3613842	|		|		|	irmng:10738038	|	
+Vesperugo maderensis	|	924729	|		|		|	gbif:5218476	|	
+Vesperugo minahassae	|	3613874	|		|		|	gbif:5218459	|	
+Vesperugo moloneyi	|	3614209	|		|		|	gbif:2432527	|	
+Vesperugo mordax	|	3613841	|		|		|	gbif:4266080	|	
+Vesperugo pachyotis	|	3613803	|		|		|	gbif:2432378	|	
+Vesperugo papuanus	|	3613877	|		|		|	gbif:5707166	|	
+Vesperugo petersi	|	3614193	|		|		|	gbif:4266078	|	
+Vesperugo pulveratus	|	1022374	|		|		|	gbif:4266285	|	
+Vesperugo stenopterus	|	981288	|		|		|	gbif:5218460	|	
+Vesperugo vordermanni	|	3613907	|		|		|	gbif:4266287	|	
+Vesperus	|	190922	|		|		|	gbif:2432562,irmng:1023306	|	
+Vesperus cubanus	|	3613888	|		|		|	gbif:4266475	|	
+Vesperus doriae	|	3613899	|		|		|	gbif:2432532	|	
+Vesperus sinensis	|	389101	|		|		|	gbif:7261801	|	
+Xantarpya	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Xantharpyia	|	813038	|		|		|	gbif:2432946,irmng:1196669	|	
+Xenoctenes	|	658344	|		|		|	gbif:2433283,irmng:1029222	|	
+Xiphonycteris	|	1015445	|		|		|	gbif:2433065,irmng:1017190	|	
+Xiphonycteris spurrelli	|	3613984	|		|		|	gbif:2433074	|	
+Zygaenocephalus	|	265191	|		|		|	gbif:2432957,irmng:1283894	|	
+greater Indian fruit bat	|	588290	|		|		|	ncbi:143291	|	

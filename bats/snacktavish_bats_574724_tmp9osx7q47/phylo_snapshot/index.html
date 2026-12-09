@@ -1,0 +1,106 @@
+<html>
+<head>
+<link rel="stylesheet" href="https://opentreeoflife.github.io/css/main.css">
+<style>
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+</style>
+
+    <div></div>
+</head>
+<body>
+    <div>
+<p>Propinquity output documentation. The top-level docs are
+  <a href="../index.html">here</a>.
+<p>The <em>phylo_snapshot</em> directory copies of the NexSON files for each tree that is a
+  phylogenetic input. </p>
+<p><strong>Next step: </strong>Removing nodes from the phylogenetic inputs
+because of problems associated with the mapping of OTUs to the OTTaxonomy.
+See <a href="../cleaned_phylo/index.html">../cleaned_phylo/index.html</a>
+for details about that step.</p>
+<p><strong>Results: </strong></p>
+<ul>
+    <li><a href="./concrete_rank_collection.json">concrete_rank_collection.json</a>
+    is a version of <a href="../phylo_input/rank_collection.json">../phylo_input/rank_collection.json</a>
+    with git SHAs filled in. Rerunning the pipeline with this collection should
+    yield the same inputs.
+    </li>
+    <li><a href="./collections_shard_shas.txt">collections_shard_shas.txt</a>
+    holds a list of the SHAs for the HEADs of each collection shard of the
+    phylesystem at the time the supertree operation was run. In the case of
+    this run:
+        <ul>
+            <li>bac9dc17b45ea7b82f53afef320f4d8e3c47e42d</li>
+        </ul>
+    </li>
+    <li>The 15 NexSON files stored are:
+        <table>
+            <tr><th>Link to NexSON</th><th>git object SHA of for source of NexSON</th></tr>
+            <tr>
+                <td><a href="./tree_ot_3304@tree2.json">tree_ot_3304@tree2.json</a></td>
+                <td><code>95b0a7146a78209e71e48b3b6c2b4a03692754fb</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_3304@tree1.json">tree_ot_3304@tree1.json</a></td>
+                <td><code>95b0a7146a78209e71e48b3b6c2b4a03692754fb</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_3305@tree3.json">tree_ot_3305@tree3.json</a></td>
+                <td><code>ec8540ed811fbea5e1e9b30700bbf90d8484892b</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_3372@tree1.json">tree_ot_3372@tree1.json</a></td>
+                <td><code>3eadb63232b67ff4bfa2f123a190118c708ce925</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_2251@tree3.json">tree_ot_2251@tree3.json</a></td>
+                <td><code>e9dbce591f5c84c009af039e3a63fa67bcce5f17</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_2250@tree1.json">tree_ot_2250@tree1.json</a></td>
+                <td><code>b5dbeb8712554633cf0485d3f62784cad057a7e4</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_1409@Tr87541.json">tree_ot_1409@Tr87541.json</a></td>
+                <td><code>df74014c018a3137033494a69073494f5a6fbfb2</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_254@Tr87680.json">tree_ot_254@Tr87680.json</a></td>
+                <td><code>2c5b7ccedd590dbdb0c38e678e4f15e47e08cbaa</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_2252@tree1.json">tree_ot_2252@tree1.json</a></td>
+                <td><code>d8c67f6763a23e334e9cc1184679aa81f03a4b77</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_2247@tree1.json">tree_ot_2247@tree1.json</a></td>
+                <td><code>242a1dd1a1ef1cc73bccf21f4f7aec613851debc</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_pg_1634@tree3303.json">tree_pg_1634@tree3303.json</a></td>
+                <td><code>7c2dfc631d582b949f8b45d814fc2c2bcdfd2391</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_pg_167@tree1387.json">tree_pg_167@tree1387.json</a></td>
+                <td><code>813427427343e688afcd8892f5070ddc4dbd6d16</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_pg_2401@tree6387.json">tree_pg_2401@tree6387.json</a></td>
+                <td><code>5445493fb1394c674d4fedc0902a87a849db2e12</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_3307@tree2.json">tree_ot_3307@tree2.json</a></td>
+                <td><code>e334e0942fc679db736e4b1ec04c9dd56cd70b6c</code></td>
+            </tr>
+            <tr>
+                <td><a href="./tree_ot_1990@tree1.json">tree_ot_1990@tree1.json</a></td>
+                <td><code>3c985409bdb94cb34e8aad031d38f4d655a99c9c</code></td>
+            </tr>
+        </table>
+    </li>
+</div>
+</body>
+</html>
+

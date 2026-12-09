@@ -1,0 +1,1193 @@
+Chiroptera ott574724 : 2289
+  mrcaott6790ott9379 : 1494
+    mrcaott6790ott73572 : 1188
+      mrcaott6790ott6794 : 1080
+        mrcaott6790ott6795 : 1078
+          mrcaott6790ott130215 : 1065
+            Vespertilionidae ott238434 : 899
+              mrcaott6790ott10540 : 832
+                mrcaott6790ott10323 : 691
+                  mrcaott6790ott31968 : 362
+                    mrcaott6790ott388462 : 114
+                      mrcaott6790ott76760 : 112
+                        mrcaott6790ott25394 : 33
+                          Kerivoula ott493735 : 29
+                            mrcaott6790ott1022368 : 10
+                              mrcaott6790ott183383 : 9
+                                mrcaott6790ott183386 : 7
+                                  mrcaott6790ott183380 : 6
+                                    mrcaott6790ott1010682 : 3
+                                      mrcaott1010682ott1022371 : 2
+                                    mrcaott183380ott1025538 : 3
+                                      mrcaott183380ott598192 : 2
+                                mrcaott183383ott493736 : 2
+                          Phoniscus ott25392 : 4
+                        mrcaott76760ott76761 : 79
+                          mrcaott176327ott349635 : 33
+                            mrcaott176327ott180044 : 29
+                              mrcaott176327ott259900 : 28
+                                mrcaott176327ott349625 : 23
+                                  mrcaott176327ott190903 : 18
+                                    mrcaott176327ott772161 : 3
+                                      mrcaott176327ott6146517 : 2
+                                    mrcaott190903ott575947 : 15
+                                      mrcaott190903ott366333 : 11
+                                        mrcaott190903ott233915 : 10
+                                          mrcaott190903ott448968 : 4
+                                            mrcaott190903ott6146523 : 3
+                                              mrcaott190903ott434676 : 2
+                                          mrcaott233915ott391988 : 6
+                                            mrcaott233915ott505794 : 5
+                                              mrcaott233915ott325191 : 4
+                                                mrcaott233915ott325199 : 2
+                                                mrcaott325191ott6146512 : 2
+                                      mrcaott575947ott772158 : 4
+                                        mrcaott772158ott6146513 : 3
+                                          mrcaott772158ott3613775 : 2
+                                          Murina aurata ott45655 : 1
+                                  mrcaott349625ott434674 : 5
+                                    mrcaott349625ott434682 : 2
+                                    mrcaott434674ott448966 : 3
+                                      mrcaott434674ott6146520 : 2
+                                mrcaott259900ott5925644 : 5
+                                  mrcaott259900ott772163 : 4
+                                    mrcaott259900ott434680 : 3
+                                  Murina huttoni ott61865 : 1
+                            Harpiola ott349636 : 2
+                          mrcaott842480ott1053246 : 5
+                            Harpiocephalus ott842479 : 3
+                            mrcaott1053246ott1059715 : 2
+                      Eudiscopus ott264809 : 1
+                      Myotis cf. nipalensis ott840249 : 1
+                    mrcaott31968ott939109 : 114
+                      mrcaott31968ott61869 : 113
+                        mrcaott31968ott31985 : 72
+                          mrcaott31968ott311768 : 61
+                            mrcaott31968ott353431 : 37
+                              mrcaott31968ott149594 : 29
+                                mrcaott31968ott249353 : 20
+                                  mrcaott31968ott76756 : 13
+                                    mrcaott31968ott95269 : 7
+                                      mrcaott31968ott434679 : 5
+                                        mrcaott31968ott275050 : 4
+                                          Myotis adversus ott342710 : 3
+                                      mrcaott95269ott885003 : 2
+                                    mrcaott76756ott353888 : 6
+                                      mrcaott76756ott488513 : 2
+                                      mrcaott353888ott423040 : 4
+                                        mrcaott423040ott434678 : 3
+                                          mrcaott434678ott5835524 : 2
+                                  mrcaott249353ott964601 : 7
+                                    mrcaott249353ott363061 : 6
+                                      mrcaott249353ott5223238 : 5
+                                        mrcaott249353ott353891 : 3
+                                          mrcaott249353ott353886 : 2
+                                        Myotis horsfieldii ott249359 : 2
+                                mrcaott149594ott626682 : 9
+                                  mrcaott149594ott353897 : 7
+                                    mrcaott149594ott379806 : 5
+                                      mrcaott149594ott840250 : 2
+                                      mrcaott379806ott620441 : 3
+                                        mrcaott379806ott620439 : 2
+                                    mrcaott353897ott5835521 : 2
+                                  mrcaott626682ott878676 : 2
+                                    Myotis muricola ott878677 : 1
+                              mrcaott353431ott500877 : 8
+                                mrcaott500877ott860274 : 7
+                                  mrcaott500877ott964599 : 4
+                                    mrcaott500877ott4118280 : 3
+                                      mrcaott500877ott849319 : 2
+                                        Myotis siligorensis ott687555 : 1
+                                  mrcaott860274ott964597 : 3
+                                    mrcaott860274ott911474 : 2
+                            mrcaott311768ott342718 : 24
+                              mrcaott311768ott569193 : 19
+                                mrcaott311768ott535369 : 12
+                                  mrcaott311768ott7067887 : 11
+                                    mrcaott311768ott569194 : 8
+                                      mrcaott311768ott569191 : 3
+                                        Myotis bombinus ott311767 : 1
+                                        mrcaott569191ott569192 : 2
+                                      mrcaott569194ott7067888 : 4
+                                        mrcaott569194ott878681 : 2
+                                        Myotis escalerai ott756577 : 2
+                                    mrcaott7067887ott7067892 : 3
+                                      Myotis nattereri ott1008252 : 2
+                                mrcaott569193ott771907 : 7
+                                  mrcaott569193ott610509 : 5
+                                    mrcaott569193ott743482 : 4
+                                      mrcaott569193ott610511 : 2
+                                      mrcaott743482ott1038701 : 2
+                                    Myotis myotis ott966432 : 1
+                                  mrcaott771907ott1015040 : 2
+                              mrcaott342718ott828078 : 5
+                                mrcaott342718ott434671 : 3
+                                  mrcaott434671ott476750 : 2
+                                Myotis daubentonii ott407052 : 2
+                          mrcaott31985ott80282 : 11
+                            mrcaott31985ott80285 : 7
+                              mrcaott31985ott434436 : 2
+                              mrcaott80285ott5223240 : 5
+                                mrcaott80285ott746782 : 4
+                                  mrcaott80285ott3613645 : 3
+                                    mrcaott80285ott505486 : 2
+                                Myotis bocagii ott307135 : 1
+                            mrcaott80282ott476752 : 4
+                              mrcaott80282ott450621 : 3
+                                mrcaott450621ott1080294 : 2
+                        mrcaott61869ott292390 : 41
+                          mrcaott61869ott6146533 : 38
+                            mrcaott61869ott878680 : 37
+                              mrcaott61869ott217241 : 34
+                                mrcaott61869ott507837 : 25
+                                  mrcaott61869ott363081 : 19
+                                    mrcaott61869ott175290 : 18
+                                      mrcaott61869ott353894 : 5
+                                        mrcaott61869ott878678 : 4
+                                          mrcaott61869ott1066079 : 3
+                                            mrcaott61869ott267991 : 2
+                                      mrcaott175290ott238420 : 13
+                                        mrcaott175290ott175299 : 11
+                                          mrcaott175290ott1022617 : 8
+                                            mrcaott175290ott898244 : 7
+                                              mrcaott175290ott307133 : 6
+                                                mrcaott307133ott307134 : 5
+                                                  mrcaott307133ott898239 : 2
+                                                    Myotis nesopolus ott898241 : 1
+                                                  mrcaott307134ott353889 : 3
+                                                    mrcaott307134ott6146532 : 2
+                                                      Myotis oxyotus ott878679 : 1
+                                              Myotis martiniquensis ott939105 : 1
+                                          mrcaott175299ott213632 : 3
+                                            mrcaott213632ott363026 : 2
+                                        mrcaott238420ott878682 : 2
+                                  mrcaott507837ott514767 : 6
+                                    mrcaott507837ott3613677 : 5
+                                      Myotis lucifugus ott342715 : 4
+                                        mrcaott588213ott864251 : 2
+                                mrcaott217241ott307132 : 9
+                                  mrcaott217241ott586288 : 4
+                                    mrcaott217241ott235788 : 2
+                                    mrcaott586288ott3613687 : 2
+                                  mrcaott307132ott498123 : 5
+                                    mrcaott307132ott586294 : 3
+                                      mrcaott586294ott3613666 : 2
+                                        Myotis evotis ott235790 : 1
+                                    mrcaott498123ott687557 : 2
+                              mrcaott878680ott939110 : 3
+                                mrcaott878680ott3613639 : 2
+                            Myotis brandtii ott353460 : 1
+                          mrcaott292390ott353458 : 3
+                            mrcaott292390ott888165 : 2
+                      Submyotodon ott3614201 : 1
+                  mrcaott10323ott76937 : 329
+                    mrcaott10323ott17470 : 291
+                      mrcaott10323ott76914 : 221
+                        mrcaott10323ott11548 : 205
+                          mrcaott10323ott62950 : 66
+                            mrcaott10323ott759645 : 38
+                              mrcaott10323ott68493 : 36
+                                mrcaott10323ott68496 : 31
+                                  mrcaott10323ott176332 : 16
+                                    mrcaott10323ott10737 : 10
+                                      Histiotus ott10326 : 8
+                                        mrcaott10323ott3613723 : 3
+                                          mrcaott10323ott3613722 : 2
+                                      mrcaott10737ott3613781 : 2
+                                    mrcaott176332ott314000 : 6
+                                      mrcaott176332ott353890 : 3
+                                        mrcaott353890ott842474 : 2
+                                      mrcaott314000ott3613782 : 3
+                                        mrcaott314000ott3613786 : 2
+                                  mrcaott68496ott400030 : 15
+                                    mrcaott68496ott589483 : 10
+                                      mrcaott68496ott589485 : 5
+                                        mrcaott68496ott68497 : 3
+                                          mrcaott68497ott68498 : 2
+                                        mrcaott589485ott589487 : 2
+                                    mrcaott400030ott589481 : 5
+                                      mrcaott400030ott493714 : 3
+                                        mrcaott400030ott873668 : 2
+                                      mrcaott589481ott5266423 : 2
+                                Eptesicus isabellinus ott957357 : 2
+                                mrcaott5266422ott5266428 : 3
+                                  Eptesicus hottentotus ott716071 : 2
+                              mrcaott759645ott797470 : 2
+                                Scotomanes ott113460 : 1
+                                Ia ott797469 : 1
+                            mrcaott62950ott180056 : 28
+                              mrcaott62950ott445742 : 18
+                                mrcaott62950ott445745 : 17
+                                  Glauconycteris ott235405 : 16
+                                    mrcaott62950ott176329 : 4
+                                      mrcaott176329ott235402 : 3
+                                        mrcaott235402ott235416 : 2
+                              mrcaott180056ott401283 : 10
+                                Arielulus ott505796 : 6
+                                mrcaott401283ott977396 : 4
+                                  Lasionycteris ott401282 : 1
+                                  Nycticeius ott401280 : 3
+                          mrcaott11548ott5266425 : 139
+                            mrcaott11548ott31967 : 136
+                              mrcaott11548ott190920 : 77
+                                mrcaott11548ott113461 : 63
+                                  mrcaott11548ott1066074 : 52
+                                    mrcaott11548ott119979 : 50
+                                      mrcaott11548ott136222 : 24
+                                        mrcaott11548ott136173 : 20
+                                          mrcaott11548ott450569 : 13
+                                            mrcaott11548ott450562 : 8
+                                              mrcaott11548ott514381 : 6
+                                                Laephotis ott11533 : 4
+                                                  mrcaott11548ott1053237 : 2
+                                                mrcaott514381ott781533 : 2
+                                              mrcaott450562ott1026886 : 2
+                                            mrcaott450569ott450573 : 5
+                                              mrcaott450569ott826854 : 3
+                                                mrcaott826854ott3613785 : 2
+                                              mrcaott450573ott5835527 : 2
+                                          mrcaott136173ott286103 : 7
+                                            mrcaott136173ott687562 : 4
+                                              mrcaott136173ott450792 : 3
+                                                mrcaott136173ott176321 : 2
+                                            mrcaott286103ott3613840 : 3
+                                              mrcaott286103ott3613869 : 2
+                                        mrcaott136222ott598495 : 4
+                                          Parahypsugo ott7067906 : 3
+                                          Nycticeinops ott342709 : 1
+                                      mrcaott119979ott604150 : 26
+                                        mrcaott119979ott383887 : 11
+                                          mrcaott119979ott687566 : 5
+                                            mrcaott119979ott905052 : 3
+                                              mrcaott119979ott970126 : 2
+                                            mrcaott687566ott867402 : 2
+                                          mrcaott383887ott739212 : 6
+                                            mrcaott383887ott687559 : 2
+                                        mrcaott604150ott1022374 : 15
+                                          mrcaott604150ott743480 : 14
+                                            mrcaott604150ott626354 : 13
+                                              mrcaott604150ott709480 : 12
+                                                mrcaott604150ott604157 : 3
+                                                  mrcaott604150ott604158 : 2
+                                                mrcaott709480ott1080298 : 4
+                                                  mrcaott709480ott743477 : 2
+                                                mrcaott3613838ott3613842 : 5
+                                                  mrcaott3613838ott3613841 : 3
+                                    mrcaott1066074ott1066077 : 2
+                                  mrcaott113461ott546477 : 11
+                                    mrcaott113461ott1059877 : 9
+                                      Tylonycteris ott113463 : 7
+                                      Cassistrellus ott7067851 : 2
+                                    mrcaott546477ott981290 : 2
+                                      Philetor ott546480 : 1
+                                Vespertilio ott190922 : 14
+                              mrcaott31967ott451719 : 59
+                                mrcaott31967ott169161 : 46
+                                  mrcaott31967ott169165 : 45
+                                    mrcaott31967ott505803 : 18
+                                      Glischropus ott505793 : 5
+                                        mrcaott505803ott5835528 : 2
+                                      mrcaott570453ott743848 : 12
+                                        mrcaott570453ott687569 : 7
+                                          mrcaott570453ott703412 : 3
+                                            mrcaott570453ott687548 : 2
+                                          mrcaott687569ott703409 : 2
+                                            Pipistrellus javanicus ott826863 : 1
+                                        mrcaott743848ott3613874 : 2
+                                        mrcaott981288ott3613829 : 3
+                                    mrcaott169165ott261435 : 27
+                                      mrcaott169165ott867399 : 13
+                                        mrcaott169165ott366823 : 11
+                                          mrcaott169165ott790967 : 8
+                                            mrcaott169165ott1061091 : 4
+                                              mrcaott169165ott924729 : 2
+                                              Pipistrellus kuhlii ott867394 : 2
+                                          mrcaott366823ott867410 : 3
+                                            mrcaott366823ott743478 : 2
+                                        mrcaott867399ott3613858 : 2
+                                      Nyctalus ott966433 : 14
+                                        mrcaott261435ott342724 : 3
+                                          mrcaott342724ott434673 : 2
+                                        mrcaott277064ott434672 : 4
+                                          mrcaott277064ott286039 : 2
+                                            Nyctalus leisleri ott342721 : 1
+                                          mrcaott434672ott835354 : 2
+                                mrcaott451719ott798251 : 13
+                                  Scotoecus ott673514 : 8
+                                    mrcaott759715ott3613732 : 2
+                                  Scotorepens ott1066081 : 5
+                                    mrcaott3613884ott3613886 : 2
+                            Eptesicus nasutus ott589478 : 3
+                        mrcaott76914ott76933 : 16
+                          mrcaott76914ott127235 : 11
+                            mrcaott76914ott267465 : 8
+                              mrcaott76914ott76917 : 7
+                                mrcaott76914ott687550 : 2
+                                mrcaott76917ott473223 : 5
+                                  mrcaott76917ott267463 : 4
+                                    mrcaott76917ott842009 : 3
+                                      mrcaott76917ott108227 : 2
+                            Antrozous ott238415 : 2
+                      mrcaott17470ott61857 : 70
+                        mrcaott17470ott647747 : 50
+                          mrcaott17470ott76925 : 40
+                            Plecotus ott977399 : 30
+                              mrcaott17470ott86270 : 7
+                                mrcaott17470ott826476 : 2
+                                mrcaott86270ott1055359 : 5
+                                  mrcaott86270ott875924 : 4
+                                    mrcaott86270ott580539 : 2
+                                    Plecotus teneriffae ott264117 : 2
+                                  Plecotus austriacus ott1080291 : 1
+                              mrcaott287109ott379175 : 9
+                                mrcaott287109ott287111 : 5
+                                  mrcaott287111ott350140 : 3
+                                    mrcaott287111ott911639 : 2
+                                mrcaott379175ott826475 : 3
+                                  mrcaott379175ott911641 : 2
+                                  Plecotus macrobullaris ott50014 : 1
+                            mrcaott76925ott76928 : 10
+                              mrcaott76925ott401287 : 2
+                                Euderma ott76924 : 1
+                                Idionycteris ott401286 : 1
+                              mrcaott76928ott129675 : 8
+                                Otonycteris ott76926 : 2
+                                Corynorhinus ott346841 : 6
+                                  mrcaott129675ott226087 : 5
+                                    Corynorhinus townsendii ott842471 : 4
+                          mrcaott647747ott977400 : 10
+                            Barbastella ott647751 : 7
+                              mrcaott647747ott709474 : 3
+                                mrcaott709474ott911449 : 2
+                            mrcaott977400ott1034632 : 3
+                              Perimyotis ott6146540 : 1
+                              mrcaott1034632ott3613836 : 2
+                                Parastrellus ott716687 : 1
+                        mrcaott61857ott297963 : 20
+                          mrcaott61857ott5839506 : 14
+                            mrcaott61857ott7067854 : 13
+                              Lasiurus ott447954 : 12
+                                mrcaott61860ott5925640 : 3
+                                  mrcaott61860ott635121 : 2
+                                  Lasiurus blossevillii ott362948 : 1
+                              Dasypterus intermedius ott170073 : 1
+                          mrcaott297963ott447957 : 4
+                            mrcaott297963ott5839505 : 2
+                              Aeorestes cinereus ott369537 : 1
+                            mrcaott447957ott635119 : 2
+                    Scotophilus ott76936 : 38
+                      mrcaott127240ott759736 : 15
+                        mrcaott127240ott878673 : 14
+                          mrcaott127240ott1060211 : 12
+                            mrcaott127240ott333805 : 10
+                              mrcaott127240ott333803 : 2
+                              mrcaott333805ott759739 : 8
+                                Scotophilus viridis ott819861 : 1
+                                mrcaott759739ott759752 : 7
+                                  mrcaott759739ott883607 : 5
+                                    mrcaott759739ott6146545 : 4
+                                      mrcaott759739ott6146546 : 2
+                                      mrcaott6146545ott6146548 : 2
+                                  mrcaott759752ott6146547 : 2
+                            mrcaott1060211ott1060232 : 2
+                          mrcaott878673ott3613890 : 2
+                      Scotophilus clade ott7067912 : 6
+                mrcaott488515ott4943058 : 3
+                  Cistugo ott533619 : 2
+                  Palaeochiropterygidae ott4943053 : 1
+                    Chadronycteris ott4943057 : 1
+                mrcaott3613853ott3613863 : 2
+                Scotozous ott3614128 : 1
+                Scoteanax ott3614191 : 1
+                Pharotis ott3614132 : 1
+                Mimetillus ott3614192 : 1
+              mrcaott18883ott4118397 : 62
+                Miniopterinae ott846399 : 61
+                  Miniopterus ott238423 : 61
+                    mrcaott18883ott319315 : 27
+                      mrcaott18883ott306577 : 18
+                        mrcaott18883ott61862 : 16
+                          mrcaott18883ott7067864 : 14
+                            mrcaott18883ott49458 : 13
+                              mrcaott18883ott419868 : 10
+                                mrcaott18883ott354311 : 9
+                                  mrcaott18883ott350062 : 7
+                                    mrcaott18883ott316411 : 6
+                                      mrcaott18883ott419869 : 4
+                                        mrcaott18883ott316419 : 2
+                                        mrcaott419869ott479523 : 2
+                                      mrcaott316411ott522098 : 2
+                                  mrcaott354311ott996932 : 2
+                                Miniopterus griveaudi ott584454 : 1
+                              mrcaott49458ott350060 : 3
+                                mrcaott49458ott198429 : 2
+                            Miniopterus natalensis ott18887 : 1
+                          mrcaott61862ott306579 : 2
+                      mrcaott319315ott366155 : 9
+                        mrcaott366155ott829941 : 8
+                          mrcaott829941ott1011476 : 3
+                            mrcaott1011476ott1011491 : 2
+                          mrcaott1002666ott1002668 : 4
+                            mrcaott1002666ott1002669 : 3
+                              mrcaott1002669ott1002683 : 2
+                    mrcaott18885ott306581 : 6
+                      mrcaott18885ott61867 : 4
+                        mrcaott18885ott598189 : 3
+                          mrcaott598189ott1002681 : 2
+                      mrcaott306581ott306583 : 2
+                Tachypteron ott4118396 : 1
+              Niumbaha ott6146535 : 1
+              Atalapha ott7656404 : 1
+            Molossidae ott238416 : 166
+              mrcaott130215ott539635 : 163
+                mrcaott130215ott131230 : 162
+                  mrcaott130215ott190910 : 128
+                    mrcaott130215ott1066066 : 125
+                      mrcaott130215ott171153 : 124
+                        mrcaott130215ott171158 : 115
+                          mrcaott130215ott294575 : 52
+                            mrcaott130215ott267993 : 50
+                              mrcaott130215ott301606 : 41
+                                mrcaott130215ott171156 : 24
+                                  mrcaott130215ott633522 : 19
+                                    mrcaott130215ott132211 : 16
+                                      Cynomops ott300977 : 15
+                                        mrcaott7067777ott7067778 : 2
+                                          Cynomops abrasus ott1014495 : 1
+                                          Cynomops paranus ott300974 : 1
+                                    mrcaott633522ott856222 : 2
+                                  mrcaott171156ott301610 : 5
+                                    Nyctinomops ott705008 : 4
+                                      mrcaott171156ott705003 : 3
+                                        mrcaott171156ott301608 : 2
+                                Eumops ott825957 : 17
+                                  mrcaott301606ott5223237 : 10
+                                    mrcaott301606ott633528 : 9
+                                      mrcaott301606ott446277 : 7
+                                        mrcaott446277ott446280 : 6
+                                          mrcaott446277ott446282 : 4
+                                            mrcaott446282ott839628 : 2
+                                              Eumops glaucinus ott548118 : 1
+                                          mrcaott446280ott779246 : 2
+                                      mrcaott633528ott842476 : 2
+                                    Eumops bonariensis ott781186 : 1
+                                  mrcaott599542ott839631 : 2
+                              mrcaott267993ott301613 : 9
+                                mrcaott267993ott7067790 : 5
+                                  mrcaott267993ott485768 : 2
+                                  Molossus molossus ott301603 : 3
+                                Promops ott301612 : 3
+                            mrcaott294575ott435177 : 2
+                          mrcaott171158ott1066068 : 63
+                            mrcaott171158ott263936 : 60
+                              mrcaott171158ott663933 : 52
+                                mrcaott171158ott435174 : 49
+                                  mrcaott171158ott5835537 : 2
+                                  mrcaott435174ott482055 : 47
+                                    mrcaott435174ott598195 : 3
+                                      mrcaott598195ott682737 : 2
+                                    mrcaott482055ott661827 : 16
+                                      mrcaott482055ott661824 : 15
+                                        mrcaott482055ott661833 : 12
+                                          mrcaott482055ott482058 : 8
+                                            mrcaott482055ott5839518 : 5
+                                              Chaerephon pumilus ott1079628 : 4
+                                            mrcaott482058ott943303 : 3
+                                              mrcaott943303ott5835534 : 2
+                                          mrcaott661833ott956751 : 4
+                                            mrcaott661833ott873208 : 2
+                                            mrcaott956751ott1015438 : 2
+                                        mrcaott661824ott956753 : 3
+                                          mrcaott661824ott999061 : 2
+                                Myopterus ott839608 : 3
+                              mrcaott263936ott541661 : 8
+                                mrcaott263936ott1015513 : 4
+                                  mrcaott1015513ott3613993 : 3
+                                    Sauromys ott435180 : 1
+                                    mrcaott3613993ott5835541 : 2
+                                Tadarida brasiliensis ott238412 : 4
+                            mrcaott1066068ott5835538 : 3
+                              mrcaott1066068ott5835539 : 2
+                        Otomops ott171155 : 9
+                          mrcaott171153ott205258 : 2
+                          mrcaott764469ott764470 : 2
+                    mrcaott190910ott609829 : 3
+                      mrcaott190910ott1011475 : 2
+                  mrcaott3613996ott5835535 : 3
+                    mrcaott5835535ott5835540 : 2
+                  Molossus currentium ott3614007 : 1
+              Tomopeas ott876504 : 1
+              Platymops ott3614012 : 1
+          Natalidae ott1018309 : 13
+            mrcaott6795ott120205 : 12
+              Chilonatalus ott120204 : 3
+              Natalus ott190919 : 9
+                mrcaott120209ott190917 : 4
+                  mrcaott120209ott120212 : 2
+                  mrcaott190917ott3614036 : 2
+                    Natalus stramineus ott579474 : 1
+            Nyctiellus ott120208 : 1
+        Myzopodidae ott6788 : 2
+          Myzopoda ott6789 : 2
+      mrcaott73572ott215195 : 108
+        Emballonuridae ott581454 : 68
+          mrcaott73572ott879091 : 46
+            Emballonurinae ott846885 : 45
+              mrcaott73572ott426050 : 17
+                mrcaott73572ott156176 : 5
+                  Coleura ott846882 : 3
+                    mrcaott73572ott5839514 : 2
+                  mrcaott156176ott164472 : 2
+                mrcaott426050ott514588 : 7
+                  mrcaott426050ott464409 : 3
+                    mrcaott464409ott514602 : 2
+                  mrcaott514588ott1011473 : 4
+                    mrcaott1011473ott5223252 : 3
+                      mrcaott1011473ott1073068 : 2
+                      Emballonura semicaudata ott99583 : 1
+              mrcaott75160ott75166 : 28
+                mrcaott75160ott464407 : 19
+                  mrcaott75160ott75168 : 18
+                    mrcaott75160ott391954 : 15
+                      mrcaott75160ott75171 : 9
+                        mrcaott75160ott1009283 : 5
+                          mrcaott75160ott75163 : 3
+                            mrcaott75163ott432533 : 2
+                          mrcaott1009283ott1009284 : 2
+                        mrcaott75171ott755426 : 2
+                          Cormura ott75170 : 1
+                      mrcaott391954ott599540 : 6
+                        Diclidurus ott353068 : 5
+                          mrcaott391954ott432527 : 3
+                            mrcaott432527ott1060477 : 2
+                        Cyttarops ott130218 : 1
+                    Balantiopteryx ott353069 : 3
+                      mrcaott75168ott432529 : 2
+                  Mosia ott464402 : 1
+                mrcaott75166ott75192 : 9
+                  Rhynchonycteris ott75165 : 1
+                  mrcaott75192ott432531 : 8
+                    Saccopteryx ott190914 : 6
+                      mrcaott75192ott190912 : 2
+                      mrcaott232377ott232381 : 2
+                    Centronycteris ott846883 : 2
+          mrcaott75194ott468429 : 13
+            mrcaott75194ott505799 : 9
+              mrcaott75194ott432535 : 8
+                mrcaott75194ott451724 : 7
+                  mrcaott451724ott3613554 : 6
+                    mrcaott451724ott514592 : 5
+                      mrcaott514592ott1011486 : 4
+                        mrcaott514592ott514605 : 3
+                          mrcaott514592ott652339 : 2
+          Dhofarella ott4118398 : 1
+        mrcaott215195ott6146556 : 40
+          Nycteridae ott1018272 : 39
+            Nycteris ott342728 : 39
+              mrcaott215195ott1073070 : 5
+                mrcaott215195ott498178 : 4
+                  mrcaott215195ott648835 : 2
+                  mrcaott498178ott787378 : 2
+              mrcaott342726ott539628 : 2
+          Nycterididae ott6146554 : 1
+            Chibanycteris ott6146555 : 1
+    mrcaott9379ott604409 : 306
+      mrcaott9379ott263938 : 303
+        mrcaott9379ott167316 : 289
+          Phyllostomidae ott289151 : 272
+            mrcaott9379ott201782 : 266
+              mrcaott9379ott238431 : 251
+                mrcaott9379ott78017 : 246
+                  mrcaott9379ott50391 : 216
+                    mrcaott9379ott218142 : 179
+                      mrcaott9379ott248893 : 173
+                        mrcaott9379ott201779 : 152
+                          mrcaott9379ott546394 : 136
+                            Stenodermatinae ott1039976 : 133
+                              mrcaott9379ott132184 : 101
+                                mrcaott9379ott246706 : 57
+                                  mrcaott9379ott842061 : 48
+                                    mrcaott9379ott167314 : 47
+                                      mrcaott9379ott130225 : 36
+                                        mrcaott9379ott513416 : 25
+                                          mrcaott9379ott431860 : 24
+                                            mrcaott9379ott805981 : 21
+                                              mrcaott9379ott62482 : 19
+                                                mrcaott9379ott62481 : 12
+                                                  mrcaott9379ott513451 : 10
+                                                    Artibeus jamaicensis ott289157 : 7
+                                                      mrcaott9379ott907486 : 6
+                                                        mrcaott9379ott520999 : 5
+                                                          mrcaott9379ott530708 : 2
+                                                          mrcaott520999ott907487 : 3
+                                                            mrcaott520999ott521002 : 2
+                                                    mrcaott513451ott1044422 : 3
+                                                      mrcaott513451ott780063 : 2
+                                                  mrcaott62481ott805974 : 2
+                                                mrcaott62482ott62486 : 7
+                                                  mrcaott62482ott900091 : 6
+                                                    mrcaott62482ott62485 : 5
+                                                      mrcaott62485ott635755 : 4
+                                                        mrcaott62485ott467634 : 2
+                                                        mrcaott635755ott635756 : 2
+                                              mrcaott805981ott857633 : 2
+                                            mrcaott431860ott805976 : 3
+                                              mrcaott431860ott805978 : 2
+                                        mrcaott130225ott362821 : 11
+                                          mrcaott130225ott513423 : 2
+                                          mrcaott362821ott513419 : 9
+                                            mrcaott513419ott513447 : 8
+                                              mrcaott513419ott1016359 : 3
+                                                mrcaott513419ott805983 : 2
+                                              mrcaott513447ott556347 : 5
+                                                mrcaott556347ott658640 : 4
+                                                  mrcaott556347ott1039987 : 2
+                                                  mrcaott658640ott805986 : 2
+                                      mrcaott167314ott534169 : 11
+                                        mrcaott167314ott690455 : 5
+                                          Centurio ott351794 : 2
+                                            Centurio senex ott351782 : 1
+                                          mrcaott690455ott894971 : 3
+                                            Sphaeronycteris ott116171 : 1
+                                            mrcaott894971ott895014 : 2
+                                              Pygoderma ott688702 : 1
+                                              Ametrida ott688666 : 1
+                                        mrcaott534169ott842058 : 6
+                                          mrcaott534169ott1066070 : 4
+                                            Stenoderma ott842067 : 2
+                                            Phyllops ott688678 : 2
+                                          mrcaott842058ott894926 : 2
+                                            Ariteus ott688693 : 1
+                                            Ardops ott148558 : 1
+                                    Ectophylla ott688691 : 1
+                                mrcaott132184ott401290 : 44
+                                  mrcaott132184ott351785 : 39
+                                    mrcaott132184ott269233 : 28
+                                      mrcaott132184ott269230 : 24
+                                        Platyrrhinus ott927289 : 22
+                                          mrcaott132184ott348440 : 8
+                                            mrcaott132184ott348442 : 6
+                                              mrcaott132184ott348435 : 2
+                                              mrcaott348442ott981722 : 4
+                                                mrcaott348442ott498257 : 3
+                                                  Platyrrhinus lineatus ott780066 : 1
+                                                  mrcaott498257ott873028 : 2
+                                            mrcaott348440ott873030 : 2
+                                          mrcaott295643ott348438 : 7
+                                            mrcaott348438ott498259 : 6
+                                              mrcaott348438ott6521392 : 4
+                                                mrcaott348438ott5555350 : 2
+                                                mrcaott6521392ott6521393 : 2
+                                              mrcaott498259ott873032 : 2
+                                                Platyrrhinus helleri ott927279 : 1
+                                        Vampyrodes ott690445 : 2
+                                      mrcaott269233ott534178 : 4
+                                        mrcaott269233ott393952 : 3
+                                          mrcaott269233ott393959 : 2
+                                        Mesophylla ott148642 : 1
+                                    mrcaott351785ott655347 : 9
+                                      Chiroderma ott351784 : 6
+                                        mrcaott351787ott565586 : 4
+                                          mrcaott351787ott565588 : 2
+                                          mrcaott565586ott565590 : 2
+                                      mrcaott655347ott842098 : 3
+                                        mrcaott655347ott981726 : 2
+                                  Uroderma ott401289 : 5
+                                    mrcaott401290ott6146470 : 2
+                              Sturnira ott927278 : 32
+                                mrcaott136686ott352930 : 24
+                                  mrcaott136686ott756133 : 23
+                                    mrcaott136686ott153983 : 22
+                                      mrcaott136686ott136691 : 13
+                                        mrcaott136686ott401295 : 8
+                                          mrcaott136686ott136690 : 7
+                                            mrcaott136686ott270258 : 6
+                                              mrcaott136686ott756141 : 5
+                                                mrcaott136686ott136687 : 3
+                                                  mrcaott136687ott6146468 : 2
+                                                mrcaott756141ott6146469 : 2
+                                        mrcaott136691ott153984 : 5
+                                          mrcaott136691ott655351 : 3
+                                            mrcaott655351ott6146467 : 2
+                                          mrcaott153984ott756132 : 2
+                                      mrcaott526954ott1080435 : 8
+                                        mrcaott526954ott6146466 : 7
+                                          mrcaott526954ott526955 : 6
+                                            mrcaott526954ott526958 : 4
+                                              mrcaott526954ott526957 : 3
+                                                mrcaott526954ott526959 : 2
+                                            mrcaott526955ott526956 : 2
+                                              Sturnira lilium ott401293 : 1
+                                Sturnira adrianae ott7067807 : 2
+                            Rhinophylla ott158193 : 3
+                              mrcaott546394ott546395 : 2
+                          mrcaott201779ott232389 : 16
+                            mrcaott201779ott218136 : 4
+                              Glyphonycteris ott599551 : 3
+                            Carollia ott1039979 : 12
+                              mrcaott587100ott758569 : 5
+                                mrcaott587100ott3613603 : 2
+                                mrcaott758569ott958288 : 3
+                                  mrcaott758569ott1039980 : 2
+                              mrcaott941606ott992663 : 2
+                        Lonchophyllinae ott546390 : 21
+                          mrcaott248893ott534170 : 9
+                            mrcaott248893ott471374 : 4
+                              mrcaott248893ott248894 : 3
+                                mrcaott248894ott5555349 : 2
+                            mrcaott534170ott823391 : 5
+                              mrcaott534170ott3613606 : 3
+                                Lionycteris ott1060471 : 1
+                                mrcaott3613606ott3613607 : 2
+                              mrcaott823391ott4118395 : 2
+                                Platalina ott1060470 : 1
+                                Xeronycteris ott4118394 : 1
+                          mrcaott248895ott546392 : 6
+                            mrcaott248895ott3613605 : 2
+                            Hsunycteris ott5553994 : 4
+                              mrcaott546392ott5555347 : 2
+                      Lonchorhina ott340965 : 6
+                        mrcaott218142ott856227 : 2
+                    mrcaott50391ott130223 : 37
+                      mrcaott50391ott111030 : 18
+                        mrcaott50391ott179312 : 8
+                          Phyllonycterinae ott546389 : 6
+                            Phyllonycteris ott546388 : 4
+                              mrcaott50391ott1066076 : 2
+                            Erophylla ott1041148 : 2
+                          Brachyphyllinae ott744584 : 2
+                            Brachyphylla ott761774 : 2
+                              Brachyphylla nana ott179313 : 1
+                        mrcaott111030ott227309 : 10
+                          mrcaott111030ott227303 : 8
+                            Leptonycteris ott111029 : 3
+                              mrcaott111030ott626271 : 2
+                            Glossophaga ott876512 : 5
+                              mrcaott227303ott801225 : 4
+                                mrcaott227303ott227308 : 3
+                                  mrcaott227303ott227307 : 2
+                          Monophyllus ott269229 : 2
+                      mrcaott130223ott485771 : 19
+                        Anoura ott351791 : 11
+                          mrcaott130223ott351792 : 3
+                            mrcaott130223ott688667 : 2
+                        mrcaott485771ott633519 : 8
+                          mrcaott485771ott658353 : 6
+                            Choeroniscus ott269234 : 4
+                            mrcaott658353ott658354 : 2
+                              Musonycteris ott269228 : 1
+                              Choeronycteris ott503345 : 1
+                          mrcaott633519ott658357 : 2
+                            Lichonycteris ott269226 : 1
+                            Hylonycteris ott269227 : 1
+                  mrcaott78017ott353066 : 30
+                    mrcaott78017ott201785 : 26
+                      mrcaott78017ott232375 : 25
+                        mrcaott78017ott761780 : 21
+                          mrcaott78017ott132187 : 18
+                            Lophostoma ott951264 : 7
+                              mrcaott78017ott78020 : 3
+                                mrcaott78017ott856239 : 2
+                              mrcaott375137ott1030188 : 2
+                                Lophostoma silvicolum ott951266 : 1
+                            mrcaott132187ott792611 : 11
+                              mrcaott132187ott459982 : 8
+                                Phylloderma ott843661 : 3
+                                Phyllostomus ott761777 : 5
+                                  mrcaott761775ott860216 : 3
+                                    mrcaott761775ott1011474 : 2
+                              Gardnerycteris ott7067804 : 3
+                          Tonatia ott761778 : 3
+                        Trachops ott843662 : 4
+                      Macrophyllum ott658351 : 1
+                    mrcaott353066ott780064 : 4
+                      mrcaott353066ott1060474 : 2
+                        Vampyrum ott218144 : 1
+                        Chrotopterus ott792614 : 1
+                      Mimon ott658345 : 2
+                Desmodontinae ott1039975 : 5
+                  mrcaott238431ott1060472 : 3
+                    Desmodus ott456414 : 2
+                    Diaemus ott792615 : 1
+                  Diphylla ott792616 : 2
+              mrcaott201782ott218135 : 14
+                mrcaott218135ott218140 : 13
+                  mrcaott218135ott5223251 : 4
+                    mrcaott218135ott218139 : 3
+                      mrcaott218139ott596437 : 2
+                  mrcaott218140ott218141 : 9
+                    mrcaott218140ott989361 : 8
+                      mrcaott218140ott296450 : 7
+                        mrcaott218140ott456416 : 5
+                          mrcaott218140ott341452 : 2
+                          mrcaott456416ott456419 : 3
+                            mrcaott456419ott596443 : 2
+                        mrcaott296450ott1083027 : 2
+            Macrotus ott289160 : 2
+            Neonycteris ott3613611 : 1
+            Scleronycteris ott3613622 : 1
+            Dryadonycteris ott6146448 : 1
+            Notonycteris ott3613620 : 1
+          Mormoopidae ott292475 : 17
+            Pteronotus ott867413 : 15
+              mrcaott167316ott994100 : 6
+                mrcaott167316ott6146436 : 5
+                  Pteronotus parnellii ott867405 : 4
+              mrcaott554240ott6146440 : 5
+                mrcaott554240ott554242 : 4
+                  mrcaott554240ott6146435 : 2
+                    Pteronotus davyi ott759858 : 1
+                  mrcaott554242ott554244 : 2
+                Pteronotus personatus ott554238 : 1
+            Mormoops ott816685 : 2
+        mrcaott263938ott604404 : 14
+          Thyropteridae ott267980 : 5
+            Thyroptera ott267979 : 5
+              mrcaott263938ott267977 : 2
+          mrcaott604404ott1060469 : 9
+            Noctilionidae ott759861 : 5
+              Noctilio ott759856 : 5
+            Furipteridae ott1060468 : 4
+              Furipterus ott1060467 : 3
+              Amorphochilus ott3614023 : 1
+      Mystacinidae ott759857 : 3
+        Mystacina ott604411 : 3
+  mrcaott8575ott10730 : 566
+    mrcaott8575ott79793 : 326
+      mrcaott8575ott31956 : 309
+        Rhinolophidae ott635025 : 179
+          Rhinolophinae ott316927 : 175
+            Rhinolophus ott756634 : 175
+              mrcaott37373ott71984 : 73
+                mrcaott37373ott610867 : 28
+                  mrcaott37373ott597927 : 27
+                    mrcaott37373ott353435 : 25
+                      mrcaott37373ott37375 : 22
+                        mrcaott37373ott787393 : 4
+                          mrcaott37373ott759458 : 3
+                            mrcaott37373ott155028 : 2
+                        mrcaott37375ott1097174 : 18
+                          mrcaott37375ott123718 : 17
+                            mrcaott37375ott263942 : 12
+                              mrcaott37375ott156729 : 2
+                              mrcaott263942ott5340352 : 10
+                                mrcaott263942ott263944 : 8
+                                  mrcaott263942ott766060 : 3
+                                    mrcaott766060ott6146487 : 2
+                                  mrcaott263944ott5340354 : 5
+                                    mrcaott263944ott6146479 : 4
+                                      mrcaott6146479ott6146483 : 3
+                                        mrcaott6146479ott6146490 : 2
+                            mrcaott123718ott867386 : 5
+                              Rhinolophus ferrumequinum ott867388 : 4
+                      mrcaott353435ott766065 : 3
+                        mrcaott353435ott626350 : 2
+                    mrcaott597927ott766062 : 2
+                mrcaott71984ott103773 : 45
+                  mrcaott71984ott80281 : 40
+                    mrcaott71984ott80280 : 37
+                      mrcaott71984ott145561 : 27
+                        mrcaott71984ott156758 : 21
+                          mrcaott71984ott3614115 : 7
+                            mrcaott71984ott467533 : 6
+                              mrcaott71984ott316933 : 5
+                                mrcaott71984ott678436 : 2
+                                mrcaott316933ott423033 : 3
+                                  mrcaott316933ott678438 : 2
+                              Rhinolophus lepidus ott217411 : 1
+                          mrcaott156758ott505797 : 14
+                            mrcaott156758ott180050 : 8
+                              mrcaott156758ott180047 : 6
+                                mrcaott180047ott657546 : 5
+                                  mrcaott180047ott460792 : 4
+                                    mrcaott180047ott7067839 : 3
+                                      Rhinolophus macrotis ott665410 : 2
+                              mrcaott180050ott1094798 : 2
+                            mrcaott505797ott624281 : 6
+                              mrcaott624281ott656402 : 5
+                                mrcaott624281ott1052596 : 4
+                                  mrcaott624281ott662126 : 3
+                                    mrcaott624281ott1052598 : 2
+                        mrcaott145561ott217412 : 6
+                          mrcaott145561ott657548 : 2
+                            Rhinolophus rouxii ott1047994 : 1
+                          mrcaott217412ott880237 : 4
+                            mrcaott217412ott914898 : 2
+                            mrcaott880237ott5846388 : 2
+                              Rhinolophus sinicus ott1047995 : 1
+                      mrcaott80280ott867408 : 10
+                        mrcaott80280ott180053 : 9
+                          mrcaott80280ott215186 : 8
+                            mrcaott80280ott155030 : 3
+                            mrcaott215186ott1052591 : 5
+                              mrcaott215186ott656410 : 4
+                                mrcaott656410ott747754 : 3
+                                  mrcaott656410ott1052593 : 2
+                    mrcaott217409ott3614113 : 2
+                  mrcaott103773ott190915 : 5
+                    mrcaott190915ott662128 : 4
+                      mrcaott662128ott863506 : 3
+                        mrcaott662128ott994640 : 2
+        mrcaott31956ott221782 : 130
+          mrcaott31956ott798260 : 120
+            Hipposideridae ott316928 : 119
+              mrcaott31957ott426035 : 66
+                mrcaott31957ott648859 : 56
+                  mrcaott31957ott270976 : 54
+                    mrcaott31957ott553022 : 50
+                      mrcaott31957ott70231 : 49
+                        mrcaott31957ott432538 : 28
+                          mrcaott31957ott67613 : 21
+                            mrcaott31957ott67611 : 5
+                              mrcaott31957ott672834 : 4
+                                mrcaott31957ott99589 : 3
+                                  mrcaott99589ott221203 : 2
+                            mrcaott67613ott221199 : 16
+                              mrcaott67613ott415588 : 9
+                                mrcaott67613ott1026028 : 7
+                                  mrcaott67613ott295293 : 5
+                                    mrcaott67613ott73398 : 4
+                                      mrcaott67613ott324664 : 2
+                                      mrcaott73398ott690296 : 2
+                                  mrcaott1026028ott5223253 : 2
+                                    Hipposideros pomona ott905428 : 1
+                                mrcaott415588ott1004816 : 2
+                                  Hipposideros ater ott221208 : 1
+                              mrcaott221199ott486451 : 7
+                                mrcaott221199ott221205 : 6
+                                  mrcaott221199ott445749 : 5
+                                    mrcaott221199ott732289 : 2
+                                    mrcaott445749ott619159 : 3
+                                      mrcaott445749ott619171 : 2
+                          mrcaott432538ott648861 : 7
+                            mrcaott432538ott440597 : 6
+                              mrcaott432538ott828837 : 4
+                                mrcaott432538ott828828 : 3
+                                  mrcaott432538ott3614069 : 2
+                                  Hipposideros caffer ott787376 : 1
+                        mrcaott70231ott284368 : 21
+                          mrcaott70231ott339602 : 13
+                            mrcaott70231ott284367 : 8
+                              mrcaott70231ott485282 : 5
+                                mrcaott70231ott7067769 : 4
+                                  mrcaott70231ott3614072 : 3
+                                    mrcaott70231ott1066864 : 2
+                                  Hipposideros diadema ott493731 : 1
+                              mrcaott284367ott553025 : 3
+                                Hipposideros alongensis ott859140 : 2
+                            mrcaott339602ott445736 : 5
+                              Hipposideros turpis ott1076845 : 2
+                              mrcaott445736ott791907 : 3
+                                mrcaott445736ott1066867 : 2
+                          mrcaott284368ott284369 : 8
+                            Hipposideros larvatus sensu lato ott566103 : 5
+                            mrcaott284369ott316918 : 3
+                              mrcaott316918ott316920 : 2
+                    mrcaott270976ott879094 : 3
+                      Anthops ott879098 : 1
+                  mrcaott648859ott690299 : 2
+                mrcaott426035ott992342 : 10
+                  mrcaott426035ott742153 : 6
+                    Coelops ott1011481 : 2
+                    Aselliscus ott791902 : 4
+                  Asellia ott911878 : 4
+              mrcaott156174ott3614059 : 2
+              Macronycteris ott7067772 : 1
+            Rhinonicteris ott462738 : 1
+          mrcaott221782ott787368 : 10
+            mrcaott221782ott448412 : 9
+              Paratriaenops ott5827928 : 3
+              Triaenops ott221784 : 6
+                mrcaott448414ott1071076 : 4
+                  mrcaott448414ott1071077 : 3
+            Cloeotis ott510084 : 1
+      mrcaott79793ott289141 : 17
+        Rhinopomatidae ott267987 : 8
+          Rhinopoma ott267985 : 7
+            Rhinopoma hardwickii ott267981 : 1
+            mrcaott971915ott1003924 : 5
+              mrcaott971915ott5835530 : 2
+              Rhinopoma microphyllum ott971918 : 3
+          Qarunycteris ott4118386 : 1
+        mrcaott289141ott432482 : 9
+          Megadermatidae ott813048 : 8
+            mrcaott289141ott289146 : 3
+              mrcaott289141ott539631 : 2
+                Macroderma ott289140 : 1
+                Cardioderma ott539624 : 1
+            Lavia ott3613569 : 1
+            Saharaderma ott4118406 : 1
+            Eudiscoderma ott6146423 : 1
+          Craseonycteridae ott32051 : 1
+            Craseonycteris ott432481 : 1
+    Megachiroptera ott754606 : 240
+      Pteropodidae ott574742 : 240
+        mrcaott10730ott48401 : 147
+          mrcaott10730ott48402 : 30
+            mrcaott10730ott687485 : 11
+              mrcaott10730ott164533 : 9
+                Macroglossus ott10725 : 5
+                Syconycteris ott164532 : 4
+              Notopteris ott687489 : 2
+            mrcaott48402ott300431 : 19
+              mrcaott48402ott635014 : 16
+                Dobsonia ott988790 : 15
+                  mrcaott48402ott1032365 : 5
+                    mrcaott48402ott48409 : 4
+                      mrcaott48402ott48407 : 3
+                        mrcaott48402ott48403 : 2
+                Aproteles ott635016 : 1
+              mrcaott300431ott798253 : 3
+                Harpyionycteris ott824869 : 2
+                Boneia ott798252 : 1
+          mrcaott48401ott48411 : 117
+            mrcaott48401ott164526 : 6
+              Mirimiri ott3613541 : 1
+              Pteralopex ott164525 : 5
+            mrcaott48411ott67622 : 111
+              mrcaott48411ott113376 : 19
+                mrcaott48411ott798258 : 17
+                  Nyctimene ott611442 : 15
+                    mrcaott48411ott621143 : 6
+                      mrcaott48411ott5925630 : 4
+                        mrcaott48411ott48412 : 3
+                          mrcaott48412ott192010 : 2
+                        Nyctimene albiventer ott611443 : 1
+                      mrcaott621143ott687483 : 2
+                  Paranyctimene ott798257 : 2
+                Eidolon ott113374 : 2
+              mrcaott67622ott201389 : 92
+                mrcaott67622ott89711 : 84
+                  mrcaott67622ott400018 : 82
+                    mrcaott67622ott635022 : 50
+                      mrcaott67622ott99590 : 45
+                        mrcaott67622ott395328 : 37
+                          mrcaott67622ott813043 : 35
+                            mrcaott67622ott99587 : 30
+                              mrcaott67622ott251394 : 29
+                                mrcaott67622ott673801 : 14
+                                  mrcaott67622ott673797 : 13
+                                    mrcaott67622ott610860 : 12
+                                      mrcaott67622ott251395 : 11
+                                        mrcaott67622ott813028 : 2
+                                        mrcaott251395ott340692 : 9
+                                          mrcaott251395ott673796 : 4
+                                            mrcaott251395ott5557501 : 3
+                                              mrcaott251395ott813040 : 2
+                                              Pteropus admiralitatum ott164528 : 1
+                                          mrcaott340692ott744706 : 5
+                                            mrcaott340692ott3613494 : 3
+                                              mrcaott3613494ott5557499 : 2
+                                                Pteropus pelewensis ott3613502 : 1
+                                            mrcaott744706ott3613499 : 2
+                                  Pteropus capistratus ott609464 : 1
+                                mrcaott251394ott5557498 : 15
+                                  mrcaott251394ott813025 : 14
+                                    mrcaott251394ott1034137 : 13
+                                      mrcaott251394ott379794 : 11
+                                        mrcaott251394ott812217 : 2
+                                          Pteropus dasymallus ott608040 : 1
+                                        mrcaott379794ott673798 : 9
+                                          mrcaott379794ott448935 : 8
+                                            mrcaott379794ott588290 : 6
+                                              mrcaott379794ott423030 : 4
+                                                mrcaott379794ott1034141 : 3
+                                                  Pteropus seychellensis ott1034143 : 2
+                                              mrcaott588290ott630309 : 2
+                                            mrcaott448935ott610858 : 2
+                                      mrcaott1034137ott1034139 : 2
+                                  Pteropus rayneri ott156179 : 1
+                            mrcaott813043ott5557500 : 5
+                              mrcaott813043ott3613478 : 3
+                                mrcaott3613478ott3613483 : 2
+                              mrcaott5557500ott5557502 : 2
+                                Pteropus samoensis ott99588 : 1
+                                Pteropus anetianus ott673800 : 1
+                          mrcaott395328ott3613497 : 2
+                        mrcaott99590ott839849 : 7
+                          mrcaott99590ott340694 : 6
+                            mrcaott99590ott3613496 : 3
+                              mrcaott99590ott3613472 : 2
+                            mrcaott340694ott3613479 : 3
+                              mrcaott3613479ott3613491 : 2
+                      Acerodon ott635024 : 5
+                    Pteropus melanotus ott3613493 : 1
+                  Styloctenium ott89718 : 2
+                mrcaott201389ott268704 : 8
+                  Melonycteris ott687488 : 6
+                    mrcaott201389ott201394 : 5
+                      mrcaott201389ott201393 : 4
+                        mrcaott201389ott201395 : 3
+                          mrcaott201395ott201402 : 2
+                            Melonycteris woodfordi ott201391 : 1
+                  Desmalopex ott268705 : 2
+        mrcaott15293ott37727 : 90
+          mrcaott15293ott663912 : 55
+            mrcaott15293ott89715 : 50
+              mrcaott15293ott20425 : 46
+                mrcaott15293ott37738 : 33
+                  mrcaott15293ott86855 : 32
+                    mrcaott15293ott89714 : 23
+                      mrcaott15293ott558417 : 21
+                        mrcaott15293ott553120 : 18
+                          mrcaott15293ott113368 : 17
+                            mrcaott113368ott787381 : 2
+                            mrcaott558423ott790965 : 4
+                              Micropteropus ott558422 : 2
+                              mrcaott790965ott1004006 : 2
+                          Nanonycteris ott719574 : 1
+                        Epomops ott558416 : 3
+                      Hypsignathus ott265191 : 2
+                    Myonycterini ott956038 : 9
+                      Megaloglossus ott687498 : 2
+                      Myonycteris ott558425 : 7
+                        mrcaott192012ott558427 : 2
+                        mrcaott192015ott374689 : 4
+                          mrcaott374689ott374690 : 3
+                            Myonycteris angolensis ott687492 : 2
+                mrcaott20425ott146354 : 7
+                  mrcaott20425ott813050 : 5
+                    mrcaott20425ott37742 : 4
+                      mrcaott20425ott37736 : 2
+                      Rousettus aegyptiacus ott813034 : 2
+                  mrcaott146354ott164530 : 2
+              mrcaott89715ott113372 : 4
+                mrcaott89715ott308607 : 3
+                  mrcaott89715ott505801 : 2
+            mrcaott663912ott5835514 : 5
+              mrcaott663912ott3613529 : 3
+                Casinycteris ott663915 : 2
+              mrcaott5835514ott5839500 : 2
+                Scotonycteris zenkeri ott60265 : 1
+          mrcaott37727ott113380 : 35
+            mrcaott37727ott606019 : 18
+              mrcaott37727ott270517 : 13
+                mrcaott37727ott164535 : 12
+                  mrcaott37727ott417528 : 10
+                    mrcaott37727ott99586 : 9
+                      mrcaott37727ott37731 : 3
+                        Balionycteris ott37730 : 2
+                      mrcaott99586ott200154 : 6
+                        mrcaott99586ott1008968 : 2
+                          Chironax ott99582 : 1
+                          Penthetor ott1008970 : 1
+                        mrcaott200154ott491371 : 4
+                          mrcaott200154ott767030 : 3
+                            Otopteropus ott92566 : 2
+                            Haplonycteris ott767032 : 1
+                          Alionycteris ott491370 : 1
+                    Latidens ott417527 : 1
+                  Thoopterus ott977979 : 2
+                Sphaerias ott270519 : 1
+              Dyacopterus ott606021 : 5
+            mrcaott113380ott200150 : 17
+              mrcaott113380ott146346 : 16
+                Cynopterus ott574740 : 11
+                  mrcaott113380ott509297 : 3
+                    mrcaott509297ott1072696 : 2
+                mrcaott146346ott375229 : 5
+                  mrcaott146346ott448931 : 2
+                  mrcaott375229ott558420 : 3
+                    mrcaott375229ott1035548 : 2
+        Neopteryx ott3613537 : 1
+        Plerotes ott3613534 : 1

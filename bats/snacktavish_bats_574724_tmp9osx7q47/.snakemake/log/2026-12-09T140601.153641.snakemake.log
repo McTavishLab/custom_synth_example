@@ -1,0 +1,3104 @@
+Assuming unrestricted shared filesystem usage.
+None
+host: otree2
+Building DAG of jobs...
+Updating checkpoint dependencies.
+Using shell: /usr/bin/bash
+Provided cores: 8
+Rules claiming more threads will be scaled down.
+Job stats:
+job                                            count
+-------------------------------------------  -------
+solve                                              1
+subproblems_common_rev_solved_ids                  1
+subproblems_common_reverse_subproblems            79
+subproblems_common_reverse_subproblems_flag        1
+subproblems_common_solved_ids                      1
+subproblems_solve                                 79
+subproblems_solve_rev                             79
+total                                            241
+
+Select jobs to execute...
+Failed to solve scheduling problem with ILP solver, falling back to greedy scheduler. You likely have to fix your ILP solver installation. Error message: Pulp: cannot execute cbc cwd: /home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47
+Execute 8 jobs...
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott927278.tre
+    output: subproblem_solutions/ott927278.tre, subproblem_solutions/deg-dist-ott927278.txt, subproblems/deg-dist/deg-dist-ott927278.txt, subproblems/deg-dist/runtime-ott927278.txt
+    jobid: 35
+    reason: Missing output files: subproblem_solutions/ott927278.tre
+    wildcards: ottid=ott927278
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott635025.tre
+    output: subproblem_solutions/ott635025.tre, subproblem_solutions/deg-dist-ott635025.txt, subproblems/deg-dist/deg-dist-ott635025.txt, subproblems/deg-dist/runtime-ott635025.txt
+    jobid: 69
+    reason: Missing output files: subproblem_solutions/ott635025.tre
+    wildcards: ottid=ott635025
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott76936.tre
+    output: subproblem_solutions/ott76936.tre, subproblem_solutions/deg-dist-ott76936.txt, subproblems/deg-dist/deg-dist-ott76936.txt, subproblems/deg-dist/runtime-ott76936.txt
+    jobid: 85
+    reason: Missing output files: subproblem_solutions/ott76936.tre
+    wildcards: ottid=ott76936
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott846399.tre
+    output: subproblem_solutions/ott846399.tre, subproblem_solutions/deg-dist-ott846399.txt, subproblems/deg-dist/deg-dist-ott846399.txt, subproblems/deg-dist/runtime-ott846399.txt
+    jobid: 61
+    reason: Missing output files: subproblem_solutions/ott846399.tre
+    wildcards: ottid=ott846399
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1039976.tre
+    output: subproblem_solutions/ott1039976.tre, subproblem_solutions/deg-dist-ott1039976.txt, subproblems/deg-dist/deg-dist-ott1039976.txt, subproblems/deg-dist/runtime-ott1039976.txt
+    jobid: 31
+    reason: Missing output files: subproblem_solutions/ott1039976.tre
+    wildcards: ottid=ott1039976
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott867413.tre
+    output: subproblem_solutions/ott867413.tre, subproblem_solutions/deg-dist-ott867413.txt, subproblems/deg-dist/deg-dist-ott867413.txt, subproblems/deg-dist/runtime-ott867413.txt
+    jobid: 34
+    reason: Missing output files: subproblem_solutions/ott867413.tre
+    wildcards: ottid=ott867413
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott574724.tre
+    output: subproblem_solutions/ott574724.tre, subproblem_solutions/deg-dist-ott574724.txt, subproblems/deg-dist/deg-dist-ott574724.txt, subproblems/deg-dist/runtime-ott574724.txt
+    jobid: 99
+    reason: Missing output files: subproblem_solutions/ott574724.tre
+    wildcards: ottid=ott574724
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:01 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott316928.tre
+    output: subproblem_solutions/ott316928.tre, subproblem_solutions/deg-dist-ott316928.txt, subproblems/deg-dist/deg-dist-ott316928.txt, subproblems/deg-dist/runtime-ott316928.txt
+    jobid: 79
+    reason: Missing output files: subproblem_solutions/ott316928.tre
+    wildcards: ottid=ott316928
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 85 (Rule: subproblems_solve)
+1 of 241 steps (0.4%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1039979.tre
+    output: subproblem_solutions/ott1039979.tre, subproblem_solutions/deg-dist-ott1039979.txt, subproblems/deg-dist/deg-dist-ott1039979.txt, subproblems/deg-dist/runtime-ott1039979.txt
+    jobid: 90
+    reason: Missing output files: subproblem_solutions/ott1039979.tre
+    wildcards: ottid=ott1039979
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 35 (Rule: subproblems_solve)
+2 of 241 steps (1%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott493735.tre
+    output: subproblem_solutions/ott493735.tre, subproblem_solutions/deg-dist-ott493735.txt, subproblems/deg-dist/deg-dist-ott493735.txt, subproblems/deg-dist/runtime-ott493735.txt
+    jobid: 70
+    reason: Missing output files: subproblem_solutions/ott493735.tre
+    wildcards: ottid=ott493735
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 61 (Rule: subproblems_solve)
+3 of 241 steps (1%) done
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 99 (Rule: subproblems_solve)
+4 of 241 steps (2%) done
+Select jobs to execute...
+Execute 2 jobs...
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott611442.tre
+    output: subproblem_solutions/ott611442.tre, subproblem_solutions/deg-dist-ott611442.txt, subproblems/deg-dist/deg-dist-ott611442.txt, subproblems/deg-dist/runtime-ott611442.txt
+    jobid: 49
+    reason: Missing output files: subproblem_solutions/ott611442.tre
+    wildcards: ottid=ott611442
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott966433.tre
+    output: subproblem_solutions/ott966433.tre, subproblem_solutions/deg-dist-ott966433.txt, subproblems/deg-dist/deg-dist-ott966433.txt, subproblems/deg-dist/runtime-ott966433.txt
+    jobid: 52
+    reason: Missing output files: subproblem_solutions/ott966433.tre
+    wildcards: ottid=ott966433
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 69 (Rule: subproblems_solve)
+5 of 241 steps (2%) done
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 34 (Rule: subproblems_solve)
+6 of 241 steps (2%) done
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 31 (Rule: subproblems_solve)
+7 of 241 steps (3%) done
+[Wed Dec  9 14:06:03 2026]
+Finished jobid: 79 (Rule: subproblems_solve)
+8 of 241 steps (3%) done
+Select jobs to execute...
+Execute 4 jobs...
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott687488.tre
+    output: subproblem_solutions/ott687488.tre, subproblem_solutions/deg-dist-ott687488.txt, subproblems/deg-dist/deg-dist-ott687488.txt, subproblems/deg-dist/runtime-ott687488.txt
+    jobid: 54
+    reason: Missing output files: subproblem_solutions/ott687488.tre
+    wildcards: ottid=ott687488
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott351784.tre
+    output: subproblem_solutions/ott351784.tre, subproblem_solutions/deg-dist-ott351784.txt, subproblems/deg-dist/deg-dist-ott351784.txt, subproblems/deg-dist/runtime-ott351784.txt
+    jobid: 74
+    reason: Missing output files: subproblem_solutions/ott351784.tre
+    wildcards: ottid=ott351784
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1018272.tre
+    output: subproblem_solutions/ott1018272.tre, subproblem_solutions/deg-dist-ott1018272.txt, subproblems/deg-dist/deg-dist-ott1018272.txt, subproblems/deg-dist/runtime-ott1018272.txt
+    jobid: 44
+    reason: Missing output files: subproblem_solutions/ott1018272.tre
+    wildcards: ottid=ott1018272
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:03 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott876512.tre
+    output: subproblem_solutions/ott876512.tre, subproblem_solutions/deg-dist-ott876512.txt, subproblems/deg-dist/deg-dist-ott876512.txt, subproblems/deg-dist/runtime-ott876512.txt
+    jobid: 95
+    reason: Missing output files: subproblem_solutions/ott876512.tre
+    wildcards: ottid=ott876512
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 90 (Rule: subproblems_solve)
+9 of 241 steps (4%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott951264.tre
+    output: subproblem_solutions/ott951264.tre, subproblem_solutions/deg-dist-ott951264.txt, subproblems/deg-dist/deg-dist-ott951264.txt, subproblems/deg-dist/runtime-ott951264.txt
+    jobid: 57
+    reason: Missing output files: subproblem_solutions/ott951264.tre
+    wildcards: ottid=ott951264
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 70 (Rule: subproblems_solve)
+10 of 241 steps (4%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott190919.tre
+    output: subproblem_solutions/ott190919.tre, subproblem_solutions/deg-dist-ott190919.txt, subproblems/deg-dist/deg-dist-ott190919.txt, subproblems/deg-dist/runtime-ott190919.txt
+    jobid: 75
+    reason: Missing output files: subproblem_solutions/ott190919.tre
+    wildcards: ottid=ott190919
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 52 (Rule: subproblems_solve)
+11 of 241 steps (5%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott813048.tre
+    output: subproblem_solutions/ott813048.tre, subproblem_solutions/deg-dist-ott813048.txt, subproblems/deg-dist/deg-dist-ott813048.txt, subproblems/deg-dist/runtime-ott813048.txt
+    jobid: 28
+    reason: Missing output files: subproblem_solutions/ott813048.tre
+    wildcards: ottid=ott813048
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 49 (Rule: subproblems_solve)
+12 of 241 steps (5%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1018309.tre
+    output: subproblem_solutions/ott1018309.tre, subproblem_solutions/deg-dist-ott1018309.txt, subproblems/deg-dist/deg-dist-ott1018309.txt, subproblems/deg-dist/runtime-ott1018309.txt
+    jobid: 93
+    reason: Missing output files: subproblem_solutions/ott1018309.tre
+    wildcards: ottid=ott1018309
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 74 (Rule: subproblems_solve)
+13 of 241 steps (5%) done
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 54 (Rule: subproblems_solve)
+14 of 241 steps (6%) done
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 95 (Rule: subproblems_solve)
+15 of 241 steps (6%) done
+Select jobs to execute...
+Execute 3 jobs...
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott190914.tre
+    output: subproblem_solutions/ott190914.tre, subproblem_solutions/deg-dist-ott190914.txt, subproblems/deg-dist/deg-dist-ott190914.txt, subproblems/deg-dist/runtime-ott190914.txt
+    jobid: 39
+    reason: Missing output files: subproblem_solutions/ott190914.tre
+    wildcards: ottid=ott190914
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott558425.tre
+    output: subproblem_solutions/ott558425.tre, subproblem_solutions/deg-dist-ott558425.txt, subproblems/deg-dist/deg-dist-ott558425.txt, subproblems/deg-dist/runtime-ott558425.txt
+    jobid: 56
+    reason: Missing output files: subproblem_solutions/ott558425.tre
+    wildcards: ottid=ott558425
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott351791.tre
+    output: subproblem_solutions/ott351791.tre, subproblem_solutions/deg-dist-ott351791.txt, subproblems/deg-dist/deg-dist-ott351791.txt, subproblems/deg-dist/runtime-ott351791.txt
+    jobid: 76
+    reason: Missing output files: subproblem_solutions/ott351791.tre
+    wildcards: ottid=ott351791
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:05 2026]
+Finished jobid: 44 (Rule: subproblems_solve)
+16 of 241 steps (7%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:05 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott353068.tre
+    output: subproblem_solutions/ott353068.tre, subproblem_solutions/deg-dist-ott353068.txt, subproblems/deg-dist/deg-dist-ott353068.txt, subproblems/deg-dist/runtime-ott353068.txt
+    jobid: 38
+    reason: Missing output files: subproblem_solutions/ott353068.tre
+    wildcards: ottid=ott353068
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 57 (Rule: subproblems_solve)
+17 of 241 steps (7%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott267985.tre
+    output: subproblem_solutions/ott267985.tre, subproblem_solutions/deg-dist-ott267985.txt, subproblems/deg-dist/deg-dist-ott267985.txt, subproblems/deg-dist/runtime-ott267985.txt
+    jobid: 62
+    reason: Missing output files: subproblem_solutions/ott267985.tre
+    wildcards: ottid=ott267985
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 75 (Rule: subproblems_solve)
+18 of 241 steps (7%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1039975.tre
+    output: subproblem_solutions/ott1039975.tre, subproblem_solutions/deg-dist-ott1039975.txt, subproblems/deg-dist/deg-dist-ott1039975.txt, subproblems/deg-dist/runtime-ott1039975.txt
+    jobid: 67
+    reason: Missing output files: subproblem_solutions/ott1039975.tre
+    wildcards: ottid=ott1039975
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 28 (Rule: subproblems_solve)
+19 of 241 steps (8%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott221784.tre
+    output: subproblem_solutions/ott221784.tre, subproblem_solutions/deg-dist-ott221784.txt, subproblems/deg-dist/deg-dist-ott221784.txt, subproblems/deg-dist/runtime-ott221784.txt
+    jobid: 83
+    reason: Missing output files: subproblem_solutions/ott221784.tre
+    wildcards: ottid=ott221784
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 93 (Rule: subproblems_solve)
+20 of 241 steps (8%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott158193.tre
+    output: subproblem_solutions/ott158193.tre, subproblem_solutions/deg-dist-ott158193.txt, subproblems/deg-dist/deg-dist-ott158193.txt, subproblems/deg-dist/runtime-ott158193.txt
+    jobid: 47
+    reason: Missing output files: subproblem_solutions/ott158193.tre
+    wildcards: ottid=ott158193
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 56 (Rule: subproblems_solve)
+21 of 241 steps (9%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott267980.tre
+    output: subproblem_solutions/ott267980.tre, subproblem_solutions/deg-dist-ott267980.txt, subproblems/deg-dist/deg-dist-ott267980.txt, subproblems/deg-dist/runtime-ott267980.txt
+    jobid: 45
+    reason: Missing output files: subproblem_solutions/ott267980.tre
+    wildcards: ottid=ott267980
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 39 (Rule: subproblems_solve)
+22 of 241 steps (9%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott171155.tre
+    output: subproblem_solutions/ott171155.tre, subproblem_solutions/deg-dist-ott171155.txt, subproblems/deg-dist/deg-dist-ott171155.txt, subproblems/deg-dist/runtime-ott171155.txt
+    jobid: 65
+    reason: Missing output files: subproblem_solutions/ott171155.tre
+    wildcards: ottid=ott171155
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 38 (Rule: subproblems_solve)
+23 of 241 steps (10%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott705008.tre
+    output: subproblem_solutions/ott705008.tre, subproblem_solutions/deg-dist-ott705008.txt, subproblems/deg-dist/deg-dist-ott705008.txt, subproblems/deg-dist/runtime-ott705008.txt
+    jobid: 100
+    reason: Missing output files: subproblem_solutions/ott705008.tre
+    wildcards: ottid=ott705008
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:07 2026]
+Finished jobid: 76 (Rule: subproblems_solve)
+24 of 241 steps (10%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:07 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott401289.tre
+    output: subproblem_solutions/ott401289.tre, subproblem_solutions/deg-dist-ott401289.txt, subproblems/deg-dist/deg-dist-ott401289.txt, subproblems/deg-dist/runtime-ott401289.txt
+    jobid: 27
+    reason: Missing output files: subproblem_solutions/ott401289.tre
+    wildcards: ottid=ott401289
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:08 2026]
+Finished jobid: 62 (Rule: subproblems_solve)
+25 of 241 steps (10%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:08 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott447954.tre
+    output: subproblem_solutions/ott447954.tre, subproblem_solutions/deg-dist-ott447954.txt, subproblems/deg-dist/deg-dist-ott447954.txt, subproblems/deg-dist/runtime-ott447954.txt
+    jobid: 63
+    reason: Missing output files: subproblem_solutions/ott447954.tre
+    wildcards: ottid=ott447954
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 67 (Rule: subproblems_solve)
+26 of 241 steps (11%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott346841.tre
+    output: subproblem_solutions/ott346841.tre, subproblem_solutions/deg-dist-ott346841.txt, subproblems/deg-dist/deg-dist-ott346841.txt, subproblems/deg-dist/runtime-ott346841.txt
+    jobid: 72
+    reason: Missing output files: subproblem_solutions/ott346841.tre
+    wildcards: ottid=ott346841
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 83 (Rule: subproblems_solve)
+27 of 241 steps (11%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott111029.tre
+    output: subproblem_solutions/ott111029.tre, subproblem_solutions/deg-dist-ott111029.txt, subproblems/deg-dist/deg-dist-ott111029.txt, subproblems/deg-dist/runtime-ott111029.txt
+    jobid: 51
+    reason: Missing output files: subproblem_solutions/ott111029.tre
+    wildcards: ottid=ott111029
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 47 (Rule: subproblems_solve)
+28 of 241 steps (12%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott867388.tre
+    output: subproblem_solutions/ott867388.tre, subproblem_solutions/deg-dist-ott867388.txt, subproblems/deg-dist/deg-dist-ott867388.txt, subproblems/deg-dist/runtime-ott867388.txt
+    jobid: 98
+    reason: Missing output files: subproblem_solutions/ott867388.tre
+    wildcards: ottid=ott867388
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 27 (Rule: subproblems_solve)
+29 of 241 steps (12%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott10326.tre
+    output: subproblem_solutions/ott10326.tre, subproblem_solutions/deg-dist-ott10326.txt, subproblems/deg-dist/deg-dist-ott10326.txt, subproblems/deg-dist/runtime-ott10326.txt
+    jobid: 89
+    reason: Missing output files: subproblem_solutions/ott10326.tre
+    wildcards: ottid=ott10326
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 45 (Rule: subproblems_solve)
+30 of 241 steps (12%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott353069.tre
+    output: subproblem_solutions/ott353069.tre, subproblem_solutions/deg-dist-ott353069.txt, subproblems/deg-dist/deg-dist-ott353069.txt, subproblems/deg-dist/runtime-ott353069.txt
+    jobid: 84
+    reason: Missing output files: subproblem_solutions/ott353069.tre
+    wildcards: ottid=ott353069
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 65 (Rule: subproblems_solve)
+31 of 241 steps (13%) done
+[Wed Dec  9 14:06:09 2026]
+Finished jobid: 100 (Rule: subproblems_solve)
+32 of 241 steps (13%) done
+Select jobs to execute...
+Execute 2 jobs...
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott546388.tre
+    output: subproblem_solutions/ott546388.tre, subproblem_solutions/deg-dist-ott546388.txt, subproblems/deg-dist/deg-dist-ott546388.txt, subproblems/deg-dist/runtime-ott546388.txt
+    jobid: 86
+    reason: Missing output files: subproblem_solutions/ott546388.tre
+    wildcards: ottid=ott546388
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:09 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott759861.tre
+    output: subproblem_solutions/ott759861.tre, subproblem_solutions/deg-dist-ott759861.txt, subproblems/deg-dist/deg-dist-ott759861.txt, subproblems/deg-dist/runtime-ott759861.txt
+    jobid: 71
+    reason: Missing output files: subproblem_solutions/ott759861.tre
+    wildcards: ottid=ott759861
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:10 2026]
+Finished jobid: 63 (Rule: subproblems_solve)
+33 of 241 steps (14%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:10 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott11533.tre
+    output: subproblem_solutions/ott11533.tre, subproblem_solutions/deg-dist-ott11533.txt, subproblems/deg-dist/deg-dist-ott11533.txt, subproblems/deg-dist/runtime-ott11533.txt
+    jobid: 42
+    reason: Missing output files: subproblem_solutions/ott11533.tre
+    wildcards: ottid=ott11533
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 72 (Rule: subproblems_solve)
+34 of 241 steps (14%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott289160.tre
+    output: subproblem_solutions/ott289160.tre, subproblem_solutions/deg-dist-ott289160.txt, subproblems/deg-dist/deg-dist-ott289160.txt, subproblems/deg-dist/runtime-ott289160.txt
+    jobid: 26
+    reason: Missing output files: subproblem_solutions/ott289160.tre
+    wildcards: ottid=ott289160
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 98 (Rule: subproblems_solve)
+35 of 241 steps (15%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott300977.tre
+    output: subproblem_solutions/ott300977.tre, subproblem_solutions/deg-dist-ott300977.txt, subproblems/deg-dist/deg-dist-ott300977.txt, subproblems/deg-dist/runtime-ott300977.txt
+    jobid: 91
+    reason: Missing output files: subproblem_solutions/ott300977.tre
+    wildcards: ottid=ott300977
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 51 (Rule: subproblems_solve)
+36 of 241 steps (15%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott407052.tre
+    output: subproblem_solutions/ott407052.tre, subproblem_solutions/deg-dist-ott407052.txt, subproblems/deg-dist/deg-dist-ott407052.txt, subproblems/deg-dist/runtime-ott407052.txt
+    jobid: 64
+    reason: Missing output files: subproblem_solutions/ott407052.tre
+    wildcards: ottid=ott407052
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 89 (Rule: subproblems_solve)
+37 of 241 steps (15%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott5553994.tre
+    output: subproblem_solutions/ott5553994.tre, subproblem_solutions/deg-dist-ott5553994.txt, subproblems/deg-dist/deg-dist-ott5553994.txt, subproblems/deg-dist/runtime-ott5553994.txt
+    jobid: 80
+    reason: Missing output files: subproblem_solutions/ott5553994.tre
+    wildcards: ottid=ott5553994
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 86 (Rule: subproblems_solve)
+38 of 241 steps (16%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott546389.tre
+    output: subproblem_solutions/ott546389.tre, subproblem_solutions/deg-dist-ott546389.txt, subproblems/deg-dist/deg-dist-ott546389.txt, subproblems/deg-dist/runtime-ott546389.txt
+    jobid: 41
+    reason: Missing output files: subproblem_solutions/ott546389.tre
+    wildcards: ottid=ott546389
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 84 (Rule: subproblems_solve)
+39 of 241 steps (16%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott816685.tre
+    output: subproblem_solutions/ott816685.tre, subproblem_solutions/deg-dist-ott816685.txt, subproblems/deg-dist/deg-dist-ott816685.txt, subproblems/deg-dist/runtime-ott816685.txt
+    jobid: 73
+    reason: Missing output files: subproblem_solutions/ott816685.tre
+    wildcards: ottid=ott816685
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:11 2026]
+Finished jobid: 71 (Rule: subproblems_solve)
+40 of 241 steps (17%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:11 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott744584.tre
+    output: subproblem_solutions/ott744584.tre, subproblem_solutions/deg-dist-ott744584.txt, subproblems/deg-dist/deg-dist-ott744584.txt, subproblems/deg-dist/runtime-ott744584.txt
+    jobid: 59
+    reason: Missing output files: subproblem_solutions/ott744584.tre
+    wildcards: ottid=ott744584
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:12 2026]
+Finished jobid: 42 (Rule: subproblems_solve)
+41 of 241 steps (17%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:12 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1041148.tre
+    output: subproblem_solutions/ott1041148.tre, subproblem_solutions/deg-dist-ott1041148.txt, subproblems/deg-dist/deg-dist-ott1041148.txt, subproblems/deg-dist/runtime-ott1041148.txt
+    jobid: 97
+    reason: Missing output files: subproblem_solutions/ott1041148.tre
+    wildcards: ottid=ott1041148
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:12 2026]
+Finished jobid: 26 (Rule: subproblems_solve)
+42 of 241 steps (17%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:12 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott269229.tre
+    output: subproblem_solutions/ott269229.tre, subproblem_solutions/deg-dist-ott269229.txt, subproblems/deg-dist/deg-dist-ott269229.txt, subproblems/deg-dist/runtime-ott269229.txt
+    jobid: 36
+    reason: Missing output files: subproblem_solutions/ott269229.tre
+    wildcards: ottid=ott269229
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 91 (Rule: subproblems_solve)
+43 of 241 steps (18%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott846882.tre
+    output: subproblem_solutions/ott846882.tre, subproblem_solutions/deg-dist-ott846882.txt, subproblems/deg-dist/deg-dist-ott846882.txt, subproblems/deg-dist/runtime-ott846882.txt
+    jobid: 48
+    reason: Missing output files: subproblem_solutions/ott846882.tre
+    wildcards: ottid=ott846882
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 64 (Rule: subproblems_solve)
+44 of 241 steps (18%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott190922.tre
+    output: subproblem_solutions/ott190922.tre, subproblem_solutions/deg-dist-ott190922.txt, subproblems/deg-dist/deg-dist-ott190922.txt, subproblems/deg-dist/runtime-ott190922.txt
+    jobid: 66
+    reason: Missing output files: subproblem_solutions/ott190922.tre
+    wildcards: ottid=ott190922
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 59 (Rule: subproblems_solve)
+45 of 241 steps (19%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott269234.tre
+    output: subproblem_solutions/ott269234.tre, subproblem_solutions/deg-dist-ott269234.txt, subproblems/deg-dist/deg-dist-ott269234.txt, subproblems/deg-dist/runtime-ott269234.txt
+    jobid: 103
+    reason: Missing output files: subproblem_solutions/ott269234.tre
+    wildcards: ottid=ott269234
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 80 (Rule: subproblems_solve)
+46 of 241 steps (19%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott6788.tre
+    output: subproblem_solutions/ott6788.tre, subproblem_solutions/deg-dist-ott6788.txt, subproblems/deg-dist/deg-dist-ott6788.txt, subproblems/deg-dist/runtime-ott6788.txt
+    jobid: 24
+    reason: Missing output files: subproblem_solutions/ott6788.tre
+    wildcards: ottid=ott6788
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 41 (Rule: subproblems_solve)
+47 of 241 steps (20%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott690445.tre
+    output: subproblem_solutions/ott690445.tre, subproblem_solutions/deg-dist-ott690445.txt, subproblems/deg-dist/deg-dist-ott690445.txt, subproblems/deg-dist/runtime-ott690445.txt
+    jobid: 68
+    reason: Missing output files: subproblem_solutions/ott690445.tre
+    wildcards: ottid=ott690445
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 73 (Rule: subproblems_solve)
+48 of 241 steps (20%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott533619.tre
+    output: subproblem_solutions/ott533619.tre, subproblem_solutions/deg-dist-ott533619.txt, subproblems/deg-dist/deg-dist-ott533619.txt, subproblems/deg-dist/runtime-ott533619.txt
+    jobid: 60
+    reason: Missing output files: subproblem_solutions/ott533619.tre
+    wildcards: ottid=ott533619
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:13 2026]
+Finished jobid: 97 (Rule: subproblems_solve)
+49 of 241 steps (20%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:13 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott238415.tre
+    output: subproblem_solutions/ott238415.tre, subproblem_solutions/deg-dist-ott238415.txt, subproblems/deg-dist/deg-dist-ott238415.txt, subproblems/deg-dist/runtime-ott238415.txt
+    jobid: 77
+    reason: Missing output files: subproblem_solutions/ott238415.tre
+    wildcards: ottid=ott238415
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:14 2026]
+Finished jobid: 36 (Rule: subproblems_solve)
+50 of 241 steps (21%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:14 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott268705.tre
+    output: subproblem_solutions/ott268705.tre, subproblem_solutions/deg-dist-ott268705.txt, subproblems/deg-dist/deg-dist-ott268705.txt, subproblems/deg-dist/runtime-ott268705.txt
+    jobid: 37
+    reason: Missing output files: subproblem_solutions/ott268705.tre
+    wildcards: ottid=ott268705
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:14 2026]
+Finished jobid: 48 (Rule: subproblems_solve)
+51 of 241 steps (21%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:14 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott846883.tre
+    output: subproblem_solutions/ott846883.tre, subproblem_solutions/deg-dist-ott846883.txt, subproblems/deg-dist/deg-dist-ott846883.txt, subproblems/deg-dist/runtime-ott846883.txt
+    jobid: 32
+    reason: Missing output files: subproblem_solutions/ott846883.tre
+    wildcards: ottid=ott846883
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:14 2026]
+Finished jobid: 24 (Rule: subproblems_solve)
+52 of 241 steps (22%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:14 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott566103.tre
+    output: subproblem_solutions/ott566103.tre, subproblem_solutions/deg-dist-ott566103.txt, subproblems/deg-dist/deg-dist-ott566103.txt, subproblems/deg-dist/runtime-ott566103.txt
+    jobid: 46
+    reason: Missing output files: subproblem_solutions/ott566103.tre
+    wildcards: ottid=ott566103
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:14 2026]
+Finished jobid: 66 (Rule: subproblems_solve)
+53 of 241 steps (22%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:14 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott505793.tre
+    output: subproblem_solutions/ott505793.tre, subproblem_solutions/deg-dist-ott505793.txt, subproblems/deg-dist/deg-dist-ott505793.txt, subproblems/deg-dist/runtime-ott505793.txt
+    jobid: 88
+    reason: Missing output files: subproblem_solutions/ott505793.tre
+    wildcards: ottid=ott505793
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:14 2026]
+Finished jobid: 103 (Rule: subproblems_solve)
+54 of 241 steps (22%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:14 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott113463.tre
+    output: subproblem_solutions/ott113463.tre, subproblem_solutions/deg-dist-ott113463.txt, subproblems/deg-dist/deg-dist-ott113463.txt, subproblems/deg-dist/runtime-ott113463.txt
+    jobid: 43
+    reason: Missing output files: subproblem_solutions/ott113463.tre
+    wildcards: ottid=ott113463
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:15 2026]
+Finished jobid: 60 (Rule: subproblems_solve)
+55 of 241 steps (23%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:15 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott635024.tre
+    output: subproblem_solutions/ott635024.tre, subproblem_solutions/deg-dist-ott635024.txt, subproblems/deg-dist/deg-dist-ott635024.txt, subproblems/deg-dist/runtime-ott635024.txt
+    jobid: 82
+    reason: Missing output files: subproblem_solutions/ott635024.tre
+    wildcards: ottid=ott635024
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:15 2026]
+Finished jobid: 68 (Rule: subproblems_solve)
+56 of 241 steps (23%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:15 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott824869.tre
+    output: subproblem_solutions/ott824869.tre, subproblem_solutions/deg-dist-ott824869.txt, subproblems/deg-dist/deg-dist-ott824869.txt, subproblems/deg-dist/runtime-ott824869.txt
+    jobid: 87
+    reason: Missing output files: subproblem_solutions/ott824869.tre
+    wildcards: ottid=ott824869
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:15 2026]
+Finished jobid: 77 (Rule: subproblems_solve)
+57 of 241 steps (24%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:15 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott267987.tre
+    output: subproblem_solutions/ott267987.tre, subproblem_solutions/deg-dist-ott267987.txt, subproblems/deg-dist/deg-dist-ott267987.txt, subproblems/deg-dist/runtime-ott267987.txt
+    jobid: 33
+    reason: Missing output files: subproblem_solutions/ott267987.tre
+    wildcards: ottid=ott267987
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 37 (Rule: subproblems_solve)
+58 of 241 steps (24%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott687498.tre
+    output: subproblem_solutions/ott687498.tre, subproblem_solutions/deg-dist-ott687498.txt, subproblems/deg-dist/deg-dist-ott687498.txt, subproblems/deg-dist/runtime-ott687498.txt
+    jobid: 96
+    reason: Missing output files: subproblem_solutions/ott687498.tre
+    wildcards: ottid=ott687498
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 32 (Rule: subproblems_solve)
+59 of 241 steps (24%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott5827928.tre
+    output: subproblem_solutions/ott5827928.tre, subproblem_solutions/deg-dist-ott5827928.txt, subproblems/deg-dist/deg-dist-ott5827928.txt, subproblems/deg-dist/runtime-ott5827928.txt
+    jobid: 30
+    reason: Missing output files: subproblem_solutions/ott5827928.tre
+    wildcards: ottid=ott5827928
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 46 (Rule: subproblems_solve)
+60 of 241 steps (25%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott687492.tre
+    output: subproblem_solutions/ott687492.tre, subproblem_solutions/deg-dist-ott687492.txt, subproblems/deg-dist/deg-dist-ott687492.txt, subproblems/deg-dist/runtime-ott687492.txt
+    jobid: 102
+    reason: Missing output files: subproblem_solutions/ott687492.tre
+    wildcards: ottid=ott687492
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 88 (Rule: subproblems_solve)
+61 of 241 steps (25%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott673514.tre
+    output: subproblem_solutions/ott673514.tre, subproblem_solutions/deg-dist-ott673514.txt, subproblems/deg-dist/deg-dist-ott673514.txt, subproblems/deg-dist/runtime-ott673514.txt
+    jobid: 40
+    reason: Missing output files: subproblem_solutions/ott673514.tre
+    wildcards: ottid=ott673514
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 82 (Rule: subproblems_solve)
+62 of 241 steps (26%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott842479.tre
+    output: subproblem_solutions/ott842479.tre, subproblem_solutions/deg-dist-ott842479.txt, subproblems/deg-dist/deg-dist-ott842479.txt, subproblems/deg-dist/runtime-ott842479.txt
+    jobid: 101
+    reason: Missing output files: subproblem_solutions/ott842479.tre
+    wildcards: ottid=ott842479
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 43 (Rule: subproblems_solve)
+63 of 241 steps (26%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott663915.tre
+    output: subproblem_solutions/ott663915.tre, subproblem_solutions/deg-dist-ott663915.txt, subproblems/deg-dist/deg-dist-ott663915.txt, subproblems/deg-dist/runtime-ott663915.txt
+    jobid: 29
+    reason: Missing output files: subproblem_solutions/ott663915.tre
+    wildcards: ottid=ott663915
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:16 2026]
+Finished jobid: 87 (Rule: subproblems_solve)
+64 of 241 steps (27%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:16 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott113374.tre
+    output: subproblem_solutions/ott113374.tre, subproblem_solutions/deg-dist-ott113374.txt, subproblems/deg-dist/deg-dist-ott113374.txt, subproblems/deg-dist/runtime-ott113374.txt
+    jobid: 55
+    reason: Missing output files: subproblem_solutions/ott113374.tre
+    wildcards: ottid=ott113374
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:17 2026]
+Finished jobid: 33 (Rule: subproblems_solve)
+65 of 241 steps (27%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:17 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott89718.tre
+    output: subproblem_solutions/ott89718.tre, subproblem_solutions/deg-dist-ott89718.txt, subproblems/deg-dist/deg-dist-ott89718.txt, subproblems/deg-dist/runtime-ott89718.txt
+    jobid: 78
+    reason: Missing output files: subproblem_solutions/ott89718.tre
+    wildcards: ottid=ott89718
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 96 (Rule: subproblems_solve)
+66 of 241 steps (27%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1011481.tre
+    output: subproblem_solutions/ott1011481.tre, subproblem_solutions/deg-dist-ott1011481.txt, subproblems/deg-dist/deg-dist-ott1011481.txt, subproblems/deg-dist/runtime-ott1011481.txt
+    jobid: 81
+    reason: Missing output files: subproblem_solutions/ott1011481.tre
+    wildcards: ottid=ott1011481
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 30 (Rule: subproblems_solve)
+67 of 241 steps (28%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott164525.tre
+    output: subproblem_solutions/ott164525.tre, subproblem_solutions/deg-dist-ott164525.txt, subproblems/deg-dist/deg-dist-ott164525.txt, subproblems/deg-dist/runtime-ott164525.txt
+    jobid: 92
+    reason: Missing output files: subproblem_solutions/ott164525.tre
+    wildcards: ottid=ott164525
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 102 (Rule: subproblems_solve)
+68 of 241 steps (28%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott1066081.tre
+    output: subproblem_solutions/ott1066081.tre, subproblem_solutions/deg-dist-ott1066081.txt, subproblems/deg-dist/deg-dist-ott1066081.txt, subproblems/deg-dist/runtime-ott1066081.txt
+    jobid: 53
+    reason: Missing output files: subproblem_solutions/ott1066081.tre
+    wildcards: ottid=ott1066081
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 40 (Rule: subproblems_solve)
+69 of 241 steps (29%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott7067906.tre
+    output: subproblem_solutions/ott7067906.tre, subproblem_solutions/deg-dist-ott7067906.txt, subproblems/deg-dist/deg-dist-ott7067906.txt, subproblems/deg-dist/runtime-ott7067906.txt
+    jobid: 50
+    reason: Missing output files: subproblem_solutions/ott7067906.tre
+    wildcards: ottid=ott7067906
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 55 (Rule: subproblems_solve)
+70 of 241 steps (29%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott859140.tre
+    output: subproblem_solutions/ott859140.tre, subproblem_solutions/deg-dist-ott859140.txt, subproblems/deg-dist/deg-dist-ott859140.txt, subproblems/deg-dist/runtime-ott859140.txt
+    jobid: 58
+    reason: Missing output files: subproblem_solutions/ott859140.tre
+    wildcards: ottid=ott859140
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 29 (Rule: subproblems_solve)
+71 of 241 steps (29%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localrule subproblems_solve:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, subproblems/ott76926.tre
+    output: subproblem_solutions/ott76926.tre, subproblem_solutions/deg-dist-ott76926.txt, subproblems/deg-dist/deg-dist-ott76926.txt, subproblems/deg-dist/runtime-ott76926.txt
+    jobid: 94
+    reason: Missing output files: subproblem_solutions/ott76926.tre
+    wildcards: ottid=ott76926
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 101 (Rule: subproblems_solve)
+72 of 241 steps (30%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:18 2026]
+localcheckpoint subproblems_common_reverse_subproblems_flag:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt
+    output: reversed_subproblems/flag.txt
+    jobid: 106
+    reason: Missing output files: reversed_subproblems/flag.txt
+    resources: tmpdir=/tmp
+DAG of jobs will be updated after completion.
+[Wed Dec  9 14:06:18 2026]
+Finished jobid: 78 (Rule: subproblems_solve)
+73 of 241 steps (30%) done
+[Wed Dec  9 14:06:19 2026]
+Finished jobid: 81 (Rule: subproblems_solve)
+74 of 241 steps (31%) done
+[Wed Dec  9 14:06:19 2026]
+Finished jobid: 92 (Rule: subproblems_solve)
+75 of 241 steps (31%) done
+[Wed Dec  9 14:06:20 2026]
+Finished jobid: 53 (Rule: subproblems_solve)
+76 of 241 steps (32%) done
+[Wed Dec  9 14:06:20 2026]
+Finished jobid: 50 (Rule: subproblems_solve)
+77 of 241 steps (32%) done
+[Wed Dec  9 14:06:20 2026]
+Finished jobid: 58 (Rule: subproblems_solve)
+78 of 241 steps (32%) done
+[Wed Dec  9 14:06:20 2026]
+Finished jobid: 106 (Rule: subproblems_common_reverse_subproblems_flag)
+79 of 241 steps (33%) done
+Updating checkpoint dependencies.
+Select jobs to execute...
+Execute 8 jobs...
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott927278.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott927278.tre
+    jobid: 126
+    reason: Missing output files: reversed_subproblems/ott927278.tre
+    wildcards: ottid=ott927278
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott574724.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott574724.tre
+    jobid: 254
+    reason: Missing output files: reversed_subproblems/ott574724.tre
+    wildcards: ottid=ott574724
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott76936.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott76936.tre
+    jobid: 226
+    reason: Missing output files: reversed_subproblems/ott76936.tre
+    wildcards: ottid=ott76936
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott846399.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott846399.tre
+    jobid: 178
+    reason: Missing output files: reversed_subproblems/ott846399.tre
+    wildcards: ottid=ott846399
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott316928.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott316928.tre
+    jobid: 214
+    reason: Missing output files: reversed_subproblems/ott316928.tre
+    wildcards: ottid=ott316928
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1039976.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1039976.tre
+    jobid: 118
+    reason: Missing output files: reversed_subproblems/ott1039976.tre
+    wildcards: ottid=ott1039976
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott867413.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott867413.tre
+    jobid: 124
+    reason: Missing output files: reversed_subproblems/ott867413.tre
+    wildcards: ottid=ott867413
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott635025.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott635025.tre
+    jobid: 194
+    reason: Missing output files: reversed_subproblems/ott635025.tre
+    wildcards: ottid=ott635025
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:20 2026]
+Finished jobid: 94 (Rule: subproblems_solve)
+80 of 241 steps (33%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:20 2026]
+localrule subproblems_common_solved_ids:
+    input: subproblem_solutions/ott6788.tre, subproblem_solutions/ott289160.tre, subproblem_solutions/ott401289.tre, subproblem_solutions/ott813048.tre, subproblem_solutions/ott663915.tre, subproblem_solutions/ott5827928.tre, subproblem_solutions/ott1039976.tre, subproblem_solutions/ott846883.tre, subproblem_solutions/ott267987.tre, subproblem_solutions/ott867413.tre, subproblem_solutions/ott927278.tre, subproblem_solutions/ott269229.tre, subproblem_solutions/ott268705.tre, subproblem_solutions/ott353068.tre, subproblem_solutions/ott190914.tre, subproblem_solutions/ott673514.tre, subproblem_solutions/ott546389.tre, subproblem_solutions/ott11533.tre, subproblem_solutions/ott113463.tre, subproblem_solutions/ott1018272.tre, subproblem_solutions/ott267980.tre, subproblem_solutions/ott566103.tre, subproblem_solutions/ott158193.tre, subproblem_solutions/ott846882.tre, subproblem_solutions/ott611442.tre, subproblem_solutions/ott7067906.tre, subproblem_solutions/ott111029.tre, subproblem_solutions/ott966433.tre, subproblem_solutions/ott1066081.tre, subproblem_solutions/ott687488.tre, subproblem_solutions/ott113374.tre, subproblem_solutions/ott558425.tre, subproblem_solutions/ott951264.tre, subproblem_solutions/ott859140.tre, subproblem_solutions/ott744584.tre, subproblem_solutions/ott533619.tre, subproblem_solutions/ott846399.tre, subproblem_solutions/ott267985.tre, subproblem_solutions/ott447954.tre, subproblem_solutions/ott407052.tre, subproblem_solutions/ott171155.tre, subproblem_solutions/ott190922.tre, subproblem_solutions/ott1039975.tre, subproblem_solutions/ott690445.tre, subproblem_solutions/ott635025.tre, subproblem_solutions/ott493735.tre, subproblem_solutions/ott759861.tre, subproblem_solutions/ott346841.tre, subproblem_solutions/ott816685.tre, subproblem_solutions/ott351784.tre, subproblem_solutions/ott190919.tre, subproblem_solutions/ott351791.tre, subproblem_solutions/ott238415.tre, subproblem_solutions/ott89718.tre, subproblem_solutions/ott316928.tre, subproblem_solutions/ott5553994.tre, subproblem_solutions/ott1011481.tre, subproblem_solutions/ott635024.tre, subproblem_solutions/ott221784.tre, subproblem_solutions/ott353069.tre, subproblem_solutions/ott76936.tre, subproblem_solutions/ott546388.tre, subproblem_solutions/ott824869.tre, subproblem_solutions/ott505793.tre, subproblem_solutions/ott10326.tre, subproblem_solutions/ott1039979.tre, subproblem_solutions/ott300977.tre, subproblem_solutions/ott164525.tre, subproblem_solutions/ott1018309.tre, subproblem_solutions/ott76926.tre, subproblem_solutions/ott876512.tre, subproblem_solutions/ott687498.tre, subproblem_solutions/ott1041148.tre, subproblem_solutions/ott867388.tre, subproblem_solutions/ott574724.tre, subproblem_solutions/ott705008.tre, subproblem_solutions/ott842479.tre, subproblem_solutions/ott687492.tre, subproblem_solutions/ott269234.tre
+    output: subproblem_solutions/solution-ids.txt
+    jobid: 1
+    reason: Missing output files: subproblem_solutions/solution-ids.txt; Input files updated by another job: subproblem_solutions/ott690445.tre, subproblem_solutions/ott1018309.tre, subproblem_solutions/ott558425.tre, subproblem_solutions/ott89718.tre, subproblem_solutions/ott493735.tre, subproblem_solutions/ott846399.tre, subproblem_solutions/ott7067906.tre, subproblem_solutions/ott190919.tre, subproblem_solutions/ott867413.tre, subproblem_solutions/ott611442.tre, subproblem_solutions/ott5827928.tre, subproblem_solutions/ott113374.tre, subproblem_solutions/ott5553994.tre, subproblem_solutions/ott289160.tre, subproblem_solutions/ott966433.tre, subproblem_solutions/ott268705.tre, subproblem_solutions/ott11533.tre, subproblem_solutions/ott1041148.tre, subproblem_solutions/ott574724.tre, subproblem_solutions/ott447954.tre, subproblem_solutions/ott846882.tre, subproblem_solutions/ott111029.tre, subproblem_solutions/ott927278.tre, subproblem_solutions/ott824869.tre, subproblem_solutions/ott842479.tre, subproblem_solutions/ott238415.tre, subproblem_solutions/ott267980.tre, subproblem_solutions/ott505793.tre, subproblem_solutions/ott566103.tre, subproblem_solutions/ott190922.tre, subproblem_solutions/ott759861.tre, subproblem_solutions/ott705008.tre, subproblem_solutions/ott859140.tre, subproblem_solutions/ott673514.tre, subproblem_solutions/ott269234.tre, subproblem_solutions/ott171155.tre, subproblem_solutions/ott164525.tre, subproblem_solutions/ott1066081.tre, subproblem_solutions/ott635024.tre, subproblem_solutions/ott1039976.tre, subproblem_solutions/ott401289.tre, subproblem_solutions/ott663915.tre, subproblem_solutions/ott1018272.tre, subproblem_solutions/ott816685.tre, subproblem_solutions/ott876512.tre, subproblem_solutions/ott158193.tre, subproblem_solutions/ott267987.tre, subproblem_solutions/ott813048.tre, subproblem_solutions/ott407052.tre, subproblem_solutions/ott269229.tre, subproblem_solutions/ott221784.tre, subproblem_solutions/ott353068.tre, subproblem_solutions/ott951264.tre, subproblem_solutions/ott76926.tre, subproblem_solutions/ott113463.tre, subproblem_solutions/ott1039975.tre, subproblem_solutions/ott346841.tre, subproblem_solutions/ott687492.tre, subproblem_solutions/ott316928.tre, subproblem_solutions/ott351784.tre, subproblem_solutions/ott1039979.tre, subproblem_solutions/ott744584.tre, subproblem_solutions/ott546389.tre, subproblem_solutions/ott300977.tre, subproblem_solutions/ott687498.tre, subproblem_solutions/ott76936.tre, subproblem_solutions/ott351791.tre, subproblem_solutions/ott846883.tre, subproblem_solutions/ott353069.tre, subproblem_solutions/ott635025.tre, subproblem_solutions/ott10326.tre, subproblem_solutions/ott190914.tre, subproblem_solutions/ott546388.tre, subproblem_solutions/ott533619.tre, subproblem_solutions/ott267985.tre, subproblem_solutions/ott1011481.tre, subproblem_solutions/ott6788.tre, subproblem_solutions/ott867388.tre, subproblem_solutions/ott687488.tre
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 214 (Rule: subproblems_common_reverse_subproblems)
+81 of 241 steps (34%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott316928.tre
+    output: reversed_subproblem_solutions/ott316928.tre, reversed_subproblem_solutions/deg-dist-ott316928.txt, reversed_subproblem_solutions/deg-dist/runtime-ott316928.txt
+    jobid: 213
+    reason: Missing output files: reversed_subproblem_solutions/ott316928.tre; Input files updated by another job: reversed_subproblems/ott316928.tre
+    wildcards: ottid=ott316928
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 124 (Rule: subproblems_common_reverse_subproblems)
+82 of 241 steps (34%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott867413.tre
+    output: reversed_subproblem_solutions/ott867413.tre, reversed_subproblem_solutions/deg-dist-ott867413.txt, reversed_subproblem_solutions/deg-dist/runtime-ott867413.txt
+    jobid: 123
+    reason: Missing output files: reversed_subproblem_solutions/ott867413.tre; Input files updated by another job: reversed_subproblems/ott867413.tre
+    wildcards: ottid=ott867413
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 194 (Rule: subproblems_common_reverse_subproblems)
+83 of 241 steps (34%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott635025.tre
+    output: reversed_subproblem_solutions/ott635025.tre, reversed_subproblem_solutions/deg-dist-ott635025.txt, reversed_subproblem_solutions/deg-dist/runtime-ott635025.txt
+    jobid: 193
+    reason: Missing output files: reversed_subproblem_solutions/ott635025.tre; Input files updated by another job: reversed_subproblems/ott635025.tre
+    wildcards: ottid=ott635025
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 118 (Rule: subproblems_common_reverse_subproblems)
+84 of 241 steps (35%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1039976.tre
+    output: reversed_subproblem_solutions/ott1039976.tre, reversed_subproblem_solutions/deg-dist-ott1039976.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1039976.txt
+    jobid: 117
+    reason: Missing output files: reversed_subproblem_solutions/ott1039976.tre; Input files updated by another job: reversed_subproblems/ott1039976.tre
+    wildcards: ottid=ott1039976
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 126 (Rule: subproblems_common_reverse_subproblems)
+85 of 241 steps (35%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott927278.tre
+    output: reversed_subproblem_solutions/ott927278.tre, reversed_subproblem_solutions/deg-dist-ott927278.txt, reversed_subproblem_solutions/deg-dist/runtime-ott927278.txt
+    jobid: 125
+    reason: Missing output files: reversed_subproblem_solutions/ott927278.tre; Input files updated by another job: reversed_subproblems/ott927278.tre
+    wildcards: ottid=ott927278
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 254 (Rule: subproblems_common_reverse_subproblems)
+86 of 241 steps (36%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott574724.tre
+    output: reversed_subproblem_solutions/ott574724.tre, reversed_subproblem_solutions/deg-dist-ott574724.txt, reversed_subproblem_solutions/deg-dist/runtime-ott574724.txt
+    jobid: 253
+    reason: Missing output files: reversed_subproblem_solutions/ott574724.tre; Input files updated by another job: reversed_subproblems/ott574724.tre
+    wildcards: ottid=ott574724
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 178 (Rule: subproblems_common_reverse_subproblems)
+87 of 241 steps (36%) done
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 1 (Rule: subproblems_common_solved_ids)
+88 of 241 steps (37%) done
+Select jobs to execute...
+Execute 2 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1039979.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1039979.tre
+    jobid: 236
+    reason: Missing output files: reversed_subproblems/ott1039979.tre
+    wildcards: ottid=ott1039979
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott846399.tre
+    output: reversed_subproblem_solutions/ott846399.tre, reversed_subproblem_solutions/deg-dist-ott846399.txt, reversed_subproblem_solutions/deg-dist/runtime-ott846399.txt
+    jobid: 177
+    reason: Missing output files: reversed_subproblem_solutions/ott846399.tre; Input files updated by another job: reversed_subproblems/ott846399.tre
+    wildcards: ottid=ott846399
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:22 2026]
+Finished jobid: 226 (Rule: subproblems_common_reverse_subproblems)
+89 of 241 steps (37%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:22 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott76936.tre
+    output: reversed_subproblem_solutions/ott76936.tre, reversed_subproblem_solutions/deg-dist-ott76936.txt, reversed_subproblem_solutions/deg-dist/runtime-ott76936.txt
+    jobid: 225
+    reason: Missing output files: reversed_subproblem_solutions/ott76936.tre; Input files updated by another job: reversed_subproblems/ott76936.tre
+    wildcards: ottid=ott76936
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 213 (Rule: subproblems_solve_rev)
+90 of 241 steps (37%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott493735.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott493735.tre
+    jobid: 196
+    reason: Missing output files: reversed_subproblems/ott493735.tre
+    wildcards: ottid=ott493735
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 123 (Rule: subproblems_solve_rev)
+91 of 241 steps (38%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott966433.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott966433.tre
+    jobid: 160
+    reason: Missing output files: reversed_subproblems/ott966433.tre
+    wildcards: ottid=ott966433
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 236 (Rule: subproblems_common_reverse_subproblems)
+92 of 241 steps (38%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1039979.tre
+    output: reversed_subproblem_solutions/ott1039979.tre, reversed_subproblem_solutions/deg-dist-ott1039979.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1039979.txt
+    jobid: 235
+    reason: Missing output files: reversed_subproblem_solutions/ott1039979.tre; Input files updated by another job: reversed_subproblems/ott1039979.tre
+    wildcards: ottid=ott1039979
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 253 (Rule: subproblems_solve_rev)
+93 of 241 steps (39%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott611442.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott611442.tre
+    jobid: 154
+    reason: Missing output files: reversed_subproblems/ott611442.tre
+    wildcards: ottid=ott611442
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 193 (Rule: subproblems_solve_rev)
+94 of 241 steps (39%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott876512.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott876512.tre
+    jobid: 246
+    reason: Missing output files: reversed_subproblems/ott876512.tre
+    wildcards: ottid=ott876512
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 125 (Rule: subproblems_solve_rev)
+95 of 241 steps (39%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott351784.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott351784.tre
+    jobid: 204
+    reason: Missing output files: reversed_subproblems/ott351784.tre
+    wildcards: ottid=ott351784
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 177 (Rule: subproblems_solve_rev)
+96 of 241 steps (40%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1018272.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1018272.tre
+    jobid: 144
+    reason: Missing output files: reversed_subproblems/ott1018272.tre
+    wildcards: ottid=ott1018272
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 117 (Rule: subproblems_solve_rev)
+97 of 241 steps (40%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott687488.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott687488.tre
+    jobid: 164
+    reason: Missing output files: reversed_subproblems/ott687488.tre
+    wildcards: ottid=ott687488
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:24 2026]
+Finished jobid: 225 (Rule: subproblems_solve_rev)
+98 of 241 steps (41%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:24 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott951264.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott951264.tre
+    jobid: 170
+    reason: Missing output files: reversed_subproblems/ott951264.tre
+    wildcards: ottid=ott951264
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 196 (Rule: subproblems_common_reverse_subproblems)
+99 of 241 steps (41%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott493735.tre
+    output: reversed_subproblem_solutions/ott493735.tre, reversed_subproblem_solutions/deg-dist-ott493735.txt, reversed_subproblem_solutions/deg-dist/runtime-ott493735.txt
+    jobid: 195
+    reason: Missing output files: reversed_subproblem_solutions/ott493735.tre; Input files updated by another job: reversed_subproblems/ott493735.tre
+    wildcards: ottid=ott493735
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 235 (Rule: subproblems_solve_rev)
+100 of 241 steps (41%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott190919.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott190919.tre
+    jobid: 206
+    reason: Missing output files: reversed_subproblems/ott190919.tre
+    wildcards: ottid=ott190919
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 246 (Rule: subproblems_common_reverse_subproblems)
+101 of 241 steps (42%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott876512.tre
+    output: reversed_subproblem_solutions/ott876512.tre, reversed_subproblem_solutions/deg-dist-ott876512.txt, reversed_subproblem_solutions/deg-dist/runtime-ott876512.txt
+    jobid: 245
+    reason: Missing output files: reversed_subproblem_solutions/ott876512.tre; Input files updated by another job: reversed_subproblems/ott876512.tre
+    wildcards: ottid=ott876512
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 160 (Rule: subproblems_common_reverse_subproblems)
+102 of 241 steps (42%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott966433.tre
+    output: reversed_subproblem_solutions/ott966433.tre, reversed_subproblem_solutions/deg-dist-ott966433.txt, reversed_subproblem_solutions/deg-dist/runtime-ott966433.txt
+    jobid: 159
+    reason: Missing output files: reversed_subproblem_solutions/ott966433.tre; Input files updated by another job: reversed_subproblems/ott966433.tre
+    wildcards: ottid=ott966433
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 154 (Rule: subproblems_common_reverse_subproblems)
+103 of 241 steps (43%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott611442.tre
+    output: reversed_subproblem_solutions/ott611442.tre, reversed_subproblem_solutions/deg-dist-ott611442.txt, reversed_subproblem_solutions/deg-dist/runtime-ott611442.txt
+    jobid: 153
+    reason: Missing output files: reversed_subproblem_solutions/ott611442.tre; Input files updated by another job: reversed_subproblems/ott611442.tre
+    wildcards: ottid=ott611442
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 204 (Rule: subproblems_common_reverse_subproblems)
+104 of 241 steps (43%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott351784.tre
+    output: reversed_subproblem_solutions/ott351784.tre, reversed_subproblem_solutions/deg-dist-ott351784.txt, reversed_subproblem_solutions/deg-dist/runtime-ott351784.txt
+    jobid: 203
+    reason: Missing output files: reversed_subproblem_solutions/ott351784.tre; Input files updated by another job: reversed_subproblems/ott351784.tre
+    wildcards: ottid=ott351784
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 170 (Rule: subproblems_common_reverse_subproblems)
+105 of 241 steps (44%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott951264.tre
+    output: reversed_subproblem_solutions/ott951264.tre, reversed_subproblem_solutions/deg-dist-ott951264.txt, reversed_subproblem_solutions/deg-dist/runtime-ott951264.txt
+    jobid: 169
+    reason: Missing output files: reversed_subproblem_solutions/ott951264.tre; Input files updated by another job: reversed_subproblems/ott951264.tre
+    wildcards: ottid=ott951264
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 144 (Rule: subproblems_common_reverse_subproblems)
+106 of 241 steps (44%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1018272.tre
+    output: reversed_subproblem_solutions/ott1018272.tre, reversed_subproblem_solutions/deg-dist-ott1018272.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1018272.txt
+    jobid: 143
+    reason: Missing output files: reversed_subproblem_solutions/ott1018272.tre; Input files updated by another job: reversed_subproblems/ott1018272.tre
+    wildcards: ottid=ott1018272
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:26 2026]
+Finished jobid: 164 (Rule: subproblems_common_reverse_subproblems)
+107 of 241 steps (44%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:26 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott687488.tre
+    output: reversed_subproblem_solutions/ott687488.tre, reversed_subproblem_solutions/deg-dist-ott687488.txt, reversed_subproblem_solutions/deg-dist/runtime-ott687488.txt
+    jobid: 163
+    reason: Missing output files: reversed_subproblem_solutions/ott687488.tre; Input files updated by another job: reversed_subproblems/ott687488.tre
+    wildcards: ottid=ott687488
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:27 2026]
+Finished jobid: 195 (Rule: subproblems_solve_rev)
+108 of 241 steps (45%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:27 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott813048.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott813048.tre
+    jobid: 112
+    reason: Missing output files: reversed_subproblems/ott813048.tre
+    wildcards: ottid=ott813048
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 206 (Rule: subproblems_common_reverse_subproblems)
+109 of 241 steps (45%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott190919.tre
+    output: reversed_subproblem_solutions/ott190919.tre, reversed_subproblem_solutions/deg-dist-ott190919.txt, reversed_subproblem_solutions/deg-dist/runtime-ott190919.txt
+    jobid: 205
+    reason: Missing output files: reversed_subproblem_solutions/ott190919.tre; Input files updated by another job: reversed_subproblems/ott190919.tre
+    wildcards: ottid=ott190919
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 245 (Rule: subproblems_solve_rev)
+110 of 241 steps (46%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1018309.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1018309.tre
+    jobid: 242
+    reason: Missing output files: reversed_subproblems/ott1018309.tre
+    wildcards: ottid=ott1018309
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 159 (Rule: subproblems_solve_rev)
+111 of 241 steps (46%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott558425.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott558425.tre
+    jobid: 168
+    reason: Missing output files: reversed_subproblems/ott558425.tre
+    wildcards: ottid=ott558425
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 153 (Rule: subproblems_solve_rev)
+112 of 241 steps (46%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott190914.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott190914.tre
+    jobid: 134
+    reason: Missing output files: reversed_subproblems/ott190914.tre
+    wildcards: ottid=ott190914
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 203 (Rule: subproblems_solve_rev)
+113 of 241 steps (47%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott351791.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott351791.tre
+    jobid: 208
+    reason: Missing output files: reversed_subproblems/ott351791.tre
+    wildcards: ottid=ott351791
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 143 (Rule: subproblems_solve_rev)
+114 of 241 steps (47%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott353068.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott353068.tre
+    jobid: 132
+    reason: Missing output files: reversed_subproblems/ott353068.tre
+    wildcards: ottid=ott353068
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 169 (Rule: subproblems_solve_rev)
+115 of 241 steps (48%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott267985.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott267985.tre
+    jobid: 180
+    reason: Missing output files: reversed_subproblems/ott267985.tre
+    wildcards: ottid=ott267985
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:28 2026]
+Finished jobid: 163 (Rule: subproblems_solve_rev)
+116 of 241 steps (48%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:28 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1039975.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1039975.tre
+    jobid: 190
+    reason: Missing output files: reversed_subproblems/ott1039975.tre
+    wildcards: ottid=ott1039975
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:29 2026]
+Finished jobid: 112 (Rule: subproblems_common_reverse_subproblems)
+117 of 241 steps (49%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:29 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott813048.tre
+    output: reversed_subproblem_solutions/ott813048.tre, reversed_subproblem_solutions/deg-dist-ott813048.txt, reversed_subproblem_solutions/deg-dist/runtime-ott813048.txt
+    jobid: 111
+    reason: Missing output files: reversed_subproblem_solutions/ott813048.tre; Input files updated by another job: reversed_subproblems/ott813048.tre
+    wildcards: ottid=ott813048
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 205 (Rule: subproblems_solve_rev)
+118 of 241 steps (49%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott221784.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott221784.tre
+    jobid: 222
+    reason: Missing output files: reversed_subproblems/ott221784.tre
+    wildcards: ottid=ott221784
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 242 (Rule: subproblems_common_reverse_subproblems)
+119 of 241 steps (49%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1018309.tre
+    output: reversed_subproblem_solutions/ott1018309.tre, reversed_subproblem_solutions/deg-dist-ott1018309.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1018309.txt
+    jobid: 241
+    reason: Missing output files: reversed_subproblem_solutions/ott1018309.tre; Input files updated by another job: reversed_subproblems/ott1018309.tre
+    wildcards: ottid=ott1018309
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 168 (Rule: subproblems_common_reverse_subproblems)
+120 of 241 steps (50%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott558425.tre
+    output: reversed_subproblem_solutions/ott558425.tre, reversed_subproblem_solutions/deg-dist-ott558425.txt, reversed_subproblem_solutions/deg-dist/runtime-ott558425.txt
+    jobid: 167
+    reason: Missing output files: reversed_subproblem_solutions/ott558425.tre; Input files updated by another job: reversed_subproblems/ott558425.tre
+    wildcards: ottid=ott558425
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 134 (Rule: subproblems_common_reverse_subproblems)
+121 of 241 steps (50%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott190914.tre
+    output: reversed_subproblem_solutions/ott190914.tre, reversed_subproblem_solutions/deg-dist-ott190914.txt, reversed_subproblem_solutions/deg-dist/runtime-ott190914.txt
+    jobid: 133
+    reason: Missing output files: reversed_subproblem_solutions/ott190914.tre; Input files updated by another job: reversed_subproblems/ott190914.tre
+    wildcards: ottid=ott190914
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 132 (Rule: subproblems_common_reverse_subproblems)
+122 of 241 steps (51%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott353068.tre
+    output: reversed_subproblem_solutions/ott353068.tre, reversed_subproblem_solutions/deg-dist-ott353068.txt, reversed_subproblem_solutions/deg-dist/runtime-ott353068.txt
+    jobid: 131
+    reason: Missing output files: reversed_subproblem_solutions/ott353068.tre; Input files updated by another job: reversed_subproblems/ott353068.tre
+    wildcards: ottid=ott353068
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 208 (Rule: subproblems_common_reverse_subproblems)
+123 of 241 steps (51%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott351791.tre
+    output: reversed_subproblem_solutions/ott351791.tre, reversed_subproblem_solutions/deg-dist-ott351791.txt, reversed_subproblem_solutions/deg-dist/runtime-ott351791.txt
+    jobid: 207
+    reason: Missing output files: reversed_subproblem_solutions/ott351791.tre; Input files updated by another job: reversed_subproblems/ott351791.tre
+    wildcards: ottid=ott351791
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 180 (Rule: subproblems_common_reverse_subproblems)
+124 of 241 steps (51%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott267985.tre
+    output: reversed_subproblem_solutions/ott267985.tre, reversed_subproblem_solutions/deg-dist-ott267985.txt, reversed_subproblem_solutions/deg-dist/runtime-ott267985.txt
+    jobid: 179
+    reason: Missing output files: reversed_subproblem_solutions/ott267985.tre; Input files updated by another job: reversed_subproblems/ott267985.tre
+    wildcards: ottid=ott267985
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:30 2026]
+Finished jobid: 190 (Rule: subproblems_common_reverse_subproblems)
+125 of 241 steps (52%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:30 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1039975.tre
+    output: reversed_subproblem_solutions/ott1039975.tre, reversed_subproblem_solutions/deg-dist-ott1039975.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1039975.txt
+    jobid: 189
+    reason: Missing output files: reversed_subproblem_solutions/ott1039975.tre; Input files updated by another job: reversed_subproblems/ott1039975.tre
+    wildcards: ottid=ott1039975
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:31 2026]
+Finished jobid: 111 (Rule: subproblems_solve_rev)
+126 of 241 steps (52%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:31 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott158193.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott158193.tre
+    jobid: 150
+    reason: Missing output files: reversed_subproblems/ott158193.tre
+    wildcards: ottid=ott158193
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:31 2026]
+Finished jobid: 222 (Rule: subproblems_common_reverse_subproblems)
+127 of 241 steps (53%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:31 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott221784.tre
+    output: reversed_subproblem_solutions/ott221784.tre, reversed_subproblem_solutions/deg-dist-ott221784.txt, reversed_subproblem_solutions/deg-dist/runtime-ott221784.txt
+    jobid: 221
+    reason: Missing output files: reversed_subproblem_solutions/ott221784.tre; Input files updated by another job: reversed_subproblems/ott221784.tre
+    wildcards: ottid=ott221784
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 241 (Rule: subproblems_solve_rev)
+128 of 241 steps (53%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott267980.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott267980.tre
+    jobid: 146
+    reason: Missing output files: reversed_subproblems/ott267980.tre
+    wildcards: ottid=ott267980
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 167 (Rule: subproblems_solve_rev)
+129 of 241 steps (54%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott171155.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott171155.tre
+    jobid: 186
+    reason: Missing output files: reversed_subproblems/ott171155.tre
+    wildcards: ottid=ott171155
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 133 (Rule: subproblems_solve_rev)
+130 of 241 steps (54%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott705008.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott705008.tre
+    jobid: 256
+    reason: Missing output files: reversed_subproblems/ott705008.tre
+    wildcards: ottid=ott705008
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 131 (Rule: subproblems_solve_rev)
+131 of 241 steps (54%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott401289.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott401289.tre
+    jobid: 110
+    reason: Missing output files: reversed_subproblems/ott401289.tre
+    wildcards: ottid=ott401289
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 207 (Rule: subproblems_solve_rev)
+132 of 241 steps (55%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott447954.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott447954.tre
+    jobid: 182
+    reason: Missing output files: reversed_subproblems/ott447954.tre
+    wildcards: ottid=ott447954
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 179 (Rule: subproblems_solve_rev)
+133 of 241 steps (55%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott346841.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott346841.tre
+    jobid: 200
+    reason: Missing output files: reversed_subproblems/ott346841.tre
+    wildcards: ottid=ott346841
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 189 (Rule: subproblems_solve_rev)
+134 of 241 steps (56%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott111029.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott111029.tre
+    jobid: 158
+    reason: Missing output files: reversed_subproblems/ott111029.tre
+    wildcards: ottid=ott111029
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:32 2026]
+Finished jobid: 150 (Rule: subproblems_common_reverse_subproblems)
+135 of 241 steps (56%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:32 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott158193.tre
+    output: reversed_subproblem_solutions/ott158193.tre, reversed_subproblem_solutions/deg-dist-ott158193.txt, reversed_subproblem_solutions/deg-dist/runtime-ott158193.txt
+    jobid: 149
+    reason: Missing output files: reversed_subproblem_solutions/ott158193.tre; Input files updated by another job: reversed_subproblems/ott158193.tre
+    wildcards: ottid=ott158193
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:33 2026]
+Finished jobid: 221 (Rule: subproblems_solve_rev)
+136 of 241 steps (56%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:33 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott867388.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott867388.tre
+    jobid: 252
+    reason: Missing output files: reversed_subproblems/ott867388.tre
+    wildcards: ottid=ott867388
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:33 2026]
+Finished jobid: 146 (Rule: subproblems_common_reverse_subproblems)
+137 of 241 steps (57%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:33 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott267980.tre
+    output: reversed_subproblem_solutions/ott267980.tre, reversed_subproblem_solutions/deg-dist-ott267980.txt, reversed_subproblem_solutions/deg-dist/runtime-ott267980.txt
+    jobid: 145
+    reason: Missing output files: reversed_subproblem_solutions/ott267980.tre; Input files updated by another job: reversed_subproblems/ott267980.tre
+    wildcards: ottid=ott267980
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 186 (Rule: subproblems_common_reverse_subproblems)
+138 of 241 steps (57%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott171155.tre
+    output: reversed_subproblem_solutions/ott171155.tre, reversed_subproblem_solutions/deg-dist-ott171155.txt, reversed_subproblem_solutions/deg-dist/runtime-ott171155.txt
+    jobid: 185
+    reason: Missing output files: reversed_subproblem_solutions/ott171155.tre; Input files updated by another job: reversed_subproblems/ott171155.tre
+    wildcards: ottid=ott171155
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 256 (Rule: subproblems_common_reverse_subproblems)
+139 of 241 steps (58%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott705008.tre
+    output: reversed_subproblem_solutions/ott705008.tre, reversed_subproblem_solutions/deg-dist-ott705008.txt, reversed_subproblem_solutions/deg-dist/runtime-ott705008.txt
+    jobid: 255
+    reason: Missing output files: reversed_subproblem_solutions/ott705008.tre; Input files updated by another job: reversed_subproblems/ott705008.tre
+    wildcards: ottid=ott705008
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 182 (Rule: subproblems_common_reverse_subproblems)
+140 of 241 steps (58%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott447954.tre
+    output: reversed_subproblem_solutions/ott447954.tre, reversed_subproblem_solutions/deg-dist-ott447954.txt, reversed_subproblem_solutions/deg-dist/runtime-ott447954.txt
+    jobid: 181
+    reason: Missing output files: reversed_subproblem_solutions/ott447954.tre; Input files updated by another job: reversed_subproblems/ott447954.tre
+    wildcards: ottid=ott447954
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 110 (Rule: subproblems_common_reverse_subproblems)
+141 of 241 steps (59%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott401289.tre
+    output: reversed_subproblem_solutions/ott401289.tre, reversed_subproblem_solutions/deg-dist-ott401289.txt, reversed_subproblem_solutions/deg-dist/runtime-ott401289.txt
+    jobid: 109
+    reason: Missing output files: reversed_subproblem_solutions/ott401289.tre; Input files updated by another job: reversed_subproblems/ott401289.tre
+    wildcards: ottid=ott401289
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 200 (Rule: subproblems_common_reverse_subproblems)
+142 of 241 steps (59%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott346841.tre
+    output: reversed_subproblem_solutions/ott346841.tre, reversed_subproblem_solutions/deg-dist-ott346841.txt, reversed_subproblem_solutions/deg-dist/runtime-ott346841.txt
+    jobid: 199
+    reason: Missing output files: reversed_subproblem_solutions/ott346841.tre; Input files updated by another job: reversed_subproblems/ott346841.tre
+    wildcards: ottid=ott346841
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 158 (Rule: subproblems_common_reverse_subproblems)
+143 of 241 steps (59%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott111029.tre
+    output: reversed_subproblem_solutions/ott111029.tre, reversed_subproblem_solutions/deg-dist-ott111029.txt, reversed_subproblem_solutions/deg-dist/runtime-ott111029.txt
+    jobid: 157
+    reason: Missing output files: reversed_subproblem_solutions/ott111029.tre; Input files updated by another job: reversed_subproblems/ott111029.tre
+    wildcards: ottid=ott111029
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:34 2026]
+Finished jobid: 149 (Rule: subproblems_solve_rev)
+144 of 241 steps (60%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:34 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott10326.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott10326.tre
+    jobid: 234
+    reason: Missing output files: reversed_subproblems/ott10326.tre
+    wildcards: ottid=ott10326
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:35 2026]
+Finished jobid: 252 (Rule: subproblems_common_reverse_subproblems)
+145 of 241 steps (60%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:35 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott867388.tre
+    output: reversed_subproblem_solutions/ott867388.tre, reversed_subproblem_solutions/deg-dist-ott867388.txt, reversed_subproblem_solutions/deg-dist/runtime-ott867388.txt
+    jobid: 251
+    reason: Missing output files: reversed_subproblem_solutions/ott867388.tre; Input files updated by another job: reversed_subproblems/ott867388.tre
+    wildcards: ottid=ott867388
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:35 2026]
+Finished jobid: 145 (Rule: subproblems_solve_rev)
+146 of 241 steps (61%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:35 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott353069.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott353069.tre
+    jobid: 224
+    reason: Missing output files: reversed_subproblems/ott353069.tre
+    wildcards: ottid=ott353069
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 255 (Rule: subproblems_solve_rev)
+147 of 241 steps (61%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott546388.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott546388.tre
+    jobid: 228
+    reason: Missing output files: reversed_subproblems/ott546388.tre
+    wildcards: ottid=ott546388
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 185 (Rule: subproblems_solve_rev)
+148 of 241 steps (61%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott759861.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott759861.tre
+    jobid: 198
+    reason: Missing output files: reversed_subproblems/ott759861.tre
+    wildcards: ottid=ott759861
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 181 (Rule: subproblems_solve_rev)
+149 of 241 steps (62%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott11533.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott11533.tre
+    jobid: 140
+    reason: Missing output files: reversed_subproblems/ott11533.tre
+    wildcards: ottid=ott11533
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 157 (Rule: subproblems_solve_rev)
+150 of 241 steps (62%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott289160.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott289160.tre
+    jobid: 108
+    reason: Missing output files: reversed_subproblems/ott289160.tre
+    wildcards: ottid=ott289160
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 199 (Rule: subproblems_solve_rev)
+151 of 241 steps (63%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott300977.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott300977.tre
+    jobid: 238
+    reason: Missing output files: reversed_subproblems/ott300977.tre
+    wildcards: ottid=ott300977
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 109 (Rule: subproblems_solve_rev)
+152 of 241 steps (63%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott407052.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott407052.tre
+    jobid: 184
+    reason: Missing output files: reversed_subproblems/ott407052.tre
+    wildcards: ottid=ott407052
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 234 (Rule: subproblems_common_reverse_subproblems)
+153 of 241 steps (63%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott10326.tre
+    output: reversed_subproblem_solutions/ott10326.tre, reversed_subproblem_solutions/deg-dist-ott10326.txt, reversed_subproblem_solutions/deg-dist/runtime-ott10326.txt
+    jobid: 233
+    reason: Missing output files: reversed_subproblem_solutions/ott10326.tre; Input files updated by another job: reversed_subproblems/ott10326.tre
+    wildcards: ottid=ott10326
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:36 2026]
+Finished jobid: 251 (Rule: subproblems_solve_rev)
+154 of 241 steps (64%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:36 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott5553994.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott5553994.tre
+    jobid: 216
+    reason: Missing output files: reversed_subproblems/ott5553994.tre
+    wildcards: ottid=ott5553994
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:37 2026]
+Finished jobid: 224 (Rule: subproblems_common_reverse_subproblems)
+155 of 241 steps (64%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:37 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott353069.tre
+    output: reversed_subproblem_solutions/ott353069.tre, reversed_subproblem_solutions/deg-dist-ott353069.txt, reversed_subproblem_solutions/deg-dist/runtime-ott353069.txt
+    jobid: 223
+    reason: Missing output files: reversed_subproblem_solutions/ott353069.tre; Input files updated by another job: reversed_subproblems/ott353069.tre
+    wildcards: ottid=ott353069
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 228 (Rule: subproblems_common_reverse_subproblems)
+156 of 241 steps (65%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott546388.tre
+    output: reversed_subproblem_solutions/ott546388.tre, reversed_subproblem_solutions/deg-dist-ott546388.txt, reversed_subproblem_solutions/deg-dist/runtime-ott546388.txt
+    jobid: 227
+    reason: Missing output files: reversed_subproblem_solutions/ott546388.tre; Input files updated by another job: reversed_subproblems/ott546388.tre
+    wildcards: ottid=ott546388
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 140 (Rule: subproblems_common_reverse_subproblems)
+157 of 241 steps (65%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott11533.tre
+    output: reversed_subproblem_solutions/ott11533.tre, reversed_subproblem_solutions/deg-dist-ott11533.txt, reversed_subproblem_solutions/deg-dist/runtime-ott11533.txt
+    jobid: 139
+    reason: Missing output files: reversed_subproblem_solutions/ott11533.tre; Input files updated by another job: reversed_subproblems/ott11533.tre
+    wildcards: ottid=ott11533
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 198 (Rule: subproblems_common_reverse_subproblems)
+158 of 241 steps (66%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott759861.tre
+    output: reversed_subproblem_solutions/ott759861.tre, reversed_subproblem_solutions/deg-dist-ott759861.txt, reversed_subproblem_solutions/deg-dist/runtime-ott759861.txt
+    jobid: 197
+    reason: Missing output files: reversed_subproblem_solutions/ott759861.tre; Input files updated by another job: reversed_subproblems/ott759861.tre
+    wildcards: ottid=ott759861
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 108 (Rule: subproblems_common_reverse_subproblems)
+159 of 241 steps (66%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott289160.tre
+    output: reversed_subproblem_solutions/ott289160.tre, reversed_subproblem_solutions/deg-dist-ott289160.txt, reversed_subproblem_solutions/deg-dist/runtime-ott289160.txt
+    jobid: 107
+    reason: Missing output files: reversed_subproblem_solutions/ott289160.tre; Input files updated by another job: reversed_subproblems/ott289160.tre
+    wildcards: ottid=ott289160
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 238 (Rule: subproblems_common_reverse_subproblems)
+160 of 241 steps (66%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott300977.tre
+    output: reversed_subproblem_solutions/ott300977.tre, reversed_subproblem_solutions/deg-dist-ott300977.txt, reversed_subproblem_solutions/deg-dist/runtime-ott300977.txt
+    jobid: 237
+    reason: Missing output files: reversed_subproblem_solutions/ott300977.tre; Input files updated by another job: reversed_subproblems/ott300977.tre
+    wildcards: ottid=ott300977
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 184 (Rule: subproblems_common_reverse_subproblems)
+161 of 241 steps (67%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott407052.tre
+    output: reversed_subproblem_solutions/ott407052.tre, reversed_subproblem_solutions/deg-dist-ott407052.txt, reversed_subproblem_solutions/deg-dist/runtime-ott407052.txt
+    jobid: 183
+    reason: Missing output files: reversed_subproblem_solutions/ott407052.tre; Input files updated by another job: reversed_subproblems/ott407052.tre
+    wildcards: ottid=ott407052
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 233 (Rule: subproblems_solve_rev)
+162 of 241 steps (67%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott546389.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott546389.tre
+    jobid: 138
+    reason: Missing output files: reversed_subproblems/ott546389.tre
+    wildcards: ottid=ott546389
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 216 (Rule: subproblems_common_reverse_subproblems)
+163 of 241 steps (68%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott5553994.tre
+    output: reversed_subproblem_solutions/ott5553994.tre, reversed_subproblem_solutions/deg-dist-ott5553994.txt, reversed_subproblem_solutions/deg-dist/runtime-ott5553994.txt
+    jobid: 215
+    reason: Missing output files: reversed_subproblem_solutions/ott5553994.tre; Input files updated by another job: reversed_subproblems/ott5553994.tre
+    wildcards: ottid=ott5553994
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:38 2026]
+Finished jobid: 223 (Rule: subproblems_solve_rev)
+164 of 241 steps (68%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:38 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott816685.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott816685.tre
+    jobid: 202
+    reason: Missing output files: reversed_subproblems/ott816685.tre
+    wildcards: ottid=ott816685
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:39 2026]
+Finished jobid: 227 (Rule: subproblems_solve_rev)
+165 of 241 steps (68%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:39 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott744584.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott744584.tre
+    jobid: 174
+    reason: Missing output files: reversed_subproblems/ott744584.tre
+    wildcards: ottid=ott744584
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 139 (Rule: subproblems_solve_rev)
+166 of 241 steps (69%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1041148.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1041148.tre
+    jobid: 250
+    reason: Missing output files: reversed_subproblems/ott1041148.tre
+    wildcards: ottid=ott1041148
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 107 (Rule: subproblems_solve_rev)
+167 of 241 steps (69%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott269229.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott269229.tre
+    jobid: 128
+    reason: Missing output files: reversed_subproblems/ott269229.tre
+    wildcards: ottid=ott269229
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 237 (Rule: subproblems_solve_rev)
+168 of 241 steps (70%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott846882.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott846882.tre
+    jobid: 152
+    reason: Missing output files: reversed_subproblems/ott846882.tre
+    wildcards: ottid=ott846882
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 183 (Rule: subproblems_solve_rev)
+169 of 241 steps (70%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott190922.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott190922.tre
+    jobid: 188
+    reason: Missing output files: reversed_subproblems/ott190922.tre
+    wildcards: ottid=ott190922
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 197 (Rule: subproblems_solve_rev)
+170 of 241 steps (71%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott269234.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott269234.tre
+    jobid: 262
+    reason: Missing output files: reversed_subproblems/ott269234.tre
+    wildcards: ottid=ott269234
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 138 (Rule: subproblems_common_reverse_subproblems)
+171 of 241 steps (71%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott546389.tre
+    output: reversed_subproblem_solutions/ott546389.tre, reversed_subproblem_solutions/deg-dist-ott546389.txt, reversed_subproblem_solutions/deg-dist/runtime-ott546389.txt
+    jobid: 137
+    reason: Missing output files: reversed_subproblem_solutions/ott546389.tre; Input files updated by another job: reversed_subproblems/ott546389.tre
+    wildcards: ottid=ott546389
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 215 (Rule: subproblems_solve_rev)
+172 of 241 steps (71%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott6788.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott6788.tre
+    jobid: 105
+    reason: Missing output files: reversed_subproblems/ott6788.tre
+    wildcards: ottid=ott6788
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:40 2026]
+Finished jobid: 202 (Rule: subproblems_common_reverse_subproblems)
+173 of 241 steps (72%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:40 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott816685.tre
+    output: reversed_subproblem_solutions/ott816685.tre, reversed_subproblem_solutions/deg-dist-ott816685.txt, reversed_subproblem_solutions/deg-dist/runtime-ott816685.txt
+    jobid: 201
+    reason: Missing output files: reversed_subproblem_solutions/ott816685.tre; Input files updated by another job: reversed_subproblems/ott816685.tre
+    wildcards: ottid=ott816685
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:41 2026]
+Finished jobid: 174 (Rule: subproblems_common_reverse_subproblems)
+174 of 241 steps (72%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:41 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott744584.tre
+    output: reversed_subproblem_solutions/ott744584.tre, reversed_subproblem_solutions/deg-dist-ott744584.txt, reversed_subproblem_solutions/deg-dist/runtime-ott744584.txt
+    jobid: 173
+    reason: Missing output files: reversed_subproblem_solutions/ott744584.tre; Input files updated by another job: reversed_subproblems/ott744584.tre
+    wildcards: ottid=ott744584
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 250 (Rule: subproblems_common_reverse_subproblems)
+175 of 241 steps (73%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1041148.tre
+    output: reversed_subproblem_solutions/ott1041148.tre, reversed_subproblem_solutions/deg-dist-ott1041148.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1041148.txt
+    jobid: 249
+    reason: Missing output files: reversed_subproblem_solutions/ott1041148.tre; Input files updated by another job: reversed_subproblems/ott1041148.tre
+    wildcards: ottid=ott1041148
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 128 (Rule: subproblems_common_reverse_subproblems)
+176 of 241 steps (73%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott269229.tre
+    output: reversed_subproblem_solutions/ott269229.tre, reversed_subproblem_solutions/deg-dist-ott269229.txt, reversed_subproblem_solutions/deg-dist/runtime-ott269229.txt
+    jobid: 127
+    reason: Missing output files: reversed_subproblem_solutions/ott269229.tre; Input files updated by another job: reversed_subproblems/ott269229.tre
+    wildcards: ottid=ott269229
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 188 (Rule: subproblems_common_reverse_subproblems)
+177 of 241 steps (73%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott190922.tre
+    output: reversed_subproblem_solutions/ott190922.tre, reversed_subproblem_solutions/deg-dist-ott190922.txt, reversed_subproblem_solutions/deg-dist/runtime-ott190922.txt
+    jobid: 187
+    reason: Missing output files: reversed_subproblem_solutions/ott190922.tre; Input files updated by another job: reversed_subproblems/ott190922.tre
+    wildcards: ottid=ott190922
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 262 (Rule: subproblems_common_reverse_subproblems)
+178 of 241 steps (74%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott269234.tre
+    output: reversed_subproblem_solutions/ott269234.tre, reversed_subproblem_solutions/deg-dist-ott269234.txt, reversed_subproblem_solutions/deg-dist/runtime-ott269234.txt
+    jobid: 261
+    reason: Missing output files: reversed_subproblem_solutions/ott269234.tre; Input files updated by another job: reversed_subproblems/ott269234.tre
+    wildcards: ottid=ott269234
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 152 (Rule: subproblems_common_reverse_subproblems)
+179 of 241 steps (74%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott846882.tre
+    output: reversed_subproblem_solutions/ott846882.tre, reversed_subproblem_solutions/deg-dist-ott846882.txt, reversed_subproblem_solutions/deg-dist/runtime-ott846882.txt
+    jobid: 151
+    reason: Missing output files: reversed_subproblem_solutions/ott846882.tre; Input files updated by another job: reversed_subproblems/ott846882.tre
+    wildcards: ottid=ott846882
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 137 (Rule: subproblems_solve_rev)
+180 of 241 steps (75%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott690445.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott690445.tre
+    jobid: 192
+    reason: Missing output files: reversed_subproblems/ott690445.tre
+    wildcards: ottid=ott690445
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 105 (Rule: subproblems_common_reverse_subproblems)
+181 of 241 steps (75%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott6788.tre
+    output: reversed_subproblem_solutions/ott6788.tre, reversed_subproblem_solutions/deg-dist-ott6788.txt, reversed_subproblem_solutions/deg-dist/runtime-ott6788.txt
+    jobid: 104
+    reason: Missing output files: reversed_subproblem_solutions/ott6788.tre; Input files updated by another job: reversed_subproblems/ott6788.tre
+    wildcards: ottid=ott6788
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:42 2026]
+Finished jobid: 201 (Rule: subproblems_solve_rev)
+182 of 241 steps (76%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:42 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott238415.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott238415.tre
+    jobid: 210
+    reason: Missing output files: reversed_subproblems/ott238415.tre
+    wildcards: ottid=ott238415
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:43 2026]
+Finished jobid: 173 (Rule: subproblems_solve_rev)
+183 of 241 steps (76%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:43 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott533619.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott533619.tre
+    jobid: 176
+    reason: Missing output files: reversed_subproblems/ott533619.tre
+    wildcards: ottid=ott533619
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:43 2026]
+Finished jobid: 249 (Rule: subproblems_solve_rev)
+184 of 241 steps (76%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:43 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott268705.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott268705.tre
+    jobid: 130
+    reason: Missing output files: reversed_subproblems/ott268705.tre
+    wildcards: ottid=ott268705
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 127 (Rule: subproblems_solve_rev)
+185 of 241 steps (77%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott846883.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott846883.tre
+    jobid: 120
+    reason: Missing output files: reversed_subproblems/ott846883.tre
+    wildcards: ottid=ott846883
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 187 (Rule: subproblems_solve_rev)
+186 of 241 steps (77%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott566103.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott566103.tre
+    jobid: 148
+    reason: Missing output files: reversed_subproblems/ott566103.tre
+    wildcards: ottid=ott566103
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 151 (Rule: subproblems_solve_rev)
+187 of 241 steps (78%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott505793.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott505793.tre
+    jobid: 232
+    reason: Missing output files: reversed_subproblems/ott505793.tre
+    wildcards: ottid=ott505793
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 192 (Rule: subproblems_common_reverse_subproblems)
+188 of 241 steps (78%) done
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 261 (Rule: subproblems_solve_rev)
+189 of 241 steps (78%) done
+Select jobs to execute...
+Execute 2 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott113463.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott113463.tre
+    jobid: 142
+    reason: Missing output files: reversed_subproblems/ott113463.tre
+    wildcards: ottid=ott113463
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott690445.tre
+    output: reversed_subproblem_solutions/ott690445.tre, reversed_subproblem_solutions/deg-dist-ott690445.txt, reversed_subproblem_solutions/deg-dist/runtime-ott690445.txt
+    jobid: 191
+    reason: Missing output files: reversed_subproblem_solutions/ott690445.tre; Input files updated by another job: reversed_subproblems/ott690445.tre
+    wildcards: ottid=ott690445
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 104 (Rule: subproblems_solve_rev)
+190 of 241 steps (79%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott635024.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott635024.tre
+    jobid: 220
+    reason: Missing output files: reversed_subproblems/ott635024.tre
+    wildcards: ottid=ott635024
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 210 (Rule: subproblems_common_reverse_subproblems)
+191 of 241 steps (79%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott238415.tre
+    output: reversed_subproblem_solutions/ott238415.tre, reversed_subproblem_solutions/deg-dist-ott238415.txt, reversed_subproblem_solutions/deg-dist/runtime-ott238415.txt
+    jobid: 209
+    reason: Missing output files: reversed_subproblem_solutions/ott238415.tre; Input files updated by another job: reversed_subproblems/ott238415.tre
+    wildcards: ottid=ott238415
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:44 2026]
+Finished jobid: 176 (Rule: subproblems_common_reverse_subproblems)
+192 of 241 steps (80%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:44 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott533619.tre
+    output: reversed_subproblem_solutions/ott533619.tre, reversed_subproblem_solutions/deg-dist-ott533619.txt, reversed_subproblem_solutions/deg-dist/runtime-ott533619.txt
+    jobid: 175
+    reason: Missing output files: reversed_subproblem_solutions/ott533619.tre; Input files updated by another job: reversed_subproblems/ott533619.tre
+    wildcards: ottid=ott533619
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:45 2026]
+Finished jobid: 130 (Rule: subproblems_common_reverse_subproblems)
+193 of 241 steps (80%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:45 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott268705.tre
+    output: reversed_subproblem_solutions/ott268705.tre, reversed_subproblem_solutions/deg-dist-ott268705.txt, reversed_subproblem_solutions/deg-dist/runtime-ott268705.txt
+    jobid: 129
+    reason: Missing output files: reversed_subproblem_solutions/ott268705.tre; Input files updated by another job: reversed_subproblems/ott268705.tre
+    wildcards: ottid=ott268705
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 120 (Rule: subproblems_common_reverse_subproblems)
+194 of 241 steps (80%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott846883.tre
+    output: reversed_subproblem_solutions/ott846883.tre, reversed_subproblem_solutions/deg-dist-ott846883.txt, reversed_subproblem_solutions/deg-dist/runtime-ott846883.txt
+    jobid: 119
+    reason: Missing output files: reversed_subproblem_solutions/ott846883.tre; Input files updated by another job: reversed_subproblems/ott846883.tre
+    wildcards: ottid=ott846883
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 148 (Rule: subproblems_common_reverse_subproblems)
+195 of 241 steps (81%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott566103.tre
+    output: reversed_subproblem_solutions/ott566103.tre, reversed_subproblem_solutions/deg-dist-ott566103.txt, reversed_subproblem_solutions/deg-dist/runtime-ott566103.txt
+    jobid: 147
+    reason: Missing output files: reversed_subproblem_solutions/ott566103.tre; Input files updated by another job: reversed_subproblems/ott566103.tre
+    wildcards: ottid=ott566103
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 191 (Rule: subproblems_solve_rev)
+196 of 241 steps (81%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott824869.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott824869.tre
+    jobid: 230
+    reason: Missing output files: reversed_subproblems/ott824869.tre
+    wildcards: ottid=ott824869
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 232 (Rule: subproblems_common_reverse_subproblems)
+197 of 241 steps (82%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott505793.tre
+    output: reversed_subproblem_solutions/ott505793.tre, reversed_subproblem_solutions/deg-dist-ott505793.txt, reversed_subproblem_solutions/deg-dist/runtime-ott505793.txt
+    jobid: 231
+    reason: Missing output files: reversed_subproblem_solutions/ott505793.tre; Input files updated by another job: reversed_subproblems/ott505793.tre
+    wildcards: ottid=ott505793
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 220 (Rule: subproblems_common_reverse_subproblems)
+198 of 241 steps (82%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott635024.tre
+    output: reversed_subproblem_solutions/ott635024.tre, reversed_subproblem_solutions/deg-dist-ott635024.txt, reversed_subproblem_solutions/deg-dist/runtime-ott635024.txt
+    jobid: 219
+    reason: Missing output files: reversed_subproblem_solutions/ott635024.tre; Input files updated by another job: reversed_subproblems/ott635024.tre
+    wildcards: ottid=ott635024
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 142 (Rule: subproblems_common_reverse_subproblems)
+199 of 241 steps (83%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott113463.tre
+    output: reversed_subproblem_solutions/ott113463.tre, reversed_subproblem_solutions/deg-dist-ott113463.txt, reversed_subproblem_solutions/deg-dist/runtime-ott113463.txt
+    jobid: 141
+    reason: Missing output files: reversed_subproblem_solutions/ott113463.tre; Input files updated by another job: reversed_subproblems/ott113463.tre
+    wildcards: ottid=ott113463
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 209 (Rule: subproblems_solve_rev)
+200 of 241 steps (83%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott267987.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott267987.tre
+    jobid: 122
+    reason: Missing output files: reversed_subproblems/ott267987.tre
+    wildcards: ottid=ott267987
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:46 2026]
+Finished jobid: 175 (Rule: subproblems_solve_rev)
+201 of 241 steps (83%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:46 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott687498.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott687498.tre
+    jobid: 248
+    reason: Missing output files: reversed_subproblems/ott687498.tre
+    wildcards: ottid=ott687498
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:47 2026]
+Finished jobid: 129 (Rule: subproblems_solve_rev)
+202 of 241 steps (84%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:47 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott5827928.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott5827928.tre
+    jobid: 116
+    reason: Missing output files: reversed_subproblems/ott5827928.tre
+    wildcards: ottid=ott5827928
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:47 2026]
+Finished jobid: 147 (Rule: subproblems_solve_rev)
+203 of 241 steps (84%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:47 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott687492.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott687492.tre
+    jobid: 260
+    reason: Missing output files: reversed_subproblems/ott687492.tre
+    wildcards: ottid=ott687492
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:47 2026]
+Finished jobid: 119 (Rule: subproblems_solve_rev)
+204 of 241 steps (85%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:47 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott673514.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott673514.tre
+    jobid: 136
+    reason: Missing output files: reversed_subproblems/ott673514.tre
+    wildcards: ottid=ott673514
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 230 (Rule: subproblems_common_reverse_subproblems)
+205 of 241 steps (85%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott824869.tre
+    output: reversed_subproblem_solutions/ott824869.tre, reversed_subproblem_solutions/deg-dist-ott824869.txt, reversed_subproblem_solutions/deg-dist/runtime-ott824869.txt
+    jobid: 229
+    reason: Missing output files: reversed_subproblem_solutions/ott824869.tre; Input files updated by another job: reversed_subproblems/ott824869.tre
+    wildcards: ottid=ott824869
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 231 (Rule: subproblems_solve_rev)
+206 of 241 steps (85%) done
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 141 (Rule: subproblems_solve_rev)
+207 of 241 steps (86%) done
+Execute 2 jobs...
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott663915.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott663915.tre
+    jobid: 114
+    reason: Missing output files: reversed_subproblems/ott663915.tre
+    wildcards: ottid=ott663915
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott842479.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott842479.tre
+    jobid: 258
+    reason: Missing output files: reversed_subproblems/ott842479.tre
+    wildcards: ottid=ott842479
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 122 (Rule: subproblems_common_reverse_subproblems)
+208 of 241 steps (86%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott267987.tre
+    output: reversed_subproblem_solutions/ott267987.tre, reversed_subproblem_solutions/deg-dist-ott267987.txt, reversed_subproblem_solutions/deg-dist/runtime-ott267987.txt
+    jobid: 121
+    reason: Missing output files: reversed_subproblem_solutions/ott267987.tre; Input files updated by another job: reversed_subproblems/ott267987.tre
+    wildcards: ottid=ott267987
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 219 (Rule: subproblems_solve_rev)
+209 of 241 steps (87%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott113374.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott113374.tre
+    jobid: 166
+    reason: Missing output files: reversed_subproblems/ott113374.tre
+    wildcards: ottid=ott113374
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 248 (Rule: subproblems_common_reverse_subproblems)
+210 of 241 steps (87%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott687498.tre
+    output: reversed_subproblem_solutions/ott687498.tre, reversed_subproblem_solutions/deg-dist-ott687498.txt, reversed_subproblem_solutions/deg-dist/runtime-ott687498.txt
+    jobid: 247
+    reason: Missing output files: reversed_subproblem_solutions/ott687498.tre; Input files updated by another job: reversed_subproblems/ott687498.tre
+    wildcards: ottid=ott687498
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:48 2026]
+Finished jobid: 116 (Rule: subproblems_common_reverse_subproblems)
+211 of 241 steps (88%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:48 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott5827928.tre
+    output: reversed_subproblem_solutions/ott5827928.tre, reversed_subproblem_solutions/deg-dist-ott5827928.txt, reversed_subproblem_solutions/deg-dist/runtime-ott5827928.txt
+    jobid: 115
+    reason: Missing output files: reversed_subproblem_solutions/ott5827928.tre; Input files updated by another job: reversed_subproblems/ott5827928.tre
+    wildcards: ottid=ott5827928
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:49 2026]
+Finished jobid: 260 (Rule: subproblems_common_reverse_subproblems)
+212 of 241 steps (88%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:49 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott687492.tre
+    output: reversed_subproblem_solutions/ott687492.tre, reversed_subproblem_solutions/deg-dist-ott687492.txt, reversed_subproblem_solutions/deg-dist/runtime-ott687492.txt
+    jobid: 259
+    reason: Missing output files: reversed_subproblem_solutions/ott687492.tre; Input files updated by another job: reversed_subproblems/ott687492.tre
+    wildcards: ottid=ott687492
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:49 2026]
+Finished jobid: 136 (Rule: subproblems_common_reverse_subproblems)
+213 of 241 steps (88%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:49 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott673514.tre
+    output: reversed_subproblem_solutions/ott673514.tre, reversed_subproblem_solutions/deg-dist-ott673514.txt, reversed_subproblem_solutions/deg-dist/runtime-ott673514.txt
+    jobid: 135
+    reason: Missing output files: reversed_subproblem_solutions/ott673514.tre; Input files updated by another job: reversed_subproblems/ott673514.tre
+    wildcards: ottid=ott673514
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 121 (Rule: subproblems_solve_rev)
+214 of 241 steps (89%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott89718.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott89718.tre
+    jobid: 212
+    reason: Missing output files: reversed_subproblems/ott89718.tre
+    wildcards: ottid=ott89718
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 229 (Rule: subproblems_solve_rev)
+215 of 241 steps (89%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1011481.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1011481.tre
+    jobid: 218
+    reason: Missing output files: reversed_subproblems/ott1011481.tre
+    wildcards: ottid=ott1011481
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 258 (Rule: subproblems_common_reverse_subproblems)
+216 of 241 steps (90%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott842479.tre
+    output: reversed_subproblem_solutions/ott842479.tre, reversed_subproblem_solutions/deg-dist-ott842479.txt, reversed_subproblem_solutions/deg-dist/runtime-ott842479.txt
+    jobid: 257
+    reason: Missing output files: reversed_subproblem_solutions/ott842479.tre; Input files updated by another job: reversed_subproblems/ott842479.tre
+    wildcards: ottid=ott842479
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 114 (Rule: subproblems_common_reverse_subproblems)
+217 of 241 steps (90%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott663915.tre
+    output: reversed_subproblem_solutions/ott663915.tre, reversed_subproblem_solutions/deg-dist-ott663915.txt, reversed_subproblem_solutions/deg-dist/runtime-ott663915.txt
+    jobid: 113
+    reason: Missing output files: reversed_subproblem_solutions/ott663915.tre; Input files updated by another job: reversed_subproblems/ott663915.tre
+    wildcards: ottid=ott663915
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 166 (Rule: subproblems_common_reverse_subproblems)
+218 of 241 steps (90%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott113374.tre
+    output: reversed_subproblem_solutions/ott113374.tre, reversed_subproblem_solutions/deg-dist-ott113374.txt, reversed_subproblem_solutions/deg-dist/runtime-ott113374.txt
+    jobid: 165
+    reason: Missing output files: reversed_subproblem_solutions/ott113374.tre; Input files updated by another job: reversed_subproblems/ott113374.tre
+    wildcards: ottid=ott113374
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 247 (Rule: subproblems_solve_rev)
+219 of 241 steps (91%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott164525.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott164525.tre
+    jobid: 240
+    reason: Missing output files: reversed_subproblems/ott164525.tre
+    wildcards: ottid=ott164525
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:50 2026]
+Finished jobid: 115 (Rule: subproblems_solve_rev)
+220 of 241 steps (91%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:50 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott1066081.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott1066081.tre
+    jobid: 162
+    reason: Missing output files: reversed_subproblems/ott1066081.tre
+    wildcards: ottid=ott1066081
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:51 2026]
+Finished jobid: 259 (Rule: subproblems_solve_rev)
+221 of 241 steps (92%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:51 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott7067906.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott7067906.tre
+    jobid: 156
+    reason: Missing output files: reversed_subproblems/ott7067906.tre
+    wildcards: ottid=ott7067906
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:51 2026]
+Finished jobid: 135 (Rule: subproblems_solve_rev)
+222 of 241 steps (92%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:51 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott859140.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott859140.tre
+    jobid: 172
+    reason: Missing output files: reversed_subproblems/ott859140.tre
+    wildcards: ottid=ott859140
+    resources: tmpdir=/tmp
+Select jobs to execute...
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 165 (Rule: subproblems_solve_rev)
+223 of 241 steps (93%) done
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_common_reverse_subproblems:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, subproblems/ott76926.tre, reversed_subproblems/flag.txt
+    output: reversed_subproblems/ott76926.tre
+    jobid: 244
+    reason: Missing output files: reversed_subproblems/ott76926.tre
+    wildcards: ottid=ott76926
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 218 (Rule: subproblems_common_reverse_subproblems)
+224 of 241 steps (93%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1011481.tre
+    output: reversed_subproblem_solutions/ott1011481.tre, reversed_subproblem_solutions/deg-dist-ott1011481.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1011481.txt
+    jobid: 217
+    reason: Missing output files: reversed_subproblem_solutions/ott1011481.tre; Input files updated by another job: reversed_subproblems/ott1011481.tre
+    wildcards: ottid=ott1011481
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 212 (Rule: subproblems_common_reverse_subproblems)
+225 of 241 steps (93%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott89718.tre
+    output: reversed_subproblem_solutions/ott89718.tre, reversed_subproblem_solutions/deg-dist-ott89718.txt, reversed_subproblem_solutions/deg-dist/runtime-ott89718.txt
+    jobid: 211
+    reason: Missing output files: reversed_subproblem_solutions/ott89718.tre; Input files updated by another job: reversed_subproblems/ott89718.tre
+    wildcards: ottid=ott89718
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 257 (Rule: subproblems_solve_rev)
+226 of 241 steps (94%) done
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 240 (Rule: subproblems_common_reverse_subproblems)
+227 of 241 steps (94%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott164525.tre
+    output: reversed_subproblem_solutions/ott164525.tre, reversed_subproblem_solutions/deg-dist-ott164525.txt, reversed_subproblem_solutions/deg-dist/runtime-ott164525.txt
+    jobid: 239
+    reason: Missing output files: reversed_subproblem_solutions/ott164525.tre; Input files updated by another job: reversed_subproblems/ott164525.tre
+    wildcards: ottid=ott164525
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 113 (Rule: subproblems_solve_rev)
+228 of 241 steps (95%) done
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 162 (Rule: subproblems_common_reverse_subproblems)
+229 of 241 steps (95%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott1066081.tre
+    output: reversed_subproblem_solutions/ott1066081.tre, reversed_subproblem_solutions/deg-dist-ott1066081.txt, reversed_subproblem_solutions/deg-dist/runtime-ott1066081.txt
+    jobid: 161
+    reason: Missing output files: reversed_subproblem_solutions/ott1066081.tre; Input files updated by another job: reversed_subproblems/ott1066081.tre
+    wildcards: ottid=ott1066081
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 156 (Rule: subproblems_common_reverse_subproblems)
+230 of 241 steps (95%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott7067906.tre
+    output: reversed_subproblem_solutions/ott7067906.tre, reversed_subproblem_solutions/deg-dist-ott7067906.txt, reversed_subproblem_solutions/deg-dist/runtime-ott7067906.txt
+    jobid: 155
+    reason: Missing output files: reversed_subproblem_solutions/ott7067906.tre; Input files updated by another job: reversed_subproblems/ott7067906.tre
+    wildcards: ottid=ott7067906
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:52 2026]
+Finished jobid: 172 (Rule: subproblems_common_reverse_subproblems)
+231 of 241 steps (96%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:52 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott859140.tre
+    output: reversed_subproblem_solutions/ott859140.tre, reversed_subproblem_solutions/deg-dist-ott859140.txt, reversed_subproblem_solutions/deg-dist/runtime-ott859140.txt
+    jobid: 171
+    reason: Missing output files: reversed_subproblem_solutions/ott859140.tre; Input files updated by another job: reversed_subproblems/ott859140.tre
+    wildcards: ottid=ott859140
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:53 2026]
+Finished jobid: 244 (Rule: subproblems_common_reverse_subproblems)
+232 of 241 steps (96%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:53 2026]
+localrule subproblems_solve_rev:
+    input: config, otc-config, subproblems/dumped_subproblem_ids.txt, exemplified_phylo/incertae_sedis.txt, reversed_subproblems/ott76926.tre
+    output: reversed_subproblem_solutions/ott76926.tre, reversed_subproblem_solutions/deg-dist-ott76926.txt, reversed_subproblem_solutions/deg-dist/runtime-ott76926.txt
+    jobid: 243
+    reason: Missing output files: reversed_subproblem_solutions/ott76926.tre; Input files updated by another job: reversed_subproblems/ott76926.tre
+    wildcards: ottid=ott76926
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:53 2026]
+Finished jobid: 217 (Rule: subproblems_solve_rev)
+233 of 241 steps (97%) done
+[Wed Dec  9 14:06:53 2026]
+Finished jobid: 239 (Rule: subproblems_solve_rev)
+234 of 241 steps (97%) done
+[Wed Dec  9 14:06:53 2026]
+Finished jobid: 211 (Rule: subproblems_solve_rev)
+235 of 241 steps (98%) done
+[Wed Dec  9 14:06:54 2026]
+Finished jobid: 161 (Rule: subproblems_solve_rev)
+236 of 241 steps (98%) done
+[Wed Dec  9 14:06:54 2026]
+Finished jobid: 155 (Rule: subproblems_solve_rev)
+237 of 241 steps (98%) done
+[Wed Dec  9 14:06:54 2026]
+Finished jobid: 171 (Rule: subproblems_solve_rev)
+238 of 241 steps (99%) done
+[Wed Dec  9 14:06:55 2026]
+Finished jobid: 243 (Rule: subproblems_solve_rev)
+239 of 241 steps (99%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:55 2026]
+localrule subproblems_common_rev_solved_ids:
+    input: reversed_subproblem_solutions/ott6788.tre, reversed_subproblem_solutions/ott289160.tre, reversed_subproblem_solutions/ott401289.tre, reversed_subproblem_solutions/ott813048.tre, reversed_subproblem_solutions/ott663915.tre, reversed_subproblem_solutions/ott5827928.tre, reversed_subproblem_solutions/ott1039976.tre, reversed_subproblem_solutions/ott846883.tre, reversed_subproblem_solutions/ott267987.tre, reversed_subproblem_solutions/ott867413.tre, reversed_subproblem_solutions/ott927278.tre, reversed_subproblem_solutions/ott269229.tre, reversed_subproblem_solutions/ott268705.tre, reversed_subproblem_solutions/ott353068.tre, reversed_subproblem_solutions/ott190914.tre, reversed_subproblem_solutions/ott673514.tre, reversed_subproblem_solutions/ott546389.tre, reversed_subproblem_solutions/ott11533.tre, reversed_subproblem_solutions/ott113463.tre, reversed_subproblem_solutions/ott1018272.tre, reversed_subproblem_solutions/ott267980.tre, reversed_subproblem_solutions/ott566103.tre, reversed_subproblem_solutions/ott158193.tre, reversed_subproblem_solutions/ott846882.tre, reversed_subproblem_solutions/ott611442.tre, reversed_subproblem_solutions/ott7067906.tre, reversed_subproblem_solutions/ott111029.tre, reversed_subproblem_solutions/ott966433.tre, reversed_subproblem_solutions/ott1066081.tre, reversed_subproblem_solutions/ott687488.tre, reversed_subproblem_solutions/ott113374.tre, reversed_subproblem_solutions/ott558425.tre, reversed_subproblem_solutions/ott951264.tre, reversed_subproblem_solutions/ott859140.tre, reversed_subproblem_solutions/ott744584.tre, reversed_subproblem_solutions/ott533619.tre, reversed_subproblem_solutions/ott846399.tre, reversed_subproblem_solutions/ott267985.tre, reversed_subproblem_solutions/ott447954.tre, reversed_subproblem_solutions/ott407052.tre, reversed_subproblem_solutions/ott171155.tre, reversed_subproblem_solutions/ott190922.tre, reversed_subproblem_solutions/ott1039975.tre, reversed_subproblem_solutions/ott690445.tre, reversed_subproblem_solutions/ott635025.tre, reversed_subproblem_solutions/ott493735.tre, reversed_subproblem_solutions/ott759861.tre, reversed_subproblem_solutions/ott346841.tre, reversed_subproblem_solutions/ott816685.tre, reversed_subproblem_solutions/ott351784.tre, reversed_subproblem_solutions/ott190919.tre, reversed_subproblem_solutions/ott351791.tre, reversed_subproblem_solutions/ott238415.tre, reversed_subproblem_solutions/ott89718.tre, reversed_subproblem_solutions/ott316928.tre, reversed_subproblem_solutions/ott5553994.tre, reversed_subproblem_solutions/ott1011481.tre, reversed_subproblem_solutions/ott635024.tre, reversed_subproblem_solutions/ott221784.tre, reversed_subproblem_solutions/ott353069.tre, reversed_subproblem_solutions/ott76936.tre, reversed_subproblem_solutions/ott546388.tre, reversed_subproblem_solutions/ott824869.tre, reversed_subproblem_solutions/ott505793.tre, reversed_subproblem_solutions/ott10326.tre, reversed_subproblem_solutions/ott1039979.tre, reversed_subproblem_solutions/ott300977.tre, reversed_subproblem_solutions/ott164525.tre, reversed_subproblem_solutions/ott1018309.tre, reversed_subproblem_solutions/ott76926.tre, reversed_subproblem_solutions/ott876512.tre, reversed_subproblem_solutions/ott687498.tre, reversed_subproblem_solutions/ott1041148.tre, reversed_subproblem_solutions/ott867388.tre, reversed_subproblem_solutions/ott574724.tre, reversed_subproblem_solutions/ott705008.tre, reversed_subproblem_solutions/ott842479.tre, reversed_subproblem_solutions/ott687492.tre, reversed_subproblem_solutions/ott269234.tre
+    output: reversed_subproblem_solutions/solution-ids.txt
+    jobid: 21
+    reason: Missing output files: reversed_subproblem_solutions/solution-ids.txt; Input files updated by another job: reversed_subproblem_solutions/ott89718.tre, reversed_subproblem_solutions/ott951264.tre, reversed_subproblem_solutions/ott533619.tre, reversed_subproblem_solutions/ott813048.tre, reversed_subproblem_solutions/ott635024.tre, reversed_subproblem_solutions/ott351784.tre, reversed_subproblem_solutions/ott221784.tre, reversed_subproblem_solutions/ott353069.tre, reversed_subproblem_solutions/ott1018309.tre, reversed_subproblem_solutions/ott76936.tre, reversed_subproblem_solutions/ott164525.tre, reversed_subproblem_solutions/ott663915.tre, reversed_subproblem_solutions/ott1039976.tre, reversed_subproblem_solutions/ott846882.tre, reversed_subproblem_solutions/ott859140.tre, reversed_subproblem_solutions/ott842479.tre, reversed_subproblem_solutions/ott6788.tre, reversed_subproblem_solutions/ott7067906.tre, reversed_subproblem_solutions/ott5553994.tre, reversed_subproblem_solutions/ott927278.tre, reversed_subproblem_solutions/ott558425.tre, reversed_subproblem_solutions/ott113463.tre, reversed_subproblem_solutions/ott546389.tre, reversed_subproblem_solutions/ott5827928.tre, reversed_subproblem_solutions/ott846399.tre, reversed_subproblem_solutions/ott687488.tre, reversed_subproblem_solutions/ott816685.tre, reversed_subproblem_solutions/ott1018272.tre, reversed_subproblem_solutions/ott190919.tre, reversed_subproblem_solutions/ott76926.tre, reversed_subproblem_solutions/ott546388.tre, reversed_subproblem_solutions/ott289160.tre, reversed_subproblem_solutions/ott351791.tre, reversed_subproblem_solutions/ott611442.tre, reversed_subproblem_solutions/ott1041148.tre, reversed_subproblem_solutions/ott493735.tre, reversed_subproblem_solutions/ott268705.tre, reversed_subproblem_solutions/ott171155.tre, reversed_subproblem_solutions/ott673514.tre, reversed_subproblem_solutions/ott759861.tre, reversed_subproblem_solutions/ott705008.tre, reversed_subproblem_solutions/ott690445.tre, reversed_subproblem_solutions/ott11533.tre, reversed_subproblem_solutions/ott401289.tre, reversed_subproblem_solutions/ott824869.tre, reversed_subproblem_solutions/ott300977.tre, reversed_subproblem_solutions/ott687498.tre, reversed_subproblem_solutions/ott687492.tre, reversed_subproblem_solutions/ott744584.tre, reversed_subproblem_solutions/ott267987.tre, reversed_subproblem_solutions/ott267980.tre, reversed_subproblem_solutions/ott566103.tre, reversed_subproblem_solutions/ott111029.tre, reversed_subproblem_solutions/ott1066081.tre, reversed_subproblem_solutions/ott407052.tre, reversed_subproblem_solutions/ott1011481.tre, reversed_subproblem_solutions/ott867388.tre, reversed_subproblem_solutions/ott867413.tre, reversed_subproblem_solutions/ott190914.tre, reversed_subproblem_solutions/ott966433.tre, reversed_subproblem_solutions/ott353068.tre, reversed_subproblem_solutions/ott447954.tre, reversed_subproblem_solutions/ott505793.tre, reversed_subproblem_solutions/ott1039979.tre, reversed_subproblem_solutions/ott1039975.tre, reversed_subproblem_solutions/ott158193.tre, reversed_subproblem_solutions/ott267985.tre, reversed_subproblem_solutions/ott10326.tre, reversed_subproblem_solutions/ott574724.tre, reversed_subproblem_solutions/ott269229.tre, reversed_subproblem_solutions/ott635025.tre, reversed_subproblem_solutions/ott190922.tre, reversed_subproblem_solutions/ott113374.tre, reversed_subproblem_solutions/ott269234.tre, reversed_subproblem_solutions/ott846883.tre, reversed_subproblem_solutions/ott238415.tre, reversed_subproblem_solutions/ott316928.tre, reversed_subproblem_solutions/ott876512.tre, reversed_subproblem_solutions/ott346841.tre
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:56 2026]
+Finished jobid: 21 (Rule: subproblems_common_rev_solved_ids)
+240 of 241 steps (99.6%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Wed Dec  9 14:06:56 2026]
+localrule solve:
+    input: subproblem_solutions/solution-ids.txt, reversed_subproblem_solutions/solution-ids.txt
+    jobid: 0
+    reason: Input files updated by another job: subproblem_solutions/solution-ids.txt, reversed_subproblem_solutions/solution-ids.txt
+    resources: tmpdir=/tmp
+[Wed Dec  9 14:06:56 2026]
+Finished jobid: 0 (Rule: solve)
+241 of 241 steps (100%) done
+Complete log(s): /home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/.snakemake/log/2026-12-09T140601.153641.snakemake.log

@@ -1,0 +1,2396 @@
+2026-12-09 14:05:46,103 INFO  [default] reading "cleaned_ott/cleaned_ott_with_hiddenbarren.tre"...
+2026-12-09 14:05:49,066 INFO  [default] reading "cleaned_ott/cleaned_not_updated_ott.tre"...
+2026-12-09 14:05:49,069 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3304@tree2.tre"...
+2026-12-09 14:05:49,070 INFO  [default] Tree 0 name=tree_ot_3304@tree2.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,070 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3304@tree1.tre"...
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=6146457.
+
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=6146556.
+
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=6146405.
+
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=4943058.
+
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=4118397.
+
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=4118407.
+
+2026-12-09 14:05:49,070 INFO  [default] Tree 1 name=tree_ot_3304@tree1.tre has extinct tip with ID=4118387.
+
+2026-12-09 14:05:49,070 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3305@tree3.tre"...
+2026-12-09 14:05:49,070 INFO  [default] Tree 2 name=tree_ot_3305@tree3.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,070 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3372@tree1.tre"...
+2026-12-09 14:05:49,071 INFO  [default] Tree 3 name=tree_ot_3372@tree1.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,071 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2251@tree3.tre"...
+2026-12-09 14:05:49,071 INFO  [default] Tree 4 name=tree_ot_2251@tree3.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,071 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2250@tree1.tre"...
+2026-12-09 14:05:49,071 INFO  [default] Tree 5 name=tree_ot_2250@tree1.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,071 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_1409@Tr87541.tre"...
+2026-12-09 14:05:49,071 INFO  [default] Tree 6 name=tree_ot_1409@Tr87541.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,071 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_254@Tr87680.tre"...
+2026-12-09 14:05:49,073 INFO  [default] Tree 7 name=tree_ot_254@Tr87680.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,074 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2252@tree1.tre"...
+2026-12-09 14:05:49,074 INFO  [default] Tree 8 name=tree_ot_2252@tree1.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,074 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2247@tree1.tre"...
+2026-12-09 14:05:49,074 INFO  [default] Tree 9 name=tree_ot_2247@tree1.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,074 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_pg_1634@tree3303.tre"...
+2026-12-09 14:05:49,075 INFO  [default] Tree 10 name=tree_pg_1634@tree3303.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,075 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_pg_2401@tree6387.tre"...
+2026-12-09 14:05:49,076 INFO  [default] Tree 11 name=tree_pg_2401@tree6387.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,076 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3307@tree2.tre"...
+2026-12-09 14:05:49,078 INFO  [default] Tree 12 name=tree_ot_3307@tree2.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:49,078 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_1990@tree1.tre"...
+2026-12-09 14:05:49,080 INFO  [default] Tree 13 name=tree_ot_1990@tree1.tre contains no extinct tips. flushing...
+
+2026-12-09 14:05:52,108 INFO  [default] reading "bumped_ott/cleaned_ott_with_hiddenbarren.tre"...
+2026-12-09 14:05:55,078 INFO  [default] reading "bumped_ott/cleaned_ott.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3304@tree2.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3304@tree1.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3305@tree3.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3372@tree1.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2251@tree3.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2250@tree1.tre"...
+2026-12-09 14:05:55,081 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_1409@Tr87541.tre"...
+2026-12-09 14:05:55,082 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_254@Tr87680.tre"...
+2026-12-09 14:05:55,083 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2252@tree1.tre"...
+2026-12-09 14:05:55,083 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_2247@tree1.tre"...
+2026-12-09 14:05:55,083 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_pg_1634@tree3303.tre"...
+2026-12-09 14:05:55,084 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_pg_2401@tree6387.tre"...
+2026-12-09 14:05:55,084 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_3307@tree2.tre"...
+2026-12-09 14:05:55,086 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/cleaned_phylo/tree_ot_1990@tree1.tre"...
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID60265 with:
+2026-12-09 14:05:55,087 INFO  [default]     5839500
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID164532 with:
+2026-12-09 14:05:55,087 INFO  [default]     164533
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID201391 with:
+2026-12-09 14:05:55,087 INFO  [default]     201402
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID687487 with:
+2026-12-09 14:05:55,087 INFO  [default]     201389
+2026-12-09 14:05:55,087 INFO  [default]     201393
+2026-12-09 14:05:55,087 INFO  [default]     201394
+2026-12-09 14:05:55,087 INFO  [default]     201395
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID99588 with:
+2026-12-09 14:05:55,087 INFO  [default]     5557500
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID1034143 with:
+2026-12-09 14:05:55,087 INFO  [default]     379794
+2026-12-09 14:05:55,087 INFO  [default]     508054
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID156179 with:
+2026-12-09 14:05:55,087 INFO  [default]     5557498
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID164528 with:
+2026-12-09 14:05:55,087 INFO  [default]     5557501
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID609464 with:
+2026-12-09 14:05:55,087 INFO  [default]     673801
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID608040 with:
+2026-12-09 14:05:55,087 INFO  [default]     812217
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID673800 with:
+2026-12-09 14:05:55,087 INFO  [default]     5557502
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID3613502 with:
+2026-12-09 14:05:55,087 INFO  [default]     5557499
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID687492 with:
+2026-12-09 14:05:55,087 INFO  [default]     374689
+2026-12-09 14:05:55,087 INFO  [default]     374695
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID611443 with:
+2026-12-09 14:05:55,087 INFO  [default]     5925630
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID813034 with:
+2026-12-09 14:05:55,087 INFO  [default]     37742
+2026-12-09 14:05:55,087 INFO  [default]     37744
+2026-12-09 14:05:55,087 INFO  [default] Exemplifying OTT-ID574742 with:
+2026-12-09 14:05:55,087 INFO  [default]     10730
+2026-12-09 14:05:55,087 INFO  [default]     20425
+2026-12-09 14:05:55,087 INFO  [default]     37727
+2026-12-09 14:05:55,087 INFO  [default]     37731
+2026-12-09 14:05:55,087 INFO  [default]     37736
+2026-12-09 14:05:55,087 INFO  [default]     37738
+2026-12-09 14:05:55,087 INFO  [default]     37742
+2026-12-09 14:05:55,087 INFO  [default]     37744
+2026-12-09 14:05:55,087 INFO  [default]     48401
+2026-12-09 14:05:55,087 INFO  [default]     48402
+2026-12-09 14:05:55,087 INFO  [default]     48403
+2026-12-09 14:05:55,087 INFO  [default]     48407
+2026-12-09 14:05:55,087 INFO  [default]     48408
+2026-12-09 14:05:55,087 INFO  [default]     48409
+2026-12-09 14:05:55,087 INFO  [default]     48411
+2026-12-09 14:05:55,087 INFO  [default]     48412
+2026-12-09 14:05:55,087 INFO  [default]     67622
+2026-12-09 14:05:55,087 INFO  [default]     86855
+2026-12-09 14:05:55,087 INFO  [default]     89711
+2026-12-09 14:05:55,087 INFO  [default]     89715
+2026-12-09 14:05:55,087 INFO  [default]     99586
+2026-12-09 14:05:55,087 INFO  [default]     99587
+2026-12-09 14:05:55,087 INFO  [default]     99590
+2026-12-09 14:05:55,087 INFO  [default]     113368
+2026-12-09 14:05:55,087 INFO  [default]     113372
+2026-12-09 14:05:55,087 INFO  [default]     113376
+2026-12-09 14:05:55,087 INFO  [default]     113380
+2026-12-09 14:05:55,087 INFO  [default]     146346
+2026-12-09 14:05:55,087 INFO  [default]     146354
+2026-12-09 14:05:55,087 INFO  [default]     164526
+2026-12-09 14:05:55,087 INFO  [default]     164530
+2026-12-09 14:05:55,087 INFO  [default]     164533
+2026-12-09 14:05:55,087 INFO  [default]     164535
+2026-12-09 14:05:55,087 INFO  [default]     192010
+2026-12-09 14:05:55,087 INFO  [default]     192012
+2026-12-09 14:05:55,087 INFO  [default]     192015
+2026-12-09 14:05:55,087 INFO  [default]     200150
+2026-12-09 14:05:55,087 INFO  [default]     200154
+2026-12-09 14:05:55,087 INFO  [default]     201389
+2026-12-09 14:05:55,087 INFO  [default]     201393
+2026-12-09 14:05:55,087 INFO  [default]     201394
+2026-12-09 14:05:55,087 INFO  [default]     201395
+2026-12-09 14:05:55,087 INFO  [default]     201402
+2026-12-09 14:05:55,087 INFO  [default]     251394
+2026-12-09 14:05:55,087 INFO  [default]     251395
+2026-12-09 14:05:55,087 INFO  [default]     265188
+2026-12-09 14:05:55,087 INFO  [default]     268704
+2026-12-09 14:05:55,087 INFO  [default]     270517
+2026-12-09 14:05:55,087 INFO  [default]     300431
+2026-12-09 14:05:55,087 INFO  [default]     308607
+2026-12-09 14:05:55,087 INFO  [default]     340692
+2026-12-09 14:05:55,087 INFO  [default]     340694
+2026-12-09 14:05:55,087 INFO  [default]     374689
+2026-12-09 14:05:55,087 INFO  [default]     374690
+2026-12-09 14:05:55,087 INFO  [default]     374695
+2026-12-09 14:05:55,087 INFO  [default]     375229
+2026-12-09 14:05:55,087 INFO  [default]     379794
+2026-12-09 14:05:55,087 INFO  [default]     383385
+2026-12-09 14:05:55,087 INFO  [default]     395328
+2026-12-09 14:05:55,087 INFO  [default]     417528
+2026-12-09 14:05:55,087 INFO  [default]     423030
+2026-12-09 14:05:55,087 INFO  [default]     448931
+2026-12-09 14:05:55,087 INFO  [default]     448935
+2026-12-09 14:05:55,087 INFO  [default]     491371
+2026-12-09 14:05:55,087 INFO  [default]     505801
+2026-12-09 14:05:55,087 INFO  [default]     508054
+2026-12-09 14:05:55,087 INFO  [default]     509297
+2026-12-09 14:05:55,087 INFO  [default]     553120
+2026-12-09 14:05:55,087 INFO  [default]     558417
+2026-12-09 14:05:55,087 INFO  [default]     558420
+2026-12-09 14:05:55,087 INFO  [default]     558423
+2026-12-09 14:05:55,087 INFO  [default]     558427
+2026-12-09 14:05:55,087 INFO  [default]     588290
+2026-12-09 14:05:55,087 INFO  [default]     606018
+2026-12-09 14:05:55,087 INFO  [default]     606019
+2026-12-09 14:05:55,087 INFO  [default]     610858
+2026-12-09 14:05:55,087 INFO  [default]     610860
+2026-12-09 14:05:55,087 INFO  [default]     610862
+2026-12-09 14:05:55,087 INFO  [default]     610865
+2026-12-09 14:05:55,087 INFO  [default]     621143
+2026-12-09 14:05:55,087 INFO  [default]     630309
+2026-12-09 14:05:55,087 INFO  [default]     635014
+2026-12-09 14:05:55,087 INFO  [default]     635022
+2026-12-09 14:05:55,087 INFO  [default]     663912
+2026-12-09 14:05:55,087 INFO  [default]     673796
+2026-12-09 14:05:55,087 INFO  [default]     673797
+2026-12-09 14:05:55,087 INFO  [default]     673798
+2026-12-09 14:05:55,087 INFO  [default]     673801
+2026-12-09 14:05:55,087 INFO  [default]     673804
+2026-12-09 14:05:55,087 INFO  [default]     687483
+2026-12-09 14:05:55,087 INFO  [default]     687485
+2026-12-09 14:05:55,087 INFO  [default]     687496
+2026-12-09 14:05:55,087 INFO  [default]     695394
+2026-12-09 14:05:55,087 INFO  [default]     718815
+2026-12-09 14:05:55,087 INFO  [default]     740197
+2026-12-09 14:05:55,087 INFO  [default]     744706
+2026-12-09 14:05:55,087 INFO  [default]     767030
+2026-12-09 14:05:55,087 INFO  [default]     787381
+2026-12-09 14:05:55,087 INFO  [default]     790965
+2026-12-09 14:05:55,087 INFO  [default]     798253
+2026-12-09 14:05:55,087 INFO  [default]     798255
+2026-12-09 14:05:55,087 INFO  [default]     798258
+2026-12-09 14:05:55,087 INFO  [default]     812217
+2026-12-09 14:05:55,087 INFO  [default]     813025
+2026-12-09 14:05:55,087 INFO  [default]     813028
+2026-12-09 14:05:55,087 INFO  [default]     813031
+2026-12-09 14:05:55,088 INFO  [default]     813040
+2026-12-09 14:05:55,088 INFO  [default]     813043
+2026-12-09 14:05:55,088 INFO  [default]     813050
+2026-12-09 14:05:55,088 INFO  [default]     839849
+2026-12-09 14:05:55,088 INFO  [default]     1004006
+2026-12-09 14:05:55,088 INFO  [default]     1008968
+2026-12-09 14:05:55,088 INFO  [default]     1032365
+2026-12-09 14:05:55,088 INFO  [default]     1034137
+2026-12-09 14:05:55,088 INFO  [default]     1034139
+2026-12-09 14:05:55,088 INFO  [default]     1034141
+2026-12-09 14:05:55,088 INFO  [default]     1035548
+2026-12-09 14:05:55,088 INFO  [default]     1072696
+2026-12-09 14:05:55,088 INFO  [default]     3613472
+2026-12-09 14:05:55,088 INFO  [default]     3613478
+2026-12-09 14:05:55,088 INFO  [default]     3613479
+2026-12-09 14:05:55,088 INFO  [default]     3613483
+2026-12-09 14:05:55,088 INFO  [default]     3613491
+2026-12-09 14:05:55,088 INFO  [default]     3613494
+2026-12-09 14:05:55,088 INFO  [default]     3613496
+2026-12-09 14:05:55,088 INFO  [default]     3613497
+2026-12-09 14:05:55,088 INFO  [default]     3613499
+2026-12-09 14:05:55,088 INFO  [default]     3613517
+2026-12-09 14:05:55,088 INFO  [default]     3613524
+2026-12-09 14:05:55,088 INFO  [default]     3613529
+2026-12-09 14:05:55,088 INFO  [default]     5553995
+2026-12-09 14:05:55,088 INFO  [default]     5557498
+2026-12-09 14:05:55,088 INFO  [default]     5557499
+2026-12-09 14:05:55,088 INFO  [default]     5557500
+2026-12-09 14:05:55,088 INFO  [default]     5557501
+2026-12-09 14:05:55,088 INFO  [default]     5557502
+2026-12-09 14:05:55,088 INFO  [default]     5835514
+2026-12-09 14:05:55,088 INFO  [default]     5839500
+2026-12-09 14:05:55,088 INFO  [default]     5925630
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID6788 with:
+2026-12-09 14:05:55,088 INFO  [default]     6794
+2026-12-09 14:05:55,088 INFO  [default]     660559
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID238412 with:
+2026-12-09 14:05:55,088 INFO  [default]     541661
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID1079628 with:
+2026-12-09 14:05:55,088 INFO  [default]     5839520
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID1014495 with:
+2026-12-09 14:05:55,088 INFO  [default]     7067777
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID300974 with:
+2026-12-09 14:05:55,088 INFO  [default]     7067778
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID300977 with:
+2026-12-09 14:05:55,088 INFO  [default]     130215
+2026-12-09 14:05:55,088 INFO  [default]     7067777
+2026-12-09 14:05:55,088 INFO  [default]     7067778
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID301603 with:
+2026-12-09 14:05:55,088 INFO  [default]     7067791
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID539630 with:
+2026-12-09 14:05:55,088 INFO  [default]     539633
+2026-12-09 14:05:55,088 INFO  [default]     539635
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID781186 with:
+2026-12-09 14:05:55,088 INFO  [default]     5223237
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID548118 with:
+2026-12-09 14:05:55,088 INFO  [default]     446282
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID238416 with:
+2026-12-09 14:05:55,088 INFO  [default]     130215
+2026-12-09 14:05:55,088 INFO  [default]     131230
+2026-12-09 14:05:55,088 INFO  [default]     132211
+2026-12-09 14:05:55,088 INFO  [default]     171153
+2026-12-09 14:05:55,088 INFO  [default]     171156
+2026-12-09 14:05:55,088 INFO  [default]     171158
+2026-12-09 14:05:55,088 INFO  [default]     190910
+2026-12-09 14:05:55,088 INFO  [default]     205258
+2026-12-09 14:05:55,088 INFO  [default]     263936
+2026-12-09 14:05:55,088 INFO  [default]     267989
+2026-12-09 14:05:55,088 INFO  [default]     267993
+2026-12-09 14:05:55,088 INFO  [default]     294575
+2026-12-09 14:05:55,088 INFO  [default]     301606
+2026-12-09 14:05:55,088 INFO  [default]     301608
+2026-12-09 14:05:55,088 INFO  [default]     301610
+2026-12-09 14:05:55,088 INFO  [default]     301613
+2026-12-09 14:05:55,088 INFO  [default]     435174
+2026-12-09 14:05:55,088 INFO  [default]     435177
+2026-12-09 14:05:55,088 INFO  [default]     446277
+2026-12-09 14:05:55,088 INFO  [default]     446280
+2026-12-09 14:05:55,088 INFO  [default]     446282
+2026-12-09 14:05:55,088 INFO  [default]     482055
+2026-12-09 14:05:55,088 INFO  [default]     482058
+2026-12-09 14:05:55,088 INFO  [default]     485768
+2026-12-09 14:05:55,088 INFO  [default]     539633
+2026-12-09 14:05:55,088 INFO  [default]     539635
+2026-12-09 14:05:55,088 INFO  [default]     541661
+2026-12-09 14:05:55,088 INFO  [default]     598195
+2026-12-09 14:05:55,088 INFO  [default]     599542
+2026-12-09 14:05:55,088 INFO  [default]     609829
+2026-12-09 14:05:55,088 INFO  [default]     633522
+2026-12-09 14:05:55,088 INFO  [default]     633528
+2026-12-09 14:05:55,088 INFO  [default]     661824
+2026-12-09 14:05:55,088 INFO  [default]     661827
+2026-12-09 14:05:55,088 INFO  [default]     661833
+2026-12-09 14:05:55,088 INFO  [default]     663933
+2026-12-09 14:05:55,088 INFO  [default]     682737
+2026-12-09 14:05:55,088 INFO  [default]     687490
+2026-12-09 14:05:55,088 INFO  [default]     705003
+2026-12-09 14:05:55,088 INFO  [default]     764469
+2026-12-09 14:05:55,088 INFO  [default]     764470
+2026-12-09 14:05:55,088 INFO  [default]     779246
+2026-12-09 14:05:55,088 INFO  [default]     839610
+2026-12-09 14:05:55,088 INFO  [default]     839628
+2026-12-09 14:05:55,088 INFO  [default]     839631
+2026-12-09 14:05:55,088 INFO  [default]     842476
+2026-12-09 14:05:55,088 INFO  [default]     856222
+2026-12-09 14:05:55,088 INFO  [default]     873208
+2026-12-09 14:05:55,088 INFO  [default]     876506
+2026-12-09 14:05:55,088 INFO  [default]     943303
+2026-12-09 14:05:55,088 INFO  [default]     956751
+2026-12-09 14:05:55,088 INFO  [default]     956753
+2026-12-09 14:05:55,088 INFO  [default]     999061
+2026-12-09 14:05:55,088 INFO  [default]     1011475
+2026-12-09 14:05:55,088 INFO  [default]     1015438
+2026-12-09 14:05:55,088 INFO  [default]     1015513
+2026-12-09 14:05:55,088 INFO  [default]     1066066
+2026-12-09 14:05:55,088 INFO  [default]     1066068
+2026-12-09 14:05:55,088 INFO  [default]     3613948
+2026-12-09 14:05:55,088 INFO  [default]     3613993
+2026-12-09 14:05:55,088 INFO  [default]     3613996
+2026-12-09 14:05:55,088 INFO  [default]     5223237
+2026-12-09 14:05:55,088 INFO  [default]     5835534
+2026-12-09 14:05:55,088 INFO  [default]     5835535
+2026-12-09 14:05:55,088 INFO  [default]     5835536
+2026-12-09 14:05:55,088 INFO  [default]     5835537
+2026-12-09 14:05:55,088 INFO  [default]     5835538
+2026-12-09 14:05:55,088 INFO  [default]     5835539
+2026-12-09 14:05:55,088 INFO  [default]     5835540
+2026-12-09 14:05:55,088 INFO  [default]     5835541
+2026-12-09 14:05:55,088 INFO  [default]     5839520
+2026-12-09 14:05:55,088 INFO  [default]     6146429
+2026-12-09 14:05:55,088 INFO  [default]     7067777
+2026-12-09 14:05:55,088 INFO  [default]     7067778
+2026-12-09 14:05:55,088 INFO  [default]     7067791
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID1055363 with:
+2026-12-09 14:05:55,088 INFO  [default]     68496
+2026-12-09 14:05:55,088 INFO  [default]     68497
+2026-12-09 14:05:55,088 INFO  [default]     68498
+2026-12-09 14:05:55,088 INFO  [default]     589483
+2026-12-09 14:05:55,088 INFO  [default]     626352
+2026-12-09 14:05:55,088 INFO  [default]     6521475
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID957357 with:
+2026-12-09 14:05:55,088 INFO  [default]     68493
+2026-12-09 14:05:55,088 INFO  [default]     68494
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID716071 with:
+2026-12-09 14:05:55,088 INFO  [default]     5266428
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID589478 with:
+2026-12-09 14:05:55,088 INFO  [default]     5266427
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID15443 with:
+2026-12-09 14:05:55,088 INFO  [default]     589481
+2026-12-09 14:05:55,088 INFO  [default]     589485
+2026-12-09 14:05:55,088 INFO  [default]     589487
+2026-12-09 14:05:55,088 INFO  [default]     5266422
+2026-12-09 14:05:55,088 INFO  [default]     5266423
+2026-12-09 14:05:55,088 INFO  [default]     5266424
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID249359 with:
+2026-12-09 14:05:55,088 INFO  [default]     5223239
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID342710 with:
+2026-12-09 14:05:55,088 INFO  [default]     293052
+2026-12-09 14:05:55,088 INFO  [default]     546484
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID342715 with:
+2026-12-09 14:05:55,088 INFO  [default]     507837
+2026-12-09 14:05:55,088 INFO  [default]     588213
+2026-12-09 14:05:55,088 INFO  [default]     864246
+2026-12-09 14:05:55,088 INFO  [default]     864251
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID235790 with:
+2026-12-09 14:05:55,088 INFO  [default]     3613666
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID756577 with:
+2026-12-09 14:05:55,088 INFO  [default]     7067888
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID311767 with:
+2026-12-09 14:05:55,088 INFO  [default]     311768
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID407052 with:
+2026-12-09 14:05:55,088 INFO  [default]     828078
+2026-12-09 14:05:55,088 INFO  [default]     857143
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID307135 with:
+2026-12-09 14:05:55,088 INFO  [default]     5223240
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID687555 with:
+2026-12-09 14:05:55,088 INFO  [default]     500877
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID878677 with:
+2026-12-09 14:05:55,088 INFO  [default]     878676
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID878679 with:
+2026-12-09 14:05:55,088 INFO  [default]     6146532
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID898241 with:
+2026-12-09 14:05:55,088 INFO  [default]     898239
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID939105 with:
+2026-12-09 14:05:55,088 INFO  [default]     898244
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID966432 with:
+2026-12-09 14:05:55,088 INFO  [default]     610509
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID1080286 with:
+2026-12-09 14:05:55,088 INFO  [default]     569193
+2026-12-09 14:05:55,088 INFO  [default]     610511
+2026-12-09 14:05:55,088 INFO  [default]     1038701
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID1008252 with:
+2026-12-09 14:05:55,088 INFO  [default]     7067892
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID353460 with:
+2026-12-09 14:05:55,088 INFO  [default]     6146533
+2026-12-09 14:05:55,088 INFO  [default] Exemplifying OTT-ID238419 with:
+2026-12-09 14:05:55,088 INFO  [default]     31968
+2026-12-09 14:05:55,088 INFO  [default]     31985
+2026-12-09 14:05:55,088 INFO  [default]     61869
+2026-12-09 14:05:55,088 INFO  [default]     76756
+2026-12-09 14:05:55,088 INFO  [default]     80282
+2026-12-09 14:05:55,088 INFO  [default]     80285
+2026-12-09 14:05:55,088 INFO  [default]     95269
+2026-12-09 14:05:55,088 INFO  [default]     149594
+2026-12-09 14:05:55,088 INFO  [default]     175290
+2026-12-09 14:05:55,088 INFO  [default]     175299
+2026-12-09 14:05:55,088 INFO  [default]     213632
+2026-12-09 14:05:55,088 INFO  [default]     217241
+2026-12-09 14:05:55,088 INFO  [default]     235788
+2026-12-09 14:05:55,088 INFO  [default]     238420
+2026-12-09 14:05:55,088 INFO  [default]     249353
+2026-12-09 14:05:55,088 INFO  [default]     267991
+2026-12-09 14:05:55,088 INFO  [default]     292390
+2026-12-09 14:05:55,088 INFO  [default]     293052
+2026-12-09 14:05:55,088 INFO  [default]     307132
+2026-12-09 14:05:55,088 INFO  [default]     307133
+2026-12-09 14:05:55,088 INFO  [default]     307134
+2026-12-09 14:05:55,088 INFO  [default]     311768
+2026-12-09 14:05:55,088 INFO  [default]     342718
+2026-12-09 14:05:55,088 INFO  [default]     353431
+2026-12-09 14:05:55,088 INFO  [default]     353458
+2026-12-09 14:05:55,088 INFO  [default]     353886
+2026-12-09 14:05:55,088 INFO  [default]     353888
+2026-12-09 14:05:55,088 INFO  [default]     353889
+2026-12-09 14:05:55,088 INFO  [default]     353891
+2026-12-09 14:05:55,088 INFO  [default]     353894
+2026-12-09 14:05:55,088 INFO  [default]     353897
+2026-12-09 14:05:55,089 INFO  [default]     363026
+2026-12-09 14:05:55,089 INFO  [default]     363061
+2026-12-09 14:05:55,089 INFO  [default]     363081
+2026-12-09 14:05:55,089 INFO  [default]     379806
+2026-12-09 14:05:55,089 INFO  [default]     423040
+2026-12-09 14:05:55,089 INFO  [default]     434436
+2026-12-09 14:05:55,089 INFO  [default]     434671
+2026-12-09 14:05:55,089 INFO  [default]     434678
+2026-12-09 14:05:55,089 INFO  [default]     434679
+2026-12-09 14:05:55,089 INFO  [default]     450621
+2026-12-09 14:05:55,089 INFO  [default]     476750
+2026-12-09 14:05:55,089 INFO  [default]     476752
+2026-12-09 14:05:55,089 INFO  [default]     488513
+2026-12-09 14:05:55,089 INFO  [default]     498123
+2026-12-09 14:05:55,089 INFO  [default]     500877
+2026-12-09 14:05:55,089 INFO  [default]     505486
+2026-12-09 14:05:55,089 INFO  [default]     507837
+2026-12-09 14:05:55,089 INFO  [default]     514767
+2026-12-09 14:05:55,089 INFO  [default]     535369
+2026-12-09 14:05:55,089 INFO  [default]     546484
+2026-12-09 14:05:55,089 INFO  [default]     569191
+2026-12-09 14:05:55,089 INFO  [default]     569192
+2026-12-09 14:05:55,089 INFO  [default]     569193
+2026-12-09 14:05:55,089 INFO  [default]     569194
+2026-12-09 14:05:55,089 INFO  [default]     586288
+2026-12-09 14:05:55,089 INFO  [default]     586294
+2026-12-09 14:05:55,089 INFO  [default]     588213
+2026-12-09 14:05:55,089 INFO  [default]     610509
+2026-12-09 14:05:55,089 INFO  [default]     610511
+2026-12-09 14:05:55,089 INFO  [default]     620439
+2026-12-09 14:05:55,089 INFO  [default]     620441
+2026-12-09 14:05:55,089 INFO  [default]     626682
+2026-12-09 14:05:55,089 INFO  [default]     636386
+2026-12-09 14:05:55,089 INFO  [default]     687557
+2026-12-09 14:05:55,089 INFO  [default]     743482
+2026-12-09 14:05:55,089 INFO  [default]     746782
+2026-12-09 14:05:55,089 INFO  [default]     771907
+2026-12-09 14:05:55,089 INFO  [default]     828078
+2026-12-09 14:05:55,089 INFO  [default]     840250
+2026-12-09 14:05:55,089 INFO  [default]     849319
+2026-12-09 14:05:55,089 INFO  [default]     857143
+2026-12-09 14:05:55,089 INFO  [default]     860274
+2026-12-09 14:05:55,089 INFO  [default]     864246
+2026-12-09 14:05:55,089 INFO  [default]     864251
+2026-12-09 14:05:55,089 INFO  [default]     878676
+2026-12-09 14:05:55,089 INFO  [default]     878678
+2026-12-09 14:05:55,089 INFO  [default]     878680
+2026-12-09 14:05:55,089 INFO  [default]     878681
+2026-12-09 14:05:55,089 INFO  [default]     878682
+2026-12-09 14:05:55,089 INFO  [default]     885003
+2026-12-09 14:05:55,089 INFO  [default]     888165
+2026-12-09 14:05:55,089 INFO  [default]     898239
+2026-12-09 14:05:55,089 INFO  [default]     898244
+2026-12-09 14:05:55,089 INFO  [default]     911474
+2026-12-09 14:05:55,089 INFO  [default]     939110
+2026-12-09 14:05:55,089 INFO  [default]     964597
+2026-12-09 14:05:55,089 INFO  [default]     964599
+2026-12-09 14:05:55,089 INFO  [default]     964601
+2026-12-09 14:05:55,089 INFO  [default]     1015040
+2026-12-09 14:05:55,089 INFO  [default]     1022617
+2026-12-09 14:05:55,089 INFO  [default]     1038701
+2026-12-09 14:05:55,089 INFO  [default]     1066079
+2026-12-09 14:05:55,089 INFO  [default]     1080294
+2026-12-09 14:05:55,089 INFO  [default]     3613639
+2026-12-09 14:05:55,089 INFO  [default]     3613645
+2026-12-09 14:05:55,089 INFO  [default]     3613666
+2026-12-09 14:05:55,089 INFO  [default]     3613677
+2026-12-09 14:05:55,089 INFO  [default]     3613687
+2026-12-09 14:05:55,089 INFO  [default]     4118280
+2026-12-09 14:05:55,089 INFO  [default]     5223239
+2026-12-09 14:05:55,089 INFO  [default]     5223240
+2026-12-09 14:05:55,089 INFO  [default]     5835521
+2026-12-09 14:05:55,089 INFO  [default]     5835524
+2026-12-09 14:05:55,089 INFO  [default]     6146532
+2026-12-09 14:05:55,089 INFO  [default]     6146533
+2026-12-09 14:05:55,089 INFO  [default]     7067887
+2026-12-09 14:05:55,089 INFO  [default]     7067888
+2026-12-09 14:05:55,089 INFO  [default]     7067892
+2026-12-09 14:05:55,089 INFO  [default]     7067899
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID362948 with:
+2026-12-09 14:05:55,089 INFO  [default]     5925640
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID369537 with:
+2026-12-09 14:05:55,089 INFO  [default]     5839505
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID170073 with:
+2026-12-09 14:05:55,089 INFO  [default]     7067854
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID18887 with:
+2026-12-09 14:05:55,089 INFO  [default]     7067864
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID238425 with:
+2026-12-09 14:05:55,089 INFO  [default]     319315
+2026-12-09 14:05:55,089 INFO  [default]     366155
+2026-12-09 14:05:55,089 INFO  [default]     1002668
+2026-12-09 14:05:55,089 INFO  [default]     1002683
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID584454 with:
+2026-12-09 14:05:55,089 INFO  [default]     419868
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID846399 with:
+2026-12-09 14:05:55,089 INFO  [default]     18883
+2026-12-09 14:05:55,089 INFO  [default]     18885
+2026-12-09 14:05:55,089 INFO  [default]     49458
+2026-12-09 14:05:55,089 INFO  [default]     61862
+2026-12-09 14:05:55,089 INFO  [default]     61867
+2026-12-09 14:05:55,089 INFO  [default]     198429
+2026-12-09 14:05:55,089 INFO  [default]     306577
+2026-12-09 14:05:55,089 INFO  [default]     306579
+2026-12-09 14:05:55,089 INFO  [default]     306581
+2026-12-09 14:05:55,089 INFO  [default]     306583
+2026-12-09 14:05:55,089 INFO  [default]     316411
+2026-12-09 14:05:55,089 INFO  [default]     316419
+2026-12-09 14:05:55,089 INFO  [default]     319315
+2026-12-09 14:05:55,089 INFO  [default]     350059
+2026-12-09 14:05:55,089 INFO  [default]     350060
+2026-12-09 14:05:55,089 INFO  [default]     350062
+2026-12-09 14:05:55,089 INFO  [default]     354311
+2026-12-09 14:05:55,089 INFO  [default]     366155
+2026-12-09 14:05:55,089 INFO  [default]     419868
+2026-12-09 14:05:55,089 INFO  [default]     419869
+2026-12-09 14:05:55,089 INFO  [default]     479523
+2026-12-09 14:05:55,089 INFO  [default]     522098
+2026-12-09 14:05:55,089 INFO  [default]     598189
+2026-12-09 14:05:55,089 INFO  [default]     829941
+2026-12-09 14:05:55,089 INFO  [default]     996932
+2026-12-09 14:05:55,089 INFO  [default]     1002666
+2026-12-09 14:05:55,089 INFO  [default]     1002668
+2026-12-09 14:05:55,089 INFO  [default]     1002669
+2026-12-09 14:05:55,089 INFO  [default]     1002681
+2026-12-09 14:05:55,089 INFO  [default]     1002683
+2026-12-09 14:05:55,089 INFO  [default]     1011476
+2026-12-09 14:05:55,089 INFO  [default]     1011491
+2026-12-09 14:05:55,089 INFO  [default]     5839510
+2026-12-09 14:05:55,089 INFO  [default]     7067864
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID867394 with:
+2026-12-09 14:05:55,089 INFO  [default]     5839508
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID826863 with:
+2026-12-09 14:05:55,089 INFO  [default]     703409
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID819861 with:
+2026-12-09 14:05:55,089 INFO  [default]     333805
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID45655 with:
+2026-12-09 14:05:55,089 INFO  [default]     6146513
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID61865 with:
+2026-12-09 14:05:55,089 INFO  [default]     5925644
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID190905 with:
+2026-12-09 14:05:55,089 INFO  [default]     176327
+2026-12-09 14:05:55,089 INFO  [default]     180044
+2026-12-09 14:05:55,089 INFO  [default]     190903
+2026-12-09 14:05:55,089 INFO  [default]     233915
+2026-12-09 14:05:55,089 INFO  [default]     259900
+2026-12-09 14:05:55,089 INFO  [default]     325191
+2026-12-09 14:05:55,089 INFO  [default]     325199
+2026-12-09 14:05:55,089 INFO  [default]     349625
+2026-12-09 14:05:55,089 INFO  [default]     366333
+2026-12-09 14:05:55,089 INFO  [default]     391988
+2026-12-09 14:05:55,089 INFO  [default]     434674
+2026-12-09 14:05:55,089 INFO  [default]     434676
+2026-12-09 14:05:55,089 INFO  [default]     434680
+2026-12-09 14:05:55,089 INFO  [default]     434682
+2026-12-09 14:05:55,089 INFO  [default]     448966
+2026-12-09 14:05:55,089 INFO  [default]     448968
+2026-12-09 14:05:55,089 INFO  [default]     505794
+2026-12-09 14:05:55,089 INFO  [default]     575947
+2026-12-09 14:05:55,089 INFO  [default]     772158
+2026-12-09 14:05:55,089 INFO  [default]     772161
+2026-12-09 14:05:55,089 INFO  [default]     772163
+2026-12-09 14:05:55,089 INFO  [default]     835358
+2026-12-09 14:05:55,089 INFO  [default]     1053246
+2026-12-09 14:05:55,089 INFO  [default]     1059715
+2026-12-09 14:05:55,089 INFO  [default]     3613775
+2026-12-09 14:05:55,089 INFO  [default]     3613778
+2026-12-09 14:05:55,089 INFO  [default]     5925644
+2026-12-09 14:05:55,089 INFO  [default]     6146512
+2026-12-09 14:05:55,089 INFO  [default]     6146513
+2026-12-09 14:05:55,089 INFO  [default]     6146516
+2026-12-09 14:05:55,089 INFO  [default]     6146517
+2026-12-09 14:05:55,089 INFO  [default]     6146520
+2026-12-09 14:05:55,089 INFO  [default]     6146523
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID264117 with:
+2026-12-09 14:05:55,089 INFO  [default]     875924
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID50014 with:
+2026-12-09 14:05:55,089 INFO  [default]     826475
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID1080291 with:
+2026-12-09 14:05:55,089 INFO  [default]     1055359
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID842471 with:
+2026-12-09 14:05:55,089 INFO  [default]     4118324
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID342721 with:
+2026-12-09 14:05:55,089 INFO  [default]     277064
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID267980 with:
+2026-12-09 14:05:55,089 INFO  [default]     263938
+2026-12-09 14:05:55,089 INFO  [default]     267977
+2026-12-09 14:05:55,089 INFO  [default]     579473
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID267981 with:
+2026-12-09 14:05:55,089 INFO  [default]     79793
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID971918 with:
+2026-12-09 14:05:55,089 INFO  [default]     1003924
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID905428 with:
+2026-12-09 14:05:55,089 INFO  [default]     5223253
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID859140 with:
+2026-12-09 14:05:55,089 INFO  [default]     284367
+2026-12-09 14:05:55,089 INFO  [default]     596982
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID1076845 with:
+2026-12-09 14:05:55,089 INFO  [default]     339602
+2026-12-09 14:05:55,089 INFO  [default]     1022383
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID221208 with:
+2026-12-09 14:05:55,089 INFO  [default]     415588
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID787376 with:
+2026-12-09 14:05:55,089 INFO  [default]     828828
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID493731 with:
+2026-12-09 14:05:55,089 INFO  [default]     7067769
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID32051 with:
+2026-12-09 14:05:55,089 INFO  [default]     432482
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID217411 with:
+2026-12-09 14:05:55,089 INFO  [default]     467533
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID867388 with:
+2026-12-09 14:05:55,089 INFO  [default]     123718
+2026-12-09 14:05:55,089 INFO  [default]     800388
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID1047994 with:
+2026-12-09 14:05:55,089 INFO  [default]     145561
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID1047995 with:
+2026-12-09 14:05:55,089 INFO  [default]     5846388
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID665410 with:
+2026-12-09 14:05:55,089 INFO  [default]     7067840
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID756659 with:
+2026-12-09 14:05:55,089 INFO  [default]     5340352
+2026-12-09 14:05:55,089 INFO  [default]     5340354
+2026-12-09 14:05:55,089 INFO  [default] Exemplifying OTT-ID635025 with:
+2026-12-09 14:05:55,089 INFO  [default]     37373
+2026-12-09 14:05:55,089 INFO  [default]     37375
+2026-12-09 14:05:55,089 INFO  [default]     71984
+2026-12-09 14:05:55,089 INFO  [default]     80280
+2026-12-09 14:05:55,089 INFO  [default]     80281
+2026-12-09 14:05:55,089 INFO  [default]     103773
+2026-12-09 14:05:55,089 INFO  [default]     123718
+2026-12-09 14:05:55,089 INFO  [default]     145561
+2026-12-09 14:05:55,089 INFO  [default]     155028
+2026-12-09 14:05:55,089 INFO  [default]     155030
+2026-12-09 14:05:55,089 INFO  [default]     156729
+2026-12-09 14:05:55,089 INFO  [default]     156758
+2026-12-09 14:05:55,090 INFO  [default]     180047
+2026-12-09 14:05:55,090 INFO  [default]     180050
+2026-12-09 14:05:55,090 INFO  [default]     180053
+2026-12-09 14:05:55,090 INFO  [default]     190915
+2026-12-09 14:05:55,090 INFO  [default]     215186
+2026-12-09 14:05:55,090 INFO  [default]     217409
+2026-12-09 14:05:55,090 INFO  [default]     217412
+2026-12-09 14:05:55,090 INFO  [default]     263942
+2026-12-09 14:05:55,090 INFO  [default]     263944
+2026-12-09 14:05:55,090 INFO  [default]     316933
+2026-12-09 14:05:55,090 INFO  [default]     327527
+2026-12-09 14:05:55,090 INFO  [default]     353435
+2026-12-09 14:05:55,090 INFO  [default]     423033
+2026-12-09 14:05:55,090 INFO  [default]     460792
+2026-12-09 14:05:55,090 INFO  [default]     467533
+2026-12-09 14:05:55,090 INFO  [default]     505797
+2026-12-09 14:05:55,090 INFO  [default]     597927
+2026-12-09 14:05:55,090 INFO  [default]     610867
+2026-12-09 14:05:55,090 INFO  [default]     624281
+2026-12-09 14:05:55,090 INFO  [default]     626350
+2026-12-09 14:05:55,090 INFO  [default]     656402
+2026-12-09 14:05:55,090 INFO  [default]     656410
+2026-12-09 14:05:55,090 INFO  [default]     657546
+2026-12-09 14:05:55,090 INFO  [default]     657548
+2026-12-09 14:05:55,090 INFO  [default]     662126
+2026-12-09 14:05:55,090 INFO  [default]     662128
+2026-12-09 14:05:55,090 INFO  [default]     678436
+2026-12-09 14:05:55,090 INFO  [default]     678438
+2026-12-09 14:05:55,090 INFO  [default]     747752
+2026-12-09 14:05:55,090 INFO  [default]     747754
+2026-12-09 14:05:55,090 INFO  [default]     759458
+2026-12-09 14:05:55,090 INFO  [default]     766060
+2026-12-09 14:05:55,090 INFO  [default]     766062
+2026-12-09 14:05:55,090 INFO  [default]     766065
+2026-12-09 14:05:55,090 INFO  [default]     787393
+2026-12-09 14:05:55,090 INFO  [default]     800388
+2026-12-09 14:05:55,090 INFO  [default]     863506
+2026-12-09 14:05:55,090 INFO  [default]     867386
+2026-12-09 14:05:55,090 INFO  [default]     867408
+2026-12-09 14:05:55,090 INFO  [default]     880237
+2026-12-09 14:05:55,090 INFO  [default]     914898
+2026-12-09 14:05:55,090 INFO  [default]     994640
+2026-12-09 14:05:55,090 INFO  [default]     1052591
+2026-12-09 14:05:55,090 INFO  [default]     1052593
+2026-12-09 14:05:55,090 INFO  [default]     1052596
+2026-12-09 14:05:55,090 INFO  [default]     1052598
+2026-12-09 14:05:55,090 INFO  [default]     1094798
+2026-12-09 14:05:55,090 INFO  [default]     1097174
+2026-12-09 14:05:55,090 INFO  [default]     3614113
+2026-12-09 14:05:55,090 INFO  [default]     3614115
+2026-12-09 14:05:55,090 INFO  [default]     5340352
+2026-12-09 14:05:55,090 INFO  [default]     5340354
+2026-12-09 14:05:55,090 INFO  [default]     5846388
+2026-12-09 14:05:55,090 INFO  [default]     6146479
+2026-12-09 14:05:55,090 INFO  [default]     6146483
+2026-12-09 14:05:55,090 INFO  [default]     6146487
+2026-12-09 14:05:55,090 INFO  [default]     6146490
+2026-12-09 14:05:55,090 INFO  [default]     7067840
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID759857 with:
+2026-12-09 14:05:55,090 INFO  [default]     604409
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID759861 with:
+2026-12-09 14:05:55,090 INFO  [default]     604404
+2026-12-09 14:05:55,090 INFO  [default]     604407
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID1060468 with:
+2026-12-09 14:05:55,090 INFO  [default]     1060469
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID902783 with:
+2026-12-09 14:05:55,090 INFO  [default]     468429
+2026-12-09 14:05:55,090 INFO  [default]     505799
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID99583 with:
+2026-12-09 14:05:55,090 INFO  [default]     5223252
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID581454 with:
+2026-12-09 14:05:55,090 INFO  [default]     73572
+2026-12-09 14:05:55,090 INFO  [default]     75160
+2026-12-09 14:05:55,090 INFO  [default]     75163
+2026-12-09 14:05:55,090 INFO  [default]     75166
+2026-12-09 14:05:55,090 INFO  [default]     75168
+2026-12-09 14:05:55,090 INFO  [default]     75171
+2026-12-09 14:05:55,090 INFO  [default]     75192
+2026-12-09 14:05:55,090 INFO  [default]     75194
+2026-12-09 14:05:55,090 INFO  [default]     156176
+2026-12-09 14:05:55,090 INFO  [default]     164472
+2026-12-09 14:05:55,090 INFO  [default]     190912
+2026-12-09 14:05:55,090 INFO  [default]     232377
+2026-12-09 14:05:55,090 INFO  [default]     232381
+2026-12-09 14:05:55,090 INFO  [default]     391954
+2026-12-09 14:05:55,090 INFO  [default]     426050
+2026-12-09 14:05:55,090 INFO  [default]     432520
+2026-12-09 14:05:55,090 INFO  [default]     432527
+2026-12-09 14:05:55,090 INFO  [default]     432529
+2026-12-09 14:05:55,090 INFO  [default]     432531
+2026-12-09 14:05:55,090 INFO  [default]     432533
+2026-12-09 14:05:55,090 INFO  [default]     432535
+2026-12-09 14:05:55,090 INFO  [default]     451724
+2026-12-09 14:05:55,090 INFO  [default]     464407
+2026-12-09 14:05:55,090 INFO  [default]     464409
+2026-12-09 14:05:55,090 INFO  [default]     468429
+2026-12-09 14:05:55,090 INFO  [default]     505799
+2026-12-09 14:05:55,090 INFO  [default]     514588
+2026-12-09 14:05:55,090 INFO  [default]     514592
+2026-12-09 14:05:55,090 INFO  [default]     514602
+2026-12-09 14:05:55,090 INFO  [default]     514605
+2026-12-09 14:05:55,090 INFO  [default]     599538
+2026-12-09 14:05:55,090 INFO  [default]     599540
+2026-12-09 14:05:55,090 INFO  [default]     637419
+2026-12-09 14:05:55,090 INFO  [default]     652339
+2026-12-09 14:05:55,090 INFO  [default]     755426
+2026-12-09 14:05:55,090 INFO  [default]     846879
+2026-12-09 14:05:55,090 INFO  [default]     879091
+2026-12-09 14:05:55,090 INFO  [default]     1009283
+2026-12-09 14:05:55,090 INFO  [default]     1009284
+2026-12-09 14:05:55,090 INFO  [default]     1011473
+2026-12-09 14:05:55,090 INFO  [default]     1011486
+2026-12-09 14:05:55,090 INFO  [default]     1060477
+2026-12-09 14:05:55,090 INFO  [default]     1073068
+2026-12-09 14:05:55,090 INFO  [default]     3613554
+2026-12-09 14:05:55,090 INFO  [default]     5223252
+2026-12-09 14:05:55,090 INFO  [default]     5839514
+2026-12-09 14:05:55,090 INFO  [default]     6146405
+2026-12-09 14:05:55,090 INFO  [default]     7656300
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID351782 with:
+2026-12-09 14:05:55,090 INFO  [default]     167314
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID513426 with:
+2026-12-09 14:05:55,090 INFO  [default]     513423
+2026-12-09 14:05:55,090 INFO  [default]     556347
+2026-12-09 14:05:55,090 INFO  [default]     805986
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID289157 with:
+2026-12-09 14:05:55,090 INFO  [default]     9379
+2026-12-09 14:05:55,090 INFO  [default]     520999
+2026-12-09 14:05:55,090 INFO  [default]     521002
+2026-12-09 14:05:55,090 INFO  [default]     530708
+2026-12-09 14:05:55,090 INFO  [default]     635768
+2026-12-09 14:05:55,090 INFO  [default]     907486
+2026-12-09 14:05:55,090 INFO  [default]     907487
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID1039982 with:
+2026-12-09 14:05:55,090 INFO  [default]     62482
+2026-12-09 14:05:55,090 INFO  [default]     62485
+2026-12-09 14:05:55,090 INFO  [default]     62486
+2026-12-09 14:05:55,090 INFO  [default]     635755
+2026-12-09 14:05:55,090 INFO  [default]     635756
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID756131 with:
+2026-12-09 14:05:55,090 INFO  [default]     526954
+2026-12-09 14:05:55,090 INFO  [default]     526956
+2026-12-09 14:05:55,090 INFO  [default]     526957
+2026-12-09 14:05:55,090 INFO  [default]     526958
+2026-12-09 14:05:55,090 INFO  [default]     526959
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID401293 with:
+2026-12-09 14:05:55,090 INFO  [default]     526955
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID780066 with:
+2026-12-09 14:05:55,090 INFO  [default]     348442
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID927279 with:
+2026-12-09 14:05:55,090 INFO  [default]     873032
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID951266 with:
+2026-12-09 14:05:55,090 INFO  [default]     1030188
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID179313 with:
+2026-12-09 14:05:55,090 INFO  [default]     179312
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID269234 with:
+2026-12-09 14:05:55,090 INFO  [default]     503371
+2026-12-09 14:05:55,090 INFO  [default]     596426
+2026-12-09 14:05:55,090 INFO  [default] Exemplifying OTT-ID289151 with:
+2026-12-09 14:05:55,090 INFO  [default]     9379
+2026-12-09 14:05:55,090 INFO  [default]     50391
+2026-12-09 14:05:55,090 INFO  [default]     62481
+2026-12-09 14:05:55,090 INFO  [default]     62482
+2026-12-09 14:05:55,090 INFO  [default]     62485
+2026-12-09 14:05:55,090 INFO  [default]     62486
+2026-12-09 14:05:55,090 INFO  [default]     78017
+2026-12-09 14:05:55,090 INFO  [default]     78020
+2026-12-09 14:05:55,090 INFO  [default]     111030
+2026-12-09 14:05:55,090 INFO  [default]     120236
+2026-12-09 14:05:55,090 INFO  [default]     130223
+2026-12-09 14:05:55,090 INFO  [default]     130225
+2026-12-09 14:05:55,090 INFO  [default]     132184
+2026-12-09 14:05:55,090 INFO  [default]     136686
+2026-12-09 14:05:55,090 INFO  [default]     136687
+2026-12-09 14:05:55,090 INFO  [default]     136690
+2026-12-09 14:05:55,090 INFO  [default]     136691
+2026-12-09 14:05:55,090 INFO  [default]     153983
+2026-12-09 14:05:55,090 INFO  [default]     153984
+2026-12-09 14:05:55,090 INFO  [default]     167314
+2026-12-09 14:05:55,090 INFO  [default]     179312
+2026-12-09 14:05:55,090 INFO  [default]     201779
+2026-12-09 14:05:55,090 INFO  [default]     201782
+2026-12-09 14:05:55,090 INFO  [default]     201785
+2026-12-09 14:05:55,090 INFO  [default]     218135
+2026-12-09 14:05:55,090 INFO  [default]     218136
+2026-12-09 14:05:55,090 INFO  [default]     218139
+2026-12-09 14:05:55,090 INFO  [default]     218140
+2026-12-09 14:05:55,090 INFO  [default]     218141
+2026-12-09 14:05:55,090 INFO  [default]     218142
+2026-12-09 14:05:55,090 INFO  [default]     227303
+2026-12-09 14:05:55,090 INFO  [default]     227307
+2026-12-09 14:05:55,090 INFO  [default]     227308
+2026-12-09 14:05:55,090 INFO  [default]     227309
+2026-12-09 14:05:55,090 INFO  [default]     238431
+2026-12-09 14:05:55,090 INFO  [default]     248893
+2026-12-09 14:05:55,090 INFO  [default]     248894
+2026-12-09 14:05:55,090 INFO  [default]     248895
+2026-12-09 14:05:55,090 INFO  [default]     267994
+2026-12-09 14:05:55,090 INFO  [default]     269230
+2026-12-09 14:05:55,090 INFO  [default]     269233
+2026-12-09 14:05:55,090 INFO  [default]     270258
+2026-12-09 14:05:55,090 INFO  [default]     289162
+2026-12-09 14:05:55,090 INFO  [default]     295631
+2026-12-09 14:05:55,090 INFO  [default]     295643
+2026-12-09 14:05:55,090 INFO  [default]     296450
+2026-12-09 14:05:55,090 INFO  [default]     341452
+2026-12-09 14:05:55,090 INFO  [default]     348435
+2026-12-09 14:05:55,090 INFO  [default]     348438
+2026-12-09 14:05:55,090 INFO  [default]     348440
+2026-12-09 14:05:55,090 INFO  [default]     348442
+2026-12-09 14:05:55,090 INFO  [default]     351785
+2026-12-09 14:05:55,090 INFO  [default]     351787
+2026-12-09 14:05:55,090 INFO  [default]     351792
+2026-12-09 14:05:55,090 INFO  [default]     352930
+2026-12-09 14:05:55,090 INFO  [default]     353066
+2026-12-09 14:05:55,090 INFO  [default]     362821
+2026-12-09 14:05:55,090 INFO  [default]     375137
+2026-12-09 14:05:55,090 INFO  [default]     393952
+2026-12-09 14:05:55,090 INFO  [default]     393959
+2026-12-09 14:05:55,090 INFO  [default]     401290
+2026-12-09 14:05:55,090 INFO  [default]     401295
+2026-12-09 14:05:55,090 INFO  [default]     431860
+2026-12-09 14:05:55,090 INFO  [default]     456416
+2026-12-09 14:05:55,090 INFO  [default]     456419
+2026-12-09 14:05:55,090 INFO  [default]     456526
+2026-12-09 14:05:55,090 INFO  [default]     459982
+2026-12-09 14:05:55,090 INFO  [default]     467634
+2026-12-09 14:05:55,090 INFO  [default]     471374
+2026-12-09 14:05:55,090 INFO  [default]     485774
+2026-12-09 14:05:55,090 INFO  [default]     493740
+2026-12-09 14:05:55,090 INFO  [default]     498257
+2026-12-09 14:05:55,090 INFO  [default]     498259
+2026-12-09 14:05:55,090 INFO  [default]     503371
+2026-12-09 14:05:55,090 INFO  [default]     513416
+2026-12-09 14:05:55,090 INFO  [default]     513419
+2026-12-09 14:05:55,090 INFO  [default]     513423
+2026-12-09 14:05:55,090 INFO  [default]     513447
+2026-12-09 14:05:55,090 INFO  [default]     513451
+2026-12-09 14:05:55,090 INFO  [default]     520999
+2026-12-09 14:05:55,090 INFO  [default]     521002
+2026-12-09 14:05:55,090 INFO  [default]     526954
+2026-12-09 14:05:55,090 INFO  [default]     526955
+2026-12-09 14:05:55,090 INFO  [default]     526956
+2026-12-09 14:05:55,090 INFO  [default]     526957
+2026-12-09 14:05:55,090 INFO  [default]     526958
+2026-12-09 14:05:55,090 INFO  [default]     526959
+2026-12-09 14:05:55,090 INFO  [default]     530708
+2026-12-09 14:05:55,090 INFO  [default]     534168
+2026-12-09 14:05:55,090 INFO  [default]     534169
+2026-12-09 14:05:55,090 INFO  [default]     534170
+2026-12-09 14:05:55,090 INFO  [default]     534178
+2026-12-09 14:05:55,090 INFO  [default]     546391
+2026-12-09 14:05:55,090 INFO  [default]     546392
+2026-12-09 14:05:55,090 INFO  [default]     546394
+2026-12-09 14:05:55,090 INFO  [default]     546395
+2026-12-09 14:05:55,090 INFO  [default]     556347
+2026-12-09 14:05:55,090 INFO  [default]     565586
+2026-12-09 14:05:55,090 INFO  [default]     565588
+2026-12-09 14:05:55,090 INFO  [default]     565590
+2026-12-09 14:05:55,090 INFO  [default]     569768
+2026-12-09 14:05:55,090 INFO  [default]     587100
+2026-12-09 14:05:55,090 INFO  [default]     596426
+2026-12-09 14:05:55,090 INFO  [default]     596437
+2026-12-09 14:05:55,090 INFO  [default]     596443
+2026-12-09 14:05:55,090 INFO  [default]     599548
+2026-12-09 14:05:55,090 INFO  [default]     605658
+2026-12-09 14:05:55,090 INFO  [default]     626271
+2026-12-09 14:05:55,090 INFO  [default]     633519
+2026-12-09 14:05:55,090 INFO  [default]     635755
+2026-12-09 14:05:55,090 INFO  [default]     635756
+2026-12-09 14:05:55,090 INFO  [default]     635768
+2026-12-09 14:05:55,090 INFO  [default]     655347
+2026-12-09 14:05:55,090 INFO  [default]     655351
+2026-12-09 14:05:55,090 INFO  [default]     658352
+2026-12-09 14:05:55,090 INFO  [default]     658353
+2026-12-09 14:05:55,090 INFO  [default]     658354
+2026-12-09 14:05:55,090 INFO  [default]     658357
+2026-12-09 14:05:55,090 INFO  [default]     658640
+2026-12-09 14:05:55,090 INFO  [default]     688667
+2026-12-09 14:05:55,090 INFO  [default]     690455
+2026-12-09 14:05:55,090 INFO  [default]     756132
+2026-12-09 14:05:55,090 INFO  [default]     756133
+2026-12-09 14:05:55,090 INFO  [default]     756134
+2026-12-09 14:05:55,090 INFO  [default]     756141
+2026-12-09 14:05:55,090 INFO  [default]     758569
+2026-12-09 14:05:55,090 INFO  [default]     761775
+2026-12-09 14:05:55,090 INFO  [default]     761780
+2026-12-09 14:05:55,090 INFO  [default]     780063
+2026-12-09 14:05:55,090 INFO  [default]     780064
+2026-12-09 14:05:55,090 INFO  [default]     792611
+2026-12-09 14:05:55,090 INFO  [default]     792612
+2026-12-09 14:05:55,091 INFO  [default]     792613
+2026-12-09 14:05:55,091 INFO  [default]     801225
+2026-12-09 14:05:55,091 INFO  [default]     805974
+2026-12-09 14:05:55,091 INFO  [default]     805976
+2026-12-09 14:05:55,091 INFO  [default]     805978
+2026-12-09 14:05:55,091 INFO  [default]     805981
+2026-12-09 14:05:55,091 INFO  [default]     805983
+2026-12-09 14:05:55,091 INFO  [default]     805986
+2026-12-09 14:05:55,091 INFO  [default]     823391
+2026-12-09 14:05:55,091 INFO  [default]     842058
+2026-12-09 14:05:55,091 INFO  [default]     842061
+2026-12-09 14:05:55,091 INFO  [default]     842098
+2026-12-09 14:05:55,091 INFO  [default]     856227
+2026-12-09 14:05:55,091 INFO  [default]     856239
+2026-12-09 14:05:55,091 INFO  [default]     857633
+2026-12-09 14:05:55,091 INFO  [default]     860216
+2026-12-09 14:05:55,091 INFO  [default]     860220
+2026-12-09 14:05:55,091 INFO  [default]     873028
+2026-12-09 14:05:55,091 INFO  [default]     873030
+2026-12-09 14:05:55,091 INFO  [default]     873032
+2026-12-09 14:05:55,091 INFO  [default]     876514
+2026-12-09 14:05:55,091 INFO  [default]     894926
+2026-12-09 14:05:55,091 INFO  [default]     894971
+2026-12-09 14:05:55,091 INFO  [default]     895014
+2026-12-09 14:05:55,091 INFO  [default]     900091
+2026-12-09 14:05:55,091 INFO  [default]     907486
+2026-12-09 14:05:55,091 INFO  [default]     907487
+2026-12-09 14:05:55,091 INFO  [default]     927292
+2026-12-09 14:05:55,091 INFO  [default]     941570
+2026-12-09 14:05:55,091 INFO  [default]     941606
+2026-12-09 14:05:55,091 INFO  [default]     958288
+2026-12-09 14:05:55,091 INFO  [default]     981722
+2026-12-09 14:05:55,091 INFO  [default]     981726
+2026-12-09 14:05:55,091 INFO  [default]     989361
+2026-12-09 14:05:55,091 INFO  [default]     992663
+2026-12-09 14:05:55,091 INFO  [default]     1011474
+2026-12-09 14:05:55,091 INFO  [default]     1016359
+2026-12-09 14:05:55,091 INFO  [default]     1030188
+2026-12-09 14:05:55,091 INFO  [default]     1039980
+2026-12-09 14:05:55,091 INFO  [default]     1039987
+2026-12-09 14:05:55,091 INFO  [default]     1044422
+2026-12-09 14:05:55,091 INFO  [default]     1060472
+2026-12-09 14:05:55,091 INFO  [default]     1060474
+2026-12-09 14:05:55,091 INFO  [default]     1060475
+2026-12-09 14:05:55,091 INFO  [default]     1066070
+2026-12-09 14:05:55,091 INFO  [default]     1066076
+2026-12-09 14:05:55,091 INFO  [default]     1074690
+2026-12-09 14:05:55,091 INFO  [default]     1080435
+2026-12-09 14:05:55,091 INFO  [default]     1083027
+2026-12-09 14:05:55,091 INFO  [default]     3613603
+2026-12-09 14:05:55,091 INFO  [default]     3613605
+2026-12-09 14:05:55,091 INFO  [default]     3613606
+2026-12-09 14:05:55,091 INFO  [default]     3613607
+2026-12-09 14:05:55,091 INFO  [default]     4118395
+2026-12-09 14:05:55,091 INFO  [default]     5223251
+2026-12-09 14:05:55,091 INFO  [default]     5555347
+2026-12-09 14:05:55,091 INFO  [default]     5555348
+2026-12-09 14:05:55,091 INFO  [default]     5555349
+2026-12-09 14:05:55,091 INFO  [default]     5555350
+2026-12-09 14:05:55,091 INFO  [default]     6146457
+2026-12-09 14:05:55,091 INFO  [default]     6146466
+2026-12-09 14:05:55,091 INFO  [default]     6146467
+2026-12-09 14:05:55,091 INFO  [default]     6146468
+2026-12-09 14:05:55,091 INFO  [default]     6146469
+2026-12-09 14:05:55,091 INFO  [default]     6146470
+2026-12-09 14:05:55,091 INFO  [default]     6146471
+2026-12-09 14:05:55,091 INFO  [default]     6521392
+2026-12-09 14:05:55,091 INFO  [default]     6521393
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID1018272 with:
+2026-12-09 14:05:55,091 INFO  [default]     215195
+2026-12-09 14:05:55,091 INFO  [default]     342726
+2026-12-09 14:05:55,091 INFO  [default]     498178
+2026-12-09 14:05:55,091 INFO  [default]     539628
+2026-12-09 14:05:55,091 INFO  [default]     648835
+2026-12-09 14:05:55,091 INFO  [default]     787378
+2026-12-09 14:05:55,091 INFO  [default]     1073070
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID579474 with:
+2026-12-09 14:05:55,091 INFO  [default]     3614036
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID1018309 with:
+2026-12-09 14:05:55,091 INFO  [default]     6795
+2026-12-09 14:05:55,091 INFO  [default]     120203
+2026-12-09 14:05:55,091 INFO  [default]     120205
+2026-12-09 14:05:55,091 INFO  [default]     120209
+2026-12-09 14:05:55,091 INFO  [default]     120212
+2026-12-09 14:05:55,091 INFO  [default]     120235
+2026-12-09 14:05:55,091 INFO  [default]     190917
+2026-12-09 14:05:55,091 INFO  [default]     3614036
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID759858 with:
+2026-12-09 14:05:55,091 INFO  [default]     6146435
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID867405 with:
+2026-12-09 14:05:55,091 INFO  [default]     6146439
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID554238 with:
+2026-12-09 14:05:55,091 INFO  [default]     6146440
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID292475 with:
+2026-12-09 14:05:55,091 INFO  [default]     167316
+2026-12-09 14:05:55,091 INFO  [default]     342713
+2026-12-09 14:05:55,091 INFO  [default]     554240
+2026-12-09 14:05:55,091 INFO  [default]     554242
+2026-12-09 14:05:55,091 INFO  [default]     554244
+2026-12-09 14:05:55,091 INFO  [default]     554248
+2026-12-09 14:05:55,091 INFO  [default]     994100
+2026-12-09 14:05:55,091 INFO  [default]     6146435
+2026-12-09 14:05:55,091 INFO  [default]     6146439
+2026-12-09 14:05:55,091 INFO  [default]     6146440
+2026-12-09 14:05:55,091 INFO  [default] Exemplifying OTT-ID813048 with:
+2026-12-09 14:05:55,091 INFO  [default]     289141
+2026-12-09 14:05:55,091 INFO  [default]     289146
+2026-12-09 14:05:55,091 INFO  [default]     289149
+2026-12-09 14:05:55,091 INFO  [default]     539631
+2026-12-09 14:05:55,091 INFO  [default]     4118407
+2026-12-09 14:05:55,091 INFO  [default] writing "exemplified_phylo/taxonomy.tre"
+2026-12-09 14:05:55,092 INFO  [default] writing "exemplified_phylo/tree_ot_3304@tree2.tre"
+2026-12-09 14:05:55,092 INFO  [default] writing "exemplified_phylo/tree_ot_3304@tree1.tre"
+2026-12-09 14:05:55,092 INFO  [default] writing "exemplified_phylo/tree_ot_3305@tree3.tre"
+2026-12-09 14:05:55,092 INFO  [default] writing "exemplified_phylo/tree_ot_3372@tree1.tre"
+2026-12-09 14:05:55,092 INFO  [default] writing "exemplified_phylo/tree_ot_2251@tree3.tre"
+2026-12-09 14:05:55,092 INFO  [default] writing "exemplified_phylo/tree_ot_2250@tree1.tre"
+2026-12-09 14:05:55,093 INFO  [default] writing "exemplified_phylo/tree_ot_1409@Tr87541.tre"
+2026-12-09 14:05:55,093 INFO  [default] writing "exemplified_phylo/tree_ot_254@Tr87680.tre"
+2026-12-09 14:05:55,094 INFO  [default] writing "exemplified_phylo/tree_ot_2252@tree1.tre"
+2026-12-09 14:05:55,094 INFO  [default] writing "exemplified_phylo/tree_ot_2247@tree1.tre"
+2026-12-09 14:05:55,094 INFO  [default] writing "exemplified_phylo/tree_pg_1634@tree3303.tre"
+2026-12-09 14:05:55,095 INFO  [default] writing "exemplified_phylo/tree_pg_2401@tree6387.tre"
+2026-12-09 14:05:55,095 INFO  [default] writing "exemplified_phylo/tree_ot_3307@tree2.tre"
+2026-12-09 14:05:55,096 INFO  [default] writing "exemplified_phylo/tree_ot_1990@tree1.tre"
+2026-12-09 14:05:56,600 INFO  [default] reading "exemplified_phylo/taxonomy.tre"...
+2026-12-09 14:05:58,112 INFO  [default] reading "exemplified_phylo/taxonomy.tre"...
+2026-12-09 14:05:58,115 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_3304@tree2.tre"...
+2026-12-09 14:05:58,115 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_3304@tree1.tre"...
+2026-12-09 14:05:58,115 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_3305@tree3.tre"...
+2026-12-09 14:05:58,115 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_3372@tree1.tre"...
+2026-12-09 14:05:58,116 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_2251@tree3.tre"...
+2026-12-09 14:05:58,116 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_2250@tree1.tre"...
+2026-12-09 14:05:58,116 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_1409@Tr87541.tre"...
+2026-12-09 14:05:58,118 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_254@Tr87680.tre"...
+2026-12-09 14:05:58,129 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_2252@tree1.tre"...
+2026-12-09 14:05:58,129 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_2247@tree1.tre"...
+2026-12-09 14:05:58,129 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_pg_1634@tree3303.tre"...
+2026-12-09 14:05:58,136 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_pg_2401@tree6387.tre"...
+2026-12-09 14:05:58,147 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_3307@tree2.tre"...
+2026-12-09 14:05:58,159 INFO  [default] reading "/home/deploy/synthesis/custom_synth_scratch/results/snacktavish_bats_574724_tmp9osx7q47/exemplified_phylo/tree_ot_1990@tree1.tre"...
+2026-12-09 14:05:58,174 INFO  [default]  exportOrCollapse for ott60264 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,174 INFO  [default]     Contested
+2026-12-09 14:05:58,174 INFO  [default]  exportOrCollapse for ott10725 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,174 INFO  [default]     Contested
+2026-12-09 14:05:58,174 INFO  [default]  exportOrCollapse for ott113370 outdegree = 3 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,174 INFO  [default]     Contested
+2026-12-09 14:05:58,174 INFO  [default]  exportOrCollapse for ott687487 outdegree = 4 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,174 INFO  [default]     Contested
+2026-12-09 14:05:58,174 INFO  [default]  exportOrCollapse for ott687488 outdegree = 6 numLoopTrees = 4 numLoops = 7
+2026-12-09 14:05:58,174 INFO  [default]     Uncontested
+2026-12-09 14:05:58,174 INFO  [default]      exporting ott687488  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,174 INFO  [default]      exporting ott687488  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,174 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 687488
+
+2026-12-09 14:05:58,174 INFO  [default]      exporting ott687488  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,174 INFO  [default]      exporting ott687488  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,174 INFO  [default]      exporting ott687488  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,174 INFO  [default]      exporting ott687488  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,175 INFO  [default]  exportOrCollapse for ott192009 outdegree = 8 numLoopTrees = 4 numLoops = 8
+2026-12-09 14:05:58,175 INFO  [default]     Contested
+2026-12-09 14:05:58,175 INFO  [default]  exportOrCollapse for ott89718 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,175 INFO  [default]     Uncontested
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott89718  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,175 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 89718
+
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott89718  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott89718  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott89718  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott89718  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,175 INFO  [default]  exportOrCollapse for ott113374 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,175 INFO  [default]     Uncontested
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott113374  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,175 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 113374
+
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott113374  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott113374  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott113374  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,175 INFO  [default]      exporting ott113374  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,176 INFO  [default]  exportOrCollapse for ott1034143 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,176 INFO  [default]     Contested
+2026-12-09 14:05:58,176 INFO  [default]  exportOrCollapse for ott813030 outdegree = 46 numLoopTrees = 5 numLoops = 121
+2026-12-09 14:05:58,176 INFO  [default]     Contested
+2026-12-09 14:05:58,176 INFO  [default]  exportOrCollapse for ott505512 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,176 INFO  [default]     Contested
+2026-12-09 14:05:58,176 INFO  [default]  exportOrCollapse for ott824869 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,176 INFO  [default]     Uncontested
+2026-12-09 14:05:58,176 INFO  [default]      exporting ott824869  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,176 INFO  [default]      exporting ott824869  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,176 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 824869
+
+2026-12-09 14:05:58,176 INFO  [default]      exporting ott824869  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,176 INFO  [default]      exporting ott824869  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,176 INFO  [default]      exporting ott824869  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,176 INFO  [default]      exporting ott824869  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,176 INFO  [default]  exportOrCollapse for ott635024 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,177 INFO  [default]     Uncontested
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott635024  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott635024  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,177 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 635024
+
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott635024  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott635024  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott635024  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott635024  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,177 INFO  [default]  exportOrCollapse for ott113367 outdegree = 4 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,177 INFO  [default]     Contested
+2026-12-09 14:05:58,177 INFO  [default]  exportOrCollapse for ott956035 outdegree = 6 numLoopTrees = 5 numLoops = 8
+2026-12-09 14:05:58,177 INFO  [default]     Contested
+2026-12-09 14:05:58,177 INFO  [default]  exportOrCollapse for ott687492 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,177 INFO  [default]     Uncontested
+2026-12-09 14:05:58,177 INFO  [default] Resolving treeIndex = 7 name = tree_ot_254@Tr87680.tre for OTT 687492
+
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott687492  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,177 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 687492
+
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott687492  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott687492  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,177 INFO  [default] Resolving treeIndex = 13 name = tree_ot_1990@tree1.tre for OTT 687492
+
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott687492  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,177 INFO  [default]      exporting ott687492  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,178 INFO  [default]  exportOrCollapse for ott558425 outdegree = 5 numLoopTrees = 4 numLoops = 9
+2026-12-09 14:05:58,178 INFO  [default]     Uncontested
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott558425  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott558425  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,178 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 558425
+
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott558425  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott558425  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott558425  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott558425  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,178 INFO  [default]  exportOrCollapse for ott687498 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,178 INFO  [default]     Uncontested
+2026-12-09 14:05:58,178 INFO  [default]      exporting ott687498  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott687498  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,179 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 687498
+
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott687498  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott687498  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott687498  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott687498  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,179 INFO  [default]  exportOrCollapse for ott956038 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,179 INFO  [default]     Contested
+2026-12-09 14:05:58,179 INFO  [default]  exportOrCollapse for ott956034 outdegree = 8 numLoopTrees = 5 numLoops = 12
+2026-12-09 14:05:58,179 INFO  [default]     Contested
+2026-12-09 14:05:58,179 INFO  [default]  exportOrCollapse for ott988790 outdegree = 6 numLoopTrees = 4 numLoops = 9
+2026-12-09 14:05:58,179 INFO  [default]     Contested
+2026-12-09 14:05:58,179 INFO  [default]  exportOrCollapse for ott37733 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,179 INFO  [default]     Contested
+2026-12-09 14:05:58,179 INFO  [default]  exportOrCollapse for ott164525 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,179 INFO  [default]     Uncontested
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott164525  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,179 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 164525
+
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott164525  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott164525  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott164525  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,179 INFO  [default]      exporting ott164525  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,180 INFO  [default]  exportOrCollapse for ott268705 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,180 INFO  [default]     Uncontested
+2026-12-09 14:05:58,180 INFO  [default]      exporting ott268705  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,180 INFO  [default]      exporting ott268705  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,180 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 268705
+
+2026-12-09 14:05:58,180 INFO  [default]      exporting ott268705  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,180 INFO  [default]      exporting ott268705  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,180 INFO  [default]      exporting ott268705  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,180 INFO  [default]      exporting ott268705  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,181 INFO  [default]  exportOrCollapse for ott558419 outdegree = 4 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,181 INFO  [default]     Contested
+2026-12-09 14:05:58,181 INFO  [default]  exportOrCollapse for ott574740 outdegree = 4 numLoopTrees = 3 numLoops = 5
+2026-12-09 14:05:58,181 INFO  [default]     Contested
+2026-12-09 14:05:58,181 INFO  [default]  exportOrCollapse for ott611442 outdegree = 7 numLoopTrees = 4 numLoops = 17
+2026-12-09 14:05:58,181 INFO  [default]     Uncontested
+2026-12-09 14:05:58,181 INFO  [default]      exporting ott611442  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,181 INFO  [default]      exporting ott611442  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,181 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 611442
+
+2026-12-09 14:05:58,181 INFO  [default]      exporting ott611442  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,181 INFO  [default]      exporting ott611442  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,181 INFO  [default]      exporting ott611442  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,181 INFO  [default]      exporting ott611442  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,181 INFO  [default]  exportOrCollapse for ott813034 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,181 INFO  [default]     Contested
+2026-12-09 14:05:58,181 INFO  [default]  exportOrCollapse for ott813038 outdegree = 8 numLoopTrees = 5 numLoops = 16
+2026-12-09 14:05:58,181 INFO  [default]     Contested
+2026-12-09 14:05:58,182 INFO  [default]  exportOrCollapse for ott37734 outdegree = 99 numLoopTrees = 5 numLoops = 233
+2026-12-09 14:05:58,182 INFO  [default]     Contested
+2026-12-09 14:05:58,182 INFO  [default]  exportOrCollapse for ott663915 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,182 INFO  [default]     Uncontested
+2026-12-09 14:05:58,182 INFO  [default]      exporting ott663915  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,182 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 663915
+
+2026-12-09 14:05:58,182 INFO  [default]      exporting ott663915  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,182 INFO  [default]      exporting ott663915  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,182 INFO  [default]      exporting ott663915  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,182 INFO  [default]      exporting ott663915  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,183 INFO  [default]  exportOrCollapse for ott754606 outdegree = 115 numLoopTrees = 6 numLoops = 370
+2026-12-09 14:05:58,183 INFO  [default]     Contested
+2026-12-09 14:05:58,183 INFO  [default]  exportOrCollapse for ott6788 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,183 INFO  [default]     Uncontested
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,183 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 6788
+
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,183 INFO  [default]      exporting ott6788  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,184 INFO  [default]  exportOrCollapse for ott127239 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,184 INFO  [default]     Contested
+2026-12-09 14:05:58,184 INFO  [default]  exportOrCollapse for ott238418 outdegree = 6 numLoopTrees = 2 numLoops = 3
+2026-12-09 14:05:58,184 INFO  [default]     Contested
+2026-12-09 14:05:58,184 INFO  [default]  exportOrCollapse for ott417717 outdegree = 11 numLoopTrees = 4 numLoops = 6
+2026-12-09 14:05:58,184 INFO  [default]     Contested
+2026-12-09 14:05:58,184 INFO  [default]  exportOrCollapse for ott1015445 outdegree = 5 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,184 INFO  [default]     Contested
+2026-12-09 14:05:58,184 INFO  [default]  exportOrCollapse for ott171155 outdegree = 4 numLoopTrees = 4 numLoops = 5
+2026-12-09 14:05:58,184 INFO  [default]     Uncontested
+2026-12-09 14:05:58,184 INFO  [default]      exporting ott171155  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,184 INFO  [default]      exporting ott171155  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,184 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 171155
+
+2026-12-09 14:05:58,184 INFO  [default]      exporting ott171155  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,184 INFO  [default]      exporting ott171155  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,184 INFO  [default]      exporting ott171155  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,184 INFO  [default]      exporting ott171155  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,185 INFO  [default]  exportOrCollapse for ott300977 outdegree = 3 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,185 INFO  [default]     Uncontested
+2026-12-09 14:05:58,185 INFO  [default]      exporting ott300977  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,185 INFO  [default]      exporting ott300977  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,185 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 300977
+
+2026-12-09 14:05:58,185 INFO  [default]      exporting ott300977  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,185 INFO  [default] Resolving treeIndex = 12 name = tree_ot_3307@tree2.tre for OTT 300977
+
+2026-12-09 14:05:58,185 INFO  [default]      exporting ott300977  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,185 INFO  [default]      exporting ott300977  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,185 INFO  [default]      exporting ott300977  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,186 INFO  [default]  exportOrCollapse for ott301605 outdegree = 15 numLoopTrees = 2 numLoops = 11
+2026-12-09 14:05:58,186 INFO  [default]     Contested
+2026-12-09 14:05:58,186 INFO  [default]  exportOrCollapse for ott266856 outdegree = 6 numLoopTrees = 3 numLoops = 4
+2026-12-09 14:05:58,186 INFO  [default]     Contested
+2026-12-09 14:05:58,186 INFO  [default]  exportOrCollapse for ott705008 outdegree = 4 numLoopTrees = 3 numLoops = 5
+2026-12-09 14:05:58,186 INFO  [default]     Uncontested
+2026-12-09 14:05:58,186 INFO  [default]      exporting ott705008  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,186 INFO  [default]      exporting ott705008  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,186 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 705008
+
+2026-12-09 14:05:58,186 INFO  [default]      exporting ott705008  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,186 INFO  [default]      exporting ott705008  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,186 INFO  [default]      exporting ott705008  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,186 INFO  [default]      exporting ott705008  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,187 INFO  [default]  exportOrCollapse for ott539630 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,187 INFO  [default]     Contested
+2026-12-09 14:05:58,187 INFO  [default]  exportOrCollapse for ott825957 outdegree = 12 numLoopTrees = 4 numLoops = 27
+2026-12-09 14:05:58,187 INFO  [default]     Contested
+2026-12-09 14:05:58,187 INFO  [default]  exportOrCollapse for ott238416 outdegree = 67 numLoopTrees = 6 numLoops = 179
+2026-12-09 14:05:58,187 INFO  [default]     Contested
+2026-12-09 14:05:58,187 INFO  [default]  exportOrCollapse for ott10326 outdegree = 6 numLoopTrees = 1 numLoops = 2
+2026-12-09 14:05:58,187 INFO  [default]     Uncontested
+2026-12-09 14:05:58,187 INFO  [default]      exporting ott10326  treeIndex = 3 name = tree_ot_3372@tree1.tre
+2026-12-09 14:05:58,187 INFO  [default]      exporting ott10326  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,187 INFO  [default]      exporting ott10326  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,187 INFO  [default]      exporting ott10326  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,187 INFO  [default]      exporting ott10326  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,188 INFO  [default]  exportOrCollapse for ott1055363 outdegree = 6 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,188 INFO  [default]     Contested
+2026-12-09 14:05:58,188 INFO  [default]  exportOrCollapse for ott957357 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,188 INFO  [default]     Contested
+2026-12-09 14:05:58,188 INFO  [default]  exportOrCollapse for ott15443 outdegree = 6 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,188 INFO  [default]     Contested
+2026-12-09 14:05:58,188 INFO  [default]  exportOrCollapse for ott10727 outdegree = 38 numLoopTrees = 7 numLoops = 52
+2026-12-09 14:05:58,188 INFO  [default]     Contested
+2026-12-09 14:05:58,188 INFO  [default]  exportOrCollapse for ott673514 outdegree = 3 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,188 INFO  [default]     Uncontested
+2026-12-09 14:05:58,188 INFO  [default]      exporting ott673514  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott673514  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott673514  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott673514  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott673514  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,189 INFO  [default]  exportOrCollapse for ott113463 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,189 INFO  [default]     Uncontested
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott113463  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott113463  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott113463  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott113463  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott113463  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,189 INFO  [default]      exporting ott113463  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,190 INFO  [default]  exportOrCollapse for ott238415 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,190 INFO  [default]     Uncontested
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 3 name = tree_ot_3372@tree1.tre
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,190 INFO  [default]      exporting ott238415  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,191 INFO  [default]  exportOrCollapse for ott342710 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,191 INFO  [default]     Contested
+2026-12-09 14:05:58,191 INFO  [default]  exportOrCollapse for ott342715 outdegree = 4 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,191 INFO  [default]     Contested
+2026-12-09 14:05:58,191 INFO  [default]  exportOrCollapse for ott407052 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,191 INFO  [default]     Uncontested
+2026-12-09 14:05:58,191 INFO  [default] Resolving treeIndex = 0 name = tree_ot_3304@tree2.tre for OTT 407052
+
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,191 INFO  [default] Resolving treeIndex = 7 name = tree_ot_254@Tr87680.tre for OTT 407052
+
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,191 INFO  [default] Resolving treeIndex = 8 name = tree_ot_2252@tree1.tre for OTT 407052
+
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 8 name = tree_ot_2252@tree1.tre
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,191 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 407052
+
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,191 INFO  [default] Resolving treeIndex = 12 name = tree_ot_3307@tree2.tre for OTT 407052
+
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,191 INFO  [default] Resolving treeIndex = 13 name = tree_ot_1990@tree1.tre for OTT 407052
+
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,191 INFO  [default]      exporting ott407052  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,192 INFO  [default]  exportOrCollapse for ott1080286 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,192 INFO  [default]     Contested
+2026-12-09 14:05:58,192 INFO  [default]  exportOrCollapse for ott238419 outdegree = 109 numLoopTrees = 9 numLoops = 393
+2026-12-09 14:05:58,192 INFO  [default]     Contested
+2026-12-09 14:05:58,193 INFO  [default]  exportOrCollapse for ott447954 outdegree = 5 numLoopTrees = 3 numLoops = 6
+2026-12-09 14:05:58,193 INFO  [default]     Uncontested
+2026-12-09 14:05:58,193 INFO  [default]      exporting ott447954  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,193 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 447954
+
+2026-12-09 14:05:58,193 INFO  [default]      exporting ott447954  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,193 INFO  [default]      exporting ott447954  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,193 INFO  [default]      exporting ott447954  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,193 INFO  [default]      exporting ott447954  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,194 INFO  [default]  exportOrCollapse for ott286101 outdegree = 13 numLoopTrees = 4 numLoops = 13
+2026-12-09 14:05:58,194 INFO  [default]     Contested
+2026-12-09 14:05:58,194 INFO  [default]  exportOrCollapse for ott7067847 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,194 INFO  [default]     Contested
+2026-12-09 14:05:58,194 INFO  [default]  exportOrCollapse for ott7067853 outdegree = 3 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,194 INFO  [default]     Contested
+2026-12-09 14:05:58,194 INFO  [default]  exportOrCollapse for ott11533 outdegree = 4 numLoopTrees = 3 numLoops = 3
+2026-12-09 14:05:58,194 INFO  [default]     Uncontested
+2026-12-09 14:05:58,194 INFO  [default]      exporting ott11533  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,194 INFO  [default]      exporting ott11533  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,194 INFO  [default]      exporting ott11533  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,194 INFO  [default]      exporting ott11533  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,194 INFO  [default]      exporting ott11533  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,194 INFO  [default]      exporting ott11533  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,195 INFO  [default]  exportOrCollapse for ott238425 outdegree = 4 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,195 INFO  [default]     Contested
+2026-12-09 14:05:58,195 INFO  [default]  exportOrCollapse for ott7067865 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,195 INFO  [default]     Contested
+2026-12-09 14:05:58,195 INFO  [default]  exportOrCollapse for ott846399 outdegree = 34 numLoopTrees = 6 numLoops = 86
+2026-12-09 14:05:58,195 INFO  [default]     Uncontested
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,196 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 846399
+
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,196 INFO  [default]      exporting ott846399  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,198 INFO  [default]  exportOrCollapse for ott505793 outdegree = 4 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,198 INFO  [default]     Uncontested
+2026-12-09 14:05:58,198 INFO  [default]      exporting ott505793  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,198 INFO  [default]      exporting ott505793  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,198 INFO  [default]      exporting ott505793  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,198 INFO  [default]      exporting ott505793  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,198 INFO  [default]      exporting ott505793  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,199 INFO  [default]  exportOrCollapse for ott505805 outdegree = 5 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,199 INFO  [default]     Contested
+2026-12-09 14:05:58,199 INFO  [default]  exportOrCollapse for ott867401 outdegree = 8 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,199 INFO  [default]     Contested
+2026-12-09 14:05:58,199 INFO  [default]  exportOrCollapse for ott905048 outdegree = 6 numLoopTrees = 2 numLoops = 3
+2026-12-09 14:05:58,199 INFO  [default]     Contested
+2026-12-09 14:05:58,199 INFO  [default]  exportOrCollapse for ott977395 outdegree = 26 numLoopTrees = 6 numLoops = 43
+2026-12-09 14:05:58,199 INFO  [default]     Contested
+2026-12-09 14:05:58,200 INFO  [default]  exportOrCollapse for ott1080297 outdegree = 21 numLoopTrees = 6 numLoops = 15
+2026-12-09 14:05:58,200 INFO  [default]     Contested
+2026-12-09 14:05:58,200 INFO  [default]  exportOrCollapse for ott533619 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,200 INFO  [default]     Uncontested
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott533619  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,200 INFO  [default]  exportOrCollapse for ott3614144 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,200 INFO  [default]     Contested
+2026-12-09 14:05:58,200 INFO  [default]  exportOrCollapse for ott76926 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,200 INFO  [default]     Uncontested
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott76926  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott76926  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott76926  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott76926  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,200 INFO  [default]      exporting ott76926  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,201 INFO  [default]  exportOrCollapse for ott76932 outdegree = 10 numLoopTrees = 5 numLoops = 27
+2026-12-09 14:05:58,201 INFO  [default]     Contested
+2026-12-09 14:05:58,201 INFO  [default]  exportOrCollapse for ott76936 outdegree = 16 numLoopTrees = 5 numLoops = 44
+2026-12-09 14:05:58,201 INFO  [default]     Uncontested
+2026-12-09 14:05:58,201 INFO  [default]      exporting ott76936  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,201 INFO  [default]      exporting ott76936  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,201 INFO  [default]      exporting ott76936  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,201 INFO  [default]      exporting ott76936  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,201 INFO  [default]      exporting ott76936  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,201 INFO  [default]      exporting ott76936  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,204 INFO  [default]  exportOrCollapse for ott190905 outdegree = 33 numLoopTrees = 3 numLoops = 61
+2026-12-09 14:05:58,204 INFO  [default]     Contested
+2026-12-09 14:05:58,204 INFO  [default]  exportOrCollapse for ott190922 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,204 INFO  [default]     Uncontested
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,204 INFO  [default]      exporting ott190922  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,205 INFO  [default]  exportOrCollapse for ott235405 outdegree = 5 numLoopTrees = 3 numLoops = 7
+2026-12-09 14:05:58,205 INFO  [default]     Contested
+2026-12-09 14:05:58,205 INFO  [default]  exportOrCollapse for ott647751 outdegree = 4 numLoopTrees = 3 numLoops = 4
+2026-12-09 14:05:58,205 INFO  [default]     Contested
+2026-12-09 14:05:58,206 INFO  [default]  exportOrCollapse for ott977399 outdegree = 15 numLoopTrees = 6 numLoops = 36
+2026-12-09 14:05:58,206 INFO  [default]     Contested
+2026-12-09 14:05:58,206 INFO  [default]  exportOrCollapse for ott505796 outdegree = 4 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,206 INFO  [default]     Contested
+2026-12-09 14:05:58,206 INFO  [default]  exportOrCollapse for ott7067906 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,206 INFO  [default]     Uncontested
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott7067906  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott7067906  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott7067906  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott7067906  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott7067906  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,206 INFO  [default]  exportOrCollapse for ott346841 outdegree = 3 numLoopTrees = 4 numLoops = 4
+2026-12-09 14:05:58,206 INFO  [default]     Uncontested
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,206 INFO  [default]      exporting ott346841  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,208 INFO  [default]  exportOrCollapse for ott493735 outdegree = 12 numLoopTrees = 3 numLoops = 24
+2026-12-09 14:05:58,208 INFO  [default]     Uncontested
+2026-12-09 14:05:58,208 INFO  [default]      exporting ott493735  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,208 INFO  [default]      exporting ott493735  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,208 INFO  [default]      exporting ott493735  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,208 INFO  [default]      exporting ott493735  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,208 INFO  [default]      exporting ott493735  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,210 INFO  [default]  exportOrCollapse for ott842479 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,210 INFO  [default]     Uncontested
+2026-12-09 14:05:58,210 INFO  [default]      exporting ott842479  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,210 INFO  [default]      exporting ott842479  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,210 INFO  [default]      exporting ott842479  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,210 INFO  [default]      exporting ott842479  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,210 INFO  [default]      exporting ott842479  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,211 INFO  [default]  exportOrCollapse for ott966433 outdegree = 8 numLoopTrees = 4 numLoops = 16
+2026-12-09 14:05:58,211 INFO  [default]     Uncontested
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,211 INFO  [default]      exporting ott966433  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,212 INFO  [default]  exportOrCollapse for ott1066081 outdegree = 4 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,212 INFO  [default]     Uncontested
+2026-12-09 14:05:58,212 INFO  [default]      exporting ott1066081  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,213 INFO  [default]      exporting ott1066081  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,213 INFO  [default]      exporting ott1066081  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,214 INFO  [default]  exportOrCollapse for ott238434 outdegree = 343 numLoopTrees = 11 numLoops = 1014
+2026-12-09 14:05:58,214 INFO  [default]     Contested
+2026-12-09 14:05:58,214 INFO  [default]  exportOrCollapse for ott267980 outdegree = 3 numLoopTrees = 4 numLoops = 4
+2026-12-09 14:05:58,214 INFO  [default]     Uncontested
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,214 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 267980
+
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,214 INFO  [default]      exporting ott267980  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,215 INFO  [default]      exporting ott267980  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,215 INFO  [default]      exporting ott267980  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,216 INFO  [default]  exportOrCollapse for ott267985 outdegree = 4 numLoopTrees = 4 numLoops = 6
+2026-12-09 14:05:58,216 INFO  [default]     Uncontested
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,216 INFO  [default]      exporting ott267985  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,217 INFO  [default]  exportOrCollapse for ott267987 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,217 INFO  [default]     Uncontested
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott267987  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,217 INFO  [default]  exportOrCollapse for ott566103 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,217 INFO  [default]     Uncontested
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott566103  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott566103  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott566103  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott566103  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott566103  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,217 INFO  [default]      exporting ott566103  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,218 INFO  [default]  exportOrCollapse for ott859140 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,218 INFO  [default]     Uncontested
+2026-12-09 14:05:58,218 INFO  [default] Resolving treeIndex = 7 name = tree_ot_254@Tr87680.tre for OTT 859140
+
+2026-12-09 14:05:58,218 INFO  [default]      exporting ott859140  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,218 INFO  [default]      exporting ott859140  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,218 INFO  [default] Resolving treeIndex = 13 name = tree_ot_1990@tree1.tre for OTT 859140
+
+2026-12-09 14:05:58,218 INFO  [default]      exporting ott859140  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,218 INFO  [default]      exporting ott859140  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,219 INFO  [default]  exportOrCollapse for ott1076845 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,219 INFO  [default]     Contested
+2026-12-09 14:05:58,219 INFO  [default]  exportOrCollapse for ott113364 outdegree = 52 numLoopTrees = 6 numLoops = 142
+2026-12-09 14:05:58,219 INFO  [default]     Contested
+2026-12-09 14:05:58,219 INFO  [default]  exportOrCollapse for ott1011481 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,219 INFO  [default]     Uncontested
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott1011481  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott1011481  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott1011481  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott1011481  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott1011481  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,219 INFO  [default]  exportOrCollapse for ott791902 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,219 INFO  [default]     Contested
+2026-12-09 14:05:58,219 INFO  [default]  exportOrCollapse for ott316928 outdegree = 57 numLoopTrees = 6 numLoops = 175
+2026-12-09 14:05:58,219 INFO  [default]     Uncontested
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott316928  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott316928  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott316928  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,219 INFO  [default]      exporting ott316928  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,220 INFO  [default]      exporting ott316928  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,220 INFO  [default]      exporting ott316928  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,220 INFO  [default]      exporting ott316928  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,222 INFO  [default]  exportOrCollapse for ott867388 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,222 INFO  [default]     Uncontested
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 0 name = tree_ot_3304@tree2.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 1 name = tree_ot_3304@tree1.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 5 name = tree_ot_2250@tree1.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 5 name = tree_ot_2250@tree1.tre
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 7 name = tree_ot_254@Tr87680.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 10 name = tree_pg_1634@tree3303.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,222 INFO  [default] Resolving treeIndex = 13 name = tree_ot_1990@tree1.tre for OTT 867388
+
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott867388  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,222 INFO  [default]  exportOrCollapse for ott756659 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,222 INFO  [default]     Contested
+2026-12-09 14:05:58,222 INFO  [default]  exportOrCollapse for ott635025 outdegree = 69 numLoopTrees = 7 numLoops = 218
+2026-12-09 14:05:58,222 INFO  [default]     Uncontested
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott635025  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,222 INFO  [default]      exporting ott635025  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 5 name = tree_ot_2250@tree1.tre
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,223 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 635025
+
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,223 INFO  [default]      exporting ott635025  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,225 INFO  [default]  exportOrCollapse for ott759861 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,225 INFO  [default]     Uncontested
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,225 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 759861
+
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,225 INFO  [default]      exporting ott759861  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,226 INFO  [default]  exportOrCollapse for ott902783 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,226 INFO  [default]     Contested
+2026-12-09 14:05:58,226 INFO  [default]  exportOrCollapse for ott652342 outdegree = 9 numLoopTrees = 3 numLoops = 12
+2026-12-09 14:05:58,226 INFO  [default]     Contested
+2026-12-09 14:05:58,226 INFO  [default]  exportOrCollapse for ott846884 outdegree = 11 numLoopTrees = 4 numLoops = 18
+2026-12-09 14:05:58,226 INFO  [default]     Contested
+2026-12-09 14:05:58,226 INFO  [default]  exportOrCollapse for ott846882 outdegree = 3 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,226 INFO  [default]     Uncontested
+2026-12-09 14:05:58,226 INFO  [default]      exporting ott846882  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,226 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 846882
+
+2026-12-09 14:05:58,226 INFO  [default]      exporting ott846882  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,226 INFO  [default]      exporting ott846882  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,226 INFO  [default]      exporting ott846882  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,226 INFO  [default]      exporting ott846882  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,227 INFO  [default]  exportOrCollapse for ott846883 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,227 INFO  [default]     Uncontested
+2026-12-09 14:05:58,227 INFO  [default]      exporting ott846883  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,227 INFO  [default]      exporting ott846883  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,227 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 846883
+
+2026-12-09 14:05:58,227 INFO  [default]      exporting ott846883  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,227 INFO  [default]      exporting ott846883  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,227 INFO  [default]      exporting ott846883  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,227 INFO  [default]      exporting ott846883  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,228 INFO  [default]  exportOrCollapse for ott75173 outdegree = 7 numLoopTrees = 3 numLoops = 7
+2026-12-09 14:05:58,228 INFO  [default]     Contested
+2026-12-09 14:05:58,228 INFO  [default]  exportOrCollapse for ott190914 outdegree = 4 numLoopTrees = 4 numLoops = 8
+2026-12-09 14:05:58,228 INFO  [default]     Uncontested
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,228 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 190914
+
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,228 INFO  [default]      exporting ott190914  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,229 INFO  [default]  exportOrCollapse for ott781536 outdegree = 9 numLoopTrees = 4 numLoops = 19
+2026-12-09 14:05:58,229 INFO  [default]     Contested
+2026-12-09 14:05:58,229 INFO  [default]  exportOrCollapse for ott353068 outdegree = 4 numLoopTrees = 4 numLoops = 8
+2026-12-09 14:05:58,229 INFO  [default]     Uncontested
+2026-12-09 14:05:58,229 INFO  [default]      exporting ott353068  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,229 INFO  [default]      exporting ott353068  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,229 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 353068
+
+2026-12-09 14:05:58,229 INFO  [default]      exporting ott353068  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,229 INFO  [default]      exporting ott353068  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,229 INFO  [default]      exporting ott353068  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,229 INFO  [default]      exporting ott353068  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,230 INFO  [default]  exportOrCollapse for ott353069 outdegree = 3 numLoopTrees = 4 numLoops = 4
+2026-12-09 14:05:58,230 INFO  [default]     Uncontested
+2026-12-09 14:05:58,230 INFO  [default]      exporting ott353069  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,230 INFO  [default]      exporting ott353069  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,230 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 353069
+
+2026-12-09 14:05:58,230 INFO  [default]      exporting ott353069  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,230 INFO  [default]      exporting ott353069  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,230 INFO  [default]      exporting ott353069  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,230 INFO  [default]      exporting ott353069  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,231 INFO  [default]  exportOrCollapse for ott846885 outdegree = 25 numLoopTrees = 5 numLoops = 79
+2026-12-09 14:05:58,231 INFO  [default]     Contested
+2026-12-09 14:05:58,231 INFO  [default]  exportOrCollapse for ott581454 outdegree = 37 numLoopTrees = 6 numLoops = 107
+2026-12-09 14:05:58,231 INFO  [default]     Contested
+2026-12-09 14:05:58,231 INFO  [default]  exportOrCollapse for ott401289 outdegree = 4 numLoopTrees = 1 numLoops = 1
+2026-12-09 14:05:58,231 INFO  [default]     Uncontested
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,231 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 401289
+
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,231 INFO  [default]      exporting ott401289  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,232 INFO  [default]  exportOrCollapse for ott351784 outdegree = 5 numLoopTrees = 5 numLoops = 15
+2026-12-09 14:05:58,232 INFO  [default]     Uncontested
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,232 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 351784
+
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,232 INFO  [default]      exporting ott351784  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,232 INFO  [default]  exportOrCollapse for ott1016357 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,232 INFO  [default]     Contested
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott513426 outdegree = 3 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,233 INFO  [default]     Contested
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott289157 outdegree = 7 numLoopTrees = 2 numLoops = 8
+2026-12-09 14:05:58,233 INFO  [default]     Contested
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott1039982 outdegree = 5 numLoopTrees = 1 numLoops = 2
+2026-12-09 14:05:58,233 INFO  [default]     Contested
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott289155 outdegree = 34 numLoopTrees = 6 numLoops = 75
+2026-12-09 14:05:58,233 INFO  [default]     Contested
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott690443 outdegree = 6 numLoopTrees = 5 numLoops = 10
+2026-12-09 14:05:58,233 INFO  [default]     Contested
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott690445 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,233 INFO  [default]     Uncontested
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,233 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 690445
+
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,233 INFO  [default]      exporting ott690445  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,233 INFO  [default]  exportOrCollapse for ott756131 outdegree = 5 numLoopTrees = 1 numLoops = 2
+2026-12-09 14:05:58,234 INFO  [default]     Contested
+2026-12-09 14:05:58,234 INFO  [default]  exportOrCollapse for ott927278 outdegree = 25 numLoopTrees = 6 numLoops = 75
+2026-12-09 14:05:58,234 INFO  [default]     Uncontested
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,234 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 927278
+
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,234 INFO  [default]      exporting ott927278  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,236 INFO  [default]  exportOrCollapse for ott927289 outdegree = 15 numLoopTrees = 5 numLoops = 51
+2026-12-09 14:05:58,236 INFO  [default]     Contested
+2026-12-09 14:05:58,236 INFO  [default]  exportOrCollapse for ott1039976 outdegree = 72 numLoopTrees = 7 numLoops = 293
+2026-12-09 14:05:58,236 INFO  [default]     Uncontested
+2026-12-09 14:05:58,236 INFO  [default]      exporting ott1039976  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,236 INFO  [default]      exporting ott1039976  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,236 INFO  [default]      exporting ott1039976  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,236 INFO  [default]      exporting ott1039976  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,237 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 1039976
+
+2026-12-09 14:05:58,237 INFO  [default]      exporting ott1039976  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,237 INFO  [default]      exporting ott1039976  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,237 INFO  [default]      exporting ott1039976  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,237 INFO  [default]      exporting ott1039976  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,240 INFO  [default]  exportOrCollapse for ott158193 outdegree = 3 numLoopTrees = 5 numLoops = 5
+2026-12-09 14:05:58,240 INFO  [default]     Uncontested
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,240 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 158193
+
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,240 INFO  [default]      exporting ott158193  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,241 INFO  [default]  exportOrCollapse for ott1039979 outdegree = 7 numLoopTrees = 5 numLoops = 22
+2026-12-09 14:05:58,241 INFO  [default]     Uncontested
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,241 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 1039979
+
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,241 INFO  [default]      exporting ott1039979  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott1039984 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,242 INFO  [default]     Contested
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott761778 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,242 INFO  [default]     Contested
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott761777 outdegree = 4 numLoopTrees = 3 numLoops = 4
+2026-12-09 14:05:58,242 INFO  [default]     Contested
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott658344 outdegree = 15 numLoopTrees = 6 numLoops = 52
+2026-12-09 14:05:58,242 INFO  [default]     Contested
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott658345 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,242 INFO  [default]     Contested
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott340965 outdegree = 3 numLoopTrees = 3 numLoops = 3
+2026-12-09 14:05:58,242 INFO  [default]     Contested
+2026-12-09 14:05:58,242 INFO  [default]  exportOrCollapse for ott289160 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,242 INFO  [default]     Uncontested
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,242 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 289160
+
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,242 INFO  [default]      exporting ott289160  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,243 INFO  [default]  exportOrCollapse for ott599551 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,243 INFO  [default]     Contested
+2026-12-09 14:05:58,243 INFO  [default]  exportOrCollapse for ott951264 outdegree = 5 numLoopTrees = 5 numLoops = 14
+2026-12-09 14:05:58,243 INFO  [default]     Uncontested
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,243 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 951264
+
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,243 INFO  [default]      exporting ott951264  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,244 INFO  [default]  exportOrCollapse for ott1039986 outdegree = 36 numLoopTrees = 8 numLoops = 133
+2026-12-09 14:05:58,244 INFO  [default]     Contested
+2026-12-09 14:05:58,244 INFO  [default]  exportOrCollapse for ott1041148 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,244 INFO  [default]     Uncontested
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,244 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 1041148
+
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,244 INFO  [default]      exporting ott1041148  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,245 INFO  [default]  exportOrCollapse for ott546388 outdegree = 3 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,245 INFO  [default]     Uncontested
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,245 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 546388
+
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,245 INFO  [default]      exporting ott546388  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,246 INFO  [default]  exportOrCollapse for ott546389 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,246 INFO  [default]     Uncontested
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,246 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 546389
+
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,246 INFO  [default]      exporting ott546389  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,247 INFO  [default]  exportOrCollapse for ott5553994 outdegree = 3 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,247 INFO  [default]     Uncontested
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,247 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 5553994
+
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,247 INFO  [default]      exporting ott5553994  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,248 INFO  [default]  exportOrCollapse for ott546393 outdegree = 8 numLoopTrees = 5 numLoops = 9
+2026-12-09 14:05:58,248 INFO  [default]     Contested
+2026-12-09 14:05:58,248 INFO  [default]  exportOrCollapse for ott546390 outdegree = 12 numLoopTrees = 6 numLoops = 36
+2026-12-09 14:05:58,248 INFO  [default]     Contested
+2026-12-09 14:05:58,248 INFO  [default]  exportOrCollapse for ott744584 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,248 INFO  [default]     Uncontested
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,248 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 744584
+
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,248 INFO  [default]      exporting ott744584  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,249 INFO  [default]  exportOrCollapse for ott111029 outdegree = 3 numLoopTrees = 2 numLoops = 2
+2026-12-09 14:05:58,249 INFO  [default]     Uncontested
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,249 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 111029
+
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,249 INFO  [default]      exporting ott111029  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,250 INFO  [default]  exportOrCollapse for ott351791 outdegree = 4 numLoopTrees = 4 numLoops = 8
+2026-12-09 14:05:58,250 INFO  [default]     Uncontested
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,250 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 351791
+
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,250 INFO  [default]      exporting ott351791  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,251 INFO  [default]  exportOrCollapse for ott876512 outdegree = 5 numLoopTrees = 5 numLoops = 15
+2026-12-09 14:05:58,251 INFO  [default]     Uncontested
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,251 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 876512
+
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,251 INFO  [default]      exporting ott876512  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,252 INFO  [default]  exportOrCollapse for ott269229 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,252 INFO  [default]     Uncontested
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,252 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 269229
+
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,252 INFO  [default]      exporting ott269229  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,253 INFO  [default]  exportOrCollapse for ott269234 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,253 INFO  [default]     Uncontested
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,253 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 269234
+
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,253 INFO  [default] Resolving treeIndex = 12 name = tree_ot_3307@tree2.tre for OTT 269234
+
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,253 INFO  [default]      exporting ott269234  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,254 INFO  [default]  exportOrCollapse for ott1039974 outdegree = 9 numLoopTrees = 5 numLoops = 21
+2026-12-09 14:05:58,254 INFO  [default]     Contested
+2026-12-09 14:05:58,254 INFO  [default]  exportOrCollapse for ott1039975 outdegree = 3 numLoopTrees = 5 numLoops = 5
+2026-12-09 14:05:58,254 INFO  [default]     Uncontested
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,254 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 1039975
+
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,254 INFO  [default]      exporting ott1039975  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,255 INFO  [default]  exportOrCollapse for ott289151 outdegree = 64 numLoopTrees = 8 numLoops = 291
+2026-12-09 14:05:58,255 INFO  [default]     Contested
+2026-12-09 14:05:58,255 INFO  [default]  exportOrCollapse for ott1018272 outdegree = 7 numLoopTrees = 3 numLoops = 13
+2026-12-09 14:05:58,255 INFO  [default]     Uncontested
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,255 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 1018272
+
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,255 INFO  [default]      exporting ott1018272  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,256 INFO  [default]  exportOrCollapse for ott120204 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,256 INFO  [default]     Contested
+2026-12-09 14:05:58,256 INFO  [default]  exportOrCollapse for ott190919 outdegree = 5 numLoopTrees = 4 numLoops = 12
+2026-12-09 14:05:58,256 INFO  [default]     Uncontested
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,256 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 190919
+
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,256 INFO  [default]      exporting ott190919  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,257 INFO  [default]  exportOrCollapse for ott1018309 outdegree = 4 numLoopTrees = 5 numLoops = 9
+2026-12-09 14:05:58,257 INFO  [default]     Uncontested
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,257 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 1018309
+
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,257 INFO  [default]      exporting ott1018309  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,258 INFO  [default]  exportOrCollapse for ott867413 outdegree = 8 numLoopTrees = 5 numLoops = 27
+2026-12-09 14:05:58,258 INFO  [default]     Uncontested
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,258 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 867413
+
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,258 INFO  [default]      exporting ott867413  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,259 INFO  [default]  exportOrCollapse for ott816685 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,259 INFO  [default]     Uncontested
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,259 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 816685
+
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott816685  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,259 INFO  [default]  exportOrCollapse for ott292475 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,259 INFO  [default]     Contested
+2026-12-09 14:05:58,259 INFO  [default]  exportOrCollapse for ott221784 outdegree = 5 numLoopTrees = 4 numLoops = 6
+2026-12-09 14:05:58,259 INFO  [default]     Uncontested
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott221784  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott221784  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,259 INFO  [default]      exporting ott221784  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,260 INFO  [default]      exporting ott221784  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,260 INFO  [default]      exporting ott221784  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,260 INFO  [default]      exporting ott221784  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,260 INFO  [default]      exporting ott221784  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,261 INFO  [default]  exportOrCollapse for ott5827928 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,261 INFO  [default]     Uncontested
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott5827928  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott5827928  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott5827928  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott5827928  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott5827928  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,261 INFO  [default]  exportOrCollapse for ott5819794 outdegree = 4 numLoopTrees = 4 numLoops = 6
+2026-12-09 14:05:58,261 INFO  [default]     Contested
+2026-12-09 14:05:58,261 INFO  [default]  exportOrCollapse for ott289145 outdegree = 2 numLoopTrees = 0 numLoops = 0
+2026-12-09 14:05:58,261 INFO  [default]     Contested
+2026-12-09 14:05:58,261 INFO  [default]  exportOrCollapse for ott813048 outdegree = 5 numLoopTrees = 4 numLoops = 7
+2026-12-09 14:05:58,261 INFO  [default]     Uncontested
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,261 INFO  [default] Resolving treeIndex = 11 name = tree_pg_2401@tree6387.tre for OTT 813048
+
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,261 INFO  [default]      exporting ott813048  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:05:58,262 INFO  [default]  exportOrCollapse for ott603783 outdegree = 529 numLoopTrees = 14 numLoops = 1743
+2026-12-09 14:05:58,262 INFO  [default]     Contested
+2026-12-09 14:05:58,263 INFO  [default]  exportOrCollapse for ott574724 outdegree = 647 numLoopTrees = 14 numLoops = 2167
+2026-12-09 14:05:58,263 INFO  [default]     Uncontested
+2026-12-09 14:05:58,264 INFO  [default]      exporting ott574724  treeIndex = 0 name = tree_ot_3304@tree2.tre
+2026-12-09 14:05:58,264 INFO  [default]      exporting ott574724  treeIndex = 1 name = tree_ot_3304@tree1.tre
+2026-12-09 14:05:58,264 INFO  [default]      exporting ott574724  treeIndex = 2 name = tree_ot_3305@tree3.tre
+2026-12-09 14:05:58,264 INFO  [default]      exporting ott574724  treeIndex = 3 name = tree_ot_3372@tree1.tre
+2026-12-09 14:05:58,264 INFO  [default]      exporting ott574724  treeIndex = 4 name = tree_ot_2251@tree3.tre
+2026-12-09 14:05:58,264 INFO  [default]      exporting ott574724  treeIndex = 6 name = tree_ot_1409@Tr87541.tre
+2026-12-09 14:05:58,265 INFO  [default]      exporting ott574724  treeIndex = 7 name = tree_ot_254@Tr87680.tre
+2026-12-09 14:05:58,267 INFO  [default]      exporting ott574724  treeIndex = 8 name = tree_ot_2252@tree1.tre
+2026-12-09 14:05:58,267 INFO  [default]      exporting ott574724  treeIndex = 9 name = tree_ot_2247@tree1.tre
+2026-12-09 14:05:58,268 INFO  [default]      exporting ott574724  treeIndex = 10 name = tree_pg_1634@tree3303.tre
+2026-12-09 14:05:58,269 INFO  [default]      exporting ott574724  treeIndex = 11 name = tree_pg_2401@tree6387.tre
+2026-12-09 14:05:58,271 INFO  [default]      exporting ott574724  treeIndex = 12 name = tree_ot_3307@tree2.tre
+2026-12-09 14:05:58,274 INFO  [default]      exporting ott574724  treeIndex = 13 name = tree_ot_1990@tree1.tre
+2026-12-09 14:05:58,278 INFO  [default]      exporting ott574724  treeIndex = 14 name = TAXONOMY
+2026-12-09 14:06:02,159 INFO  [default] reading "subproblems/ott927278.tre"...
+2026-12-09 14:06:02,160 INFO  [default] reading "subproblems/ott76936.tre"...
+2026-12-09 14:06:02,160 INFO  [default] reading "subproblems/ott846399.tre"...
+2026-12-09 14:06:02,171 INFO  [default] reading "subproblems/ott574724.tre"...
+2026-12-09 14:06:02,171 INFO  [default] reading "subproblems/ott867413.tre"...
+2026-12-09 14:06:02,174 INFO  [default] reading "subproblems/ott316928.tre"...
+2026-12-09 14:06:02,175 INFO  [default] reading "subproblems/ott635025.tre"...
+2026-12-09 14:06:02,176 INFO  [default] reading "subproblems/ott1039976.tre"...
+2026-12-09 14:06:02,240 INFO  [default] ?ott4118396 [4118396] <- ott574724 [574724] placed under ott238434 [238434] <- ott603783 [603783] <- ott574724 [574724]
+2026-12-09 14:06:02,240 INFO  [default] ?ott4943053 [4943053] <- ott574724 [574724] placed under ott238434 [238434] <- ott603783 [603783] <- ott574724 [574724]
+2026-12-09 14:06:04,144 INFO  [default] reading "subproblems/ott1039979.tre"...
+2026-12-09 14:06:04,169 INFO  [default] reading "subproblems/ott493735.tre"...
+2026-12-09 14:06:04,186 INFO  [default] reading "subproblems/ott611442.tre"...
+2026-12-09 14:06:04,190 INFO  [default] reading "subproblems/ott966433.tre"...
+2026-12-09 14:06:04,212 INFO  [default] reading "subproblems/ott687488.tre"...
+2026-12-09 14:06:04,216 INFO  [default] reading "subproblems/ott876512.tre"...
+2026-12-09 14:06:04,229 INFO  [default] reading "subproblems/ott351784.tre"...
+2026-12-09 14:06:04,235 INFO  [default] reading "subproblems/ott1018272.tre"...
+2026-12-09 14:06:06,081 INFO  [default] reading "subproblems/ott951264.tre"...
+2026-12-09 14:06:06,131 INFO  [default] reading "subproblems/ott190919.tre"...
+2026-12-09 14:06:06,177 INFO  [default] reading "subproblems/ott813048.tre"...
+2026-12-09 14:06:06,200 INFO  [default] reading "subproblems/ott1018309.tre"...
+2026-12-09 14:06:06,231 INFO  [default] reading "subproblems/ott190914.tre"...
+2026-12-09 14:06:06,231 INFO  [default] reading "subproblems/ott558425.tre"...
+2026-12-09 14:06:06,251 INFO  [default] reading "subproblems/ott353068.tre"...
+2026-12-09 14:06:06,258 INFO  [default] reading "subproblems/ott351791.tre"...
+2026-12-09 14:06:07,909 INFO  [default] reading "subproblems/ott267985.tre"...
+2026-12-09 14:06:08,044 INFO  [default] reading "subproblems/ott1039975.tre"...
+2026-12-09 14:06:08,130 INFO  [default] reading "subproblems/ott221784.tre"...
+2026-12-09 14:06:08,143 INFO  [default] reading "subproblems/ott158193.tre"...
+2026-12-09 14:06:08,172 INFO  [default] reading "subproblems/ott401289.tre"...
+2026-12-09 14:06:08,208 INFO  [default] reading "subproblems/ott267980.tre"...
+2026-12-09 14:06:08,221 INFO  [default] reading "subproblems/ott705008.tre"...
+2026-12-09 14:06:08,228 INFO  [default] reading "subproblems/ott171155.tre"...
+2026-12-09 14:06:09,666 INFO  [default] reading "subproblems/ott447954.tre"...
+2026-12-09 14:06:09,957 INFO  [default] reading "subproblems/ott346841.tre"...
+2026-12-09 14:06:10,024 INFO  [default] reading "subproblems/ott867388.tre"...
+2026-12-09 14:06:10,054 INFO  [default] reading "subproblems/ott111029.tre"...
+2026-12-09 14:06:10,077 INFO  [default] reading "subproblems/ott10326.tre"...
+2026-12-09 14:06:10,136 INFO  [default] reading "subproblems/ott546388.tre"...
+2026-12-09 14:06:10,144 INFO  [default] reading "subproblems/ott353069.tre"...
+2026-12-09 14:06:10,164 INFO  [default] reading "subproblems/ott759861.tre"...
+2026-12-09 14:06:11,289 INFO  [default] reading "subproblems/ott11533.tre"...
+2026-12-09 14:06:11,830 INFO  [default] reading "subproblems/ott289160.tre"...
+2026-12-09 14:06:11,917 INFO  [default] reading "subproblems/ott407052.tre"...
+2026-12-09 14:06:11,919 INFO  [default] reading "subproblems/ott300977.tre"...
+2026-12-09 14:06:11,963 INFO  [default] reading "subproblems/ott744584.tre"...
+2026-12-09 14:06:11,980 INFO  [default] reading "subproblems/ott5553994.tre"...
+2026-12-09 14:06:12,037 INFO  [default] reading "subproblems/ott546389.tre"...
+2026-12-09 14:06:12,059 INFO  [default] reading "subproblems/ott816685.tre"...
+2026-12-09 14:06:12,840 INFO  [default] reading "subproblems/ott1041148.tre"...
+2026-12-09 14:06:13,649 INFO  [default] reading "subproblems/ott269229.tre"...
+2026-12-09 14:06:13,712 INFO  [default] reading "subproblems/ott846882.tre"...
+2026-12-09 14:06:13,787 INFO  [default] reading "subproblems/ott6788.tre"...
+2026-12-09 14:06:13,807 INFO  [default] reading "subproblems/ott190922.tre"...
+2026-12-09 14:06:13,833 INFO  [default] reading "subproblems/ott269234.tre"...
+2026-12-09 14:06:13,893 INFO  [default] reading "subproblems/ott533619.tre"...
+2026-12-09 14:06:13,921 INFO  [default] reading "subproblems/ott690445.tre"...
+2026-12-09 14:06:14,361 INFO  [default] reading "subproblems/ott238415.tre"...
+2026-12-09 14:06:15,334 INFO  [default] reading "subproblems/ott268705.tre"...
+2026-12-09 14:06:15,513 INFO  [default] reading "subproblems/ott846883.tre"...
+2026-12-09 14:06:15,645 INFO  [default] reading "subproblems/ott566103.tre"...
+2026-12-09 14:06:15,660 INFO  [default] reading "subproblems/ott505793.tre"...
+2026-12-09 14:06:15,752 INFO  [default] reading "subproblems/ott635024.tre"...
+2026-12-09 14:06:15,771 INFO  [default] reading "subproblems/ott113463.tre"...
+2026-12-09 14:06:15,798 INFO  [default] reading "subproblems/ott824869.tre"...
+2026-12-09 14:06:16,028 INFO  [default] reading "subproblems/ott267987.tre"...
+2026-12-09 14:06:16,957 INFO  [default] reading "subproblems/ott687498.tre"...
+2026-12-09 14:06:17,259 INFO  [default] reading "subproblems/ott5827928.tre"...
+2026-12-09 14:06:17,388 INFO  [default] reading "subproblems/ott687492.tre"...
+2026-12-09 14:06:17,504 INFO  [default] reading "subproblems/ott673514.tre"...
+2026-12-09 14:06:17,614 INFO  [default] reading "subproblems/ott663915.tre"...
+2026-12-09 14:06:17,616 INFO  [default] reading "subproblems/ott113374.tre"...
+2026-12-09 14:06:17,661 INFO  [default] reading "subproblems/ott842479.tre"...
+2026-12-09 14:06:17,788 INFO  [default] reading "subproblems/ott89718.tre"...
+2026-12-09 14:06:18,526 INFO  [default] reading "subproblems/ott1011481.tre"...
+2026-12-09 14:06:18,879 INFO  [default] reading "subproblems/ott164525.tre"...
+2026-12-09 14:06:19,145 INFO  [default] reading "subproblems/ott1066081.tre"...
+2026-12-09 14:06:19,173 INFO  [default] reading "subproblems/ott7067906.tre"...
+2026-12-09 14:06:19,294 INFO  [default] reading "subproblems/ott859140.tre"...
+2026-12-09 14:06:19,400 INFO  [default] reading "subproblems/ott76926.tre"...
+2026-12-09 14:06:23,326 INFO  [default] reading "reversed_subproblems/ott316928.tre"...
+2026-12-09 14:06:23,397 INFO  [default] reading "reversed_subproblems/ott867413.tre"...
+2026-12-09 14:06:23,459 INFO  [default] reading "reversed_subproblems/ott574724.tre"...
+2026-12-09 14:06:23,463 INFO  [default] reading "reversed_subproblems/ott635025.tre"...
+2026-12-09 14:06:23,524 INFO  [default] reading "reversed_subproblems/ott927278.tre"...
+2026-12-09 14:06:23,540 INFO  [default] ?ott4118396 [4118396] <- ott574724 [574724] placed under ott238434 [238434] <- ott603783 [603783] <- ott574724 [574724]
+2026-12-09 14:06:23,540 INFO  [default] ?ott4943053 [4943053] <- ott574724 [574724] placed under ott238434 [238434] <- ott603783 [603783] <- ott574724 [574724]
+2026-12-09 14:06:23,558 INFO  [default] reading "reversed_subproblems/ott846399.tre"...
+2026-12-09 14:06:23,579 INFO  [default] reading "reversed_subproblems/ott1039976.tre"...
+2026-12-09 14:06:23,624 INFO  [default] reading "reversed_subproblems/ott76936.tre"...
+2026-12-09 14:06:25,408 INFO  [default] reading "reversed_subproblems/ott1039979.tre"...
+2026-12-09 14:06:26,855 INFO  [default] reading "reversed_subproblems/ott493735.tre"...
+2026-12-09 14:06:27,377 INFO  [default] reading "reversed_subproblems/ott876512.tre"...
+2026-12-09 14:06:27,455 INFO  [default] reading "reversed_subproblems/ott966433.tre"...
+2026-12-09 14:06:27,479 INFO  [default] reading "reversed_subproblems/ott611442.tre"...
+2026-12-09 14:06:27,536 INFO  [default] reading "reversed_subproblems/ott1018272.tre"...
+2026-12-09 14:06:27,541 INFO  [default] reading "reversed_subproblems/ott351784.tre"...
+2026-12-09 14:06:27,578 INFO  [default] reading "reversed_subproblems/ott951264.tre"...
+2026-12-09 14:06:27,600 INFO  [default] reading "reversed_subproblems/ott687488.tre"...
+2026-12-09 14:06:29,146 INFO  [default] reading "reversed_subproblems/ott190919.tre"...
+2026-12-09 14:06:29,953 INFO  [default] reading "reversed_subproblems/ott813048.tre"...
+2026-12-09 14:06:31,058 INFO  [default] reading "reversed_subproblems/ott1018309.tre"...
+2026-12-09 14:06:31,328 INFO  [default] reading "reversed_subproblems/ott558425.tre"...
+2026-12-09 14:06:31,358 INFO  [default] reading "reversed_subproblems/ott190914.tre"...
+2026-12-09 14:06:31,369 INFO  [default] reading "reversed_subproblems/ott353068.tre"...
+2026-12-09 14:06:31,404 INFO  [default] reading "reversed_subproblems/ott351791.tre"...
+2026-12-09 14:06:31,452 INFO  [default] reading "reversed_subproblems/ott267985.tre"...
+2026-12-09 14:06:31,490 INFO  [default] reading "reversed_subproblems/ott1039975.tre"...
+2026-12-09 14:06:32,468 INFO  [default] reading "reversed_subproblems/ott221784.tre"...
+2026-12-09 14:06:33,506 INFO  [default] reading "reversed_subproblems/ott158193.tre"...
+2026-12-09 14:06:34,374 INFO  [default] reading "reversed_subproblems/ott267980.tre"...
+2026-12-09 14:06:35,145 INFO  [default] reading "reversed_subproblems/ott705008.tre"...
+2026-12-09 14:06:35,155 INFO  [default] reading "reversed_subproblems/ott171155.tre"...
+2026-12-09 14:06:35,180 INFO  [default] reading "reversed_subproblems/ott447954.tre"...
+2026-12-09 14:06:35,205 INFO  [default] reading "reversed_subproblems/ott111029.tre"...
+2026-12-09 14:06:35,255 INFO  [default] reading "reversed_subproblems/ott346841.tre"...
+2026-12-09 14:06:35,266 INFO  [default] reading "reversed_subproblems/ott401289.tre"...
+2026-12-09 14:06:35,706 INFO  [default] reading "reversed_subproblems/ott867388.tre"...
+2026-12-09 14:06:37,300 INFO  [default] reading "reversed_subproblems/ott10326.tre"...
+2026-12-09 14:06:37,588 INFO  [default] reading "reversed_subproblems/ott353069.tre"...
+2026-12-09 14:06:38,865 INFO  [default] reading "reversed_subproblems/ott546388.tre"...
+2026-12-09 14:06:39,071 INFO  [default] reading "reversed_subproblems/ott11533.tre"...
+2026-12-09 14:06:39,134 INFO  [default] reading "reversed_subproblems/ott289160.tre"...
+2026-12-09 14:06:39,165 INFO  [default] reading "reversed_subproblems/ott300977.tre"...
+2026-12-09 14:06:39,172 INFO  [default] reading "reversed_subproblems/ott407052.tre"...
+2026-12-09 14:06:39,173 INFO  [default] reading "reversed_subproblems/ott759861.tre"...
+2026-12-09 14:06:39,327 INFO  [default] reading "reversed_subproblems/ott5553994.tre"...
+2026-12-09 14:06:41,201 INFO  [default] reading "reversed_subproblems/ott546389.tre"...
+2026-12-09 14:06:41,363 INFO  [default] reading "reversed_subproblems/ott816685.tre"...
+2026-12-09 14:06:42,165 INFO  [default] reading "reversed_subproblems/ott744584.tre"...
+2026-12-09 14:06:42,790 INFO  [default] reading "reversed_subproblems/ott1041148.tre"...
+2026-12-09 14:06:43,092 INFO  [default] reading "reversed_subproblems/ott269229.tre"...
+2026-12-09 14:06:43,114 INFO  [default] reading "reversed_subproblems/ott190922.tre"...
+2026-12-09 14:06:43,139 INFO  [default] reading "reversed_subproblems/ott269234.tre"...
+2026-12-09 14:06:43,146 INFO  [default] reading "reversed_subproblems/ott846882.tre"...
+2026-12-09 14:06:43,193 INFO  [default] reading "reversed_subproblems/ott6788.tre"...
+2026-12-09 14:06:45,136 INFO  [default] reading "reversed_subproblems/ott690445.tre"...
+2026-12-09 14:06:45,210 INFO  [default] reading "reversed_subproblems/ott238415.tre"...
+2026-12-09 14:06:45,455 INFO  [default] reading "reversed_subproblems/ott533619.tre"...
+2026-12-09 14:06:45,998 INFO  [default] reading "reversed_subproblems/ott268705.tre"...
+2026-12-09 14:06:46,856 INFO  [default] reading "reversed_subproblems/ott566103.tre"...
+2026-12-09 14:06:46,923 INFO  [default] reading "reversed_subproblems/ott846883.tre"...
+2026-12-09 14:06:47,131 INFO  [default] reading "reversed_subproblems/ott505793.tre"...
+2026-12-09 14:06:47,148 INFO  [default] reading "reversed_subproblems/ott113463.tre"...
+2026-12-09 14:06:47,175 INFO  [default] reading "reversed_subproblems/ott635024.tre"...
+2026-12-09 14:06:49,099 INFO  [default] reading "reversed_subproblems/ott824869.tre"...
+2026-12-09 14:06:49,104 INFO  [default] reading "reversed_subproblems/ott267987.tre"...
+2026-12-09 14:06:49,233 INFO  [default] reading "reversed_subproblems/ott687498.tre"...
+2026-12-09 14:06:49,304 INFO  [default] reading "reversed_subproblems/ott5827928.tre"...
+2026-12-09 14:06:50,187 INFO  [default] reading "reversed_subproblems/ott687492.tre"...
+2026-12-09 14:06:50,383 INFO  [default] reading "reversed_subproblems/ott673514.tre"...
+2026-12-09 14:06:50,983 INFO  [default] reading "reversed_subproblems/ott113374.tre"...
+2026-12-09 14:06:51,124 INFO  [default] reading "reversed_subproblems/ott842479.tre"...
+2026-12-09 14:06:51,145 INFO  [default] reading "reversed_subproblems/ott663915.tre"...
+2026-12-09 14:06:52,670 INFO  [default] reading "reversed_subproblems/ott1011481.tre"...
+2026-12-09 14:06:52,800 INFO  [default] reading "reversed_subproblems/ott164525.tre"...
+2026-12-09 14:06:52,853 INFO  [default] reading "reversed_subproblems/ott89718.tre"...
+2026-12-09 14:06:52,983 INFO  [default] reading "reversed_subproblems/ott1066081.tre"...
+2026-12-09 14:06:53,322 INFO  [default] reading "reversed_subproblems/ott7067906.tre"...
+2026-12-09 14:06:53,457 INFO  [default] reading "reversed_subproblems/ott859140.tre"...
+2026-12-09 14:06:54,199 INFO  [default] reading "reversed_subproblems/ott76926.tre"...
+2026-12-09 14:07:02,666 INFO  [default] reading "exemplified_phylo/taxonomy.tre"...
+2026-12-09 14:07:02,709 INFO  [default] reading "exemplified_phylo/taxonomy.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott6788.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott289160.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott401289.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott813048.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott663915.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott5827928.tre"...
+2026-12-09 14:07:02,805 INFO  [default] reading "subproblem_solutions/ott1039976.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott846883.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott267987.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott867413.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott927278.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott269229.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott268705.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott353068.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott190914.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott673514.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott546389.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott11533.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott113463.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott1018272.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott267980.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott566103.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott158193.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott846882.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott611442.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott7067906.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott111029.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott966433.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott1066081.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott687488.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott113374.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott558425.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott951264.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott859140.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott744584.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott533619.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott846399.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott267985.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott447954.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott407052.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott171155.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott190922.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott1039975.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott690445.tre"...
+2026-12-09 14:07:02,806 INFO  [default] reading "subproblem_solutions/ott635025.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott493735.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott759861.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott346841.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott816685.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott351784.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott190919.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott351791.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott238415.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott89718.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott316928.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott5553994.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott1011481.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott635024.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott221784.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott353069.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott76936.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott546388.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott824869.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott505793.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott10326.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott1039979.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott300977.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott164525.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott1018309.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott76926.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott876512.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott687498.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott1041148.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott867388.tre"...
+2026-12-09 14:07:02,807 INFO  [default] reading "subproblem_solutions/ott574724.tre"...
+2026-12-09 14:07:02,808 INFO  [default] reading "subproblem_solutions/ott705008.tre"...
+2026-12-09 14:07:02,808 INFO  [default] reading "subproblem_solutions/ott842479.tre"...
+2026-12-09 14:07:02,808 INFO  [default] reading "subproblem_solutions/ott687492.tre"...
+2026-12-09 14:07:02,808 INFO  [default] reading "subproblem_solutions/ott269234.tre"...
+2026-12-09 14:07:04,294 INFO  [default] reading "exemplified_phylo/regraft_cleaned_ott.tre"...
+2026-12-09 14:07:04,429 INFO  [default] reading "grafted_solution/grafted_solution.tre"...
+2026-12-09 14:07:04,431 INFO  [default] reading "exemplified_phylo/regraft_cleaned_ott.tre"...
+2026-12-09 14:07:06,061 INFO  [default] reading "labelled_supertree/labelled_supertree.tre"...
+2026-12-09 14:07:06,065 INFO  [default] reading "exemplified_phylo/ot_3304@tree2.tre"...
+2026-12-09 14:07:06,069 INFO  [default] reading "exemplified_phylo/ot_3304@tree1.tre"...
+2026-12-09 14:07:06,070 INFO  [default] reading "exemplified_phylo/ot_3305@tree3.tre"...
+2026-12-09 14:07:06,070 INFO  [default] reading "exemplified_phylo/ot_3372@tree1.tre"...
+2026-12-09 14:07:06,070 INFO  [default] reading "exemplified_phylo/ot_2251@tree3.tre"...
+2026-12-09 14:07:06,070 INFO  [default] reading "exemplified_phylo/ot_2250@tree1.tre"...
+2026-12-09 14:07:06,071 INFO  [default] reading "exemplified_phylo/ot_1409@Tr87541.tre"...
+2026-12-09 14:07:06,073 INFO  [default] reading "exemplified_phylo/ot_254@Tr87680.tre"...
+2026-12-09 14:07:06,085 INFO  [default] reading "exemplified_phylo/ot_2252@tree1.tre"...
+2026-12-09 14:07:06,085 INFO  [default] reading "exemplified_phylo/ot_2247@tree1.tre"...
+2026-12-09 14:07:06,085 INFO  [default] reading "exemplified_phylo/pg_1634@tree3303.tre"...
+2026-12-09 14:07:06,099 INFO  [default] reading "exemplified_phylo/pg_2401@tree6387.tre"...
+2026-12-09 14:07:06,113 INFO  [default] reading "exemplified_phylo/ot_3307@tree2.tre"...
+2026-12-09 14:07:06,129 INFO  [default] reading "exemplified_phylo/ot_1990@tree1.tre"...
+2026-12-09 14:07:06,312 INFO  [default] reading "labelled_supertree/labelled_supertree.tre"...
+2026-12-09 14:07:06,320 INFO  [default] reading "exemplified_phylo/regraft_cleaned_ott.tre"...
+2026-12-09 14:07:06,368 INFO  [default] reading "labelled_supertree/labelled_supertree.tre"...
+2026-12-09 14:07:06,377 INFO  [default] reading "labelled_supertree/labelled_supertree.tre"...
+2026-12-09 14:07:06,384 INFO  [default] reading "labelled_supertree/labelled_supertree.tre"...
+2026-12-09 14:07:06,408 INFO  [default] reading "labelled_supertree/labelled_supertree.tre"...
+2026-12-09 14:07:08,089 INFO  [default] reading "labelled_supertree/labelled_supertree_ottnames_without_monotypic.tre"...
+2026-12-09 14:07:08,108 INFO  [default] reading "labelled_supertree/labelled_supertree_ottnames.tre"...
+2026-12-09 14:07:09,716 INFO  [default] reading "labelled_supertree/labelled_supertree_simplified_ottnames.tre"...
+2026-12-09 14:07:09,895 INFO  [default] reading "grafted_solution/grafted_solution.tre"...

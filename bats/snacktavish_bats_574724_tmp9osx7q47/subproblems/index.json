@@ -1,0 +1,11694 @@
+{
+"subproblems": {
+"contested_taxa": {
+"1015445": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mops mops_node2747_ott598195",
+"name": "Mops mops",
+"node_id": "node2747",
+"ott": "ott598195"
+}
+],
+"parent": {
+"label": "_node2731 ",
+"node_id": "node2731"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mops midas_node2745_ott956753",
+"name": "Mops midas",
+"node_id": "node2745",
+"ott": "ott956753"
+}
+],
+"parent": {
+"label": "_node2733 ",
+"node_id": "node2733"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2739 ",
+"node_id": "node2739"
+}
+],
+"parent": {
+"label": "_node2738 ",
+"node_id": "node2738"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mops bakarii_node2743_ott873208",
+"name": "Mops bakarii",
+"node_id": "node2743",
+"ott": "ott873208"
+}
+],
+"parent": {
+"label": "_node2742 ",
+"node_id": "node2742"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951293 ",
+"node_id": "Tn12951293"
+}
+],
+"parent": {
+"label": "_Tn12951607 ",
+"node_id": "Tn12951607"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mops bakarii_Tn12951745_ott873208",
+"name": "Mops bakarii",
+"node_id": "Tn12951745",
+"ott": "ott873208"
+}
+],
+"parent": {
+"label": "_Tn12951159 ",
+"node_id": "Tn12951159"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mops midas_Tn12950216_ott956753",
+"name": "Mops midas",
+"node_id": "Tn12950216",
+"ott": "ott956753"
+}
+],
+"parent": {
+"label": "_Tn12950838 ",
+"node_id": "Tn12950838"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mops mops_Tn12950549_ott598195",
+"name": "Mops mops",
+"node_id": "Tn12950549",
+"ott": "ott598195"
+}
+],
+"parent": {
+"label": "_Tn12951679 ",
+"node_id": "Tn12951679"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mops midas_node12985_ott956753",
+"name": "Mops midas",
+"node_id": "node12985",
+"ott": "ott956753"
+}
+],
+"parent": {
+"label": "_node12967 ",
+"node_id": "node12967"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12981 ",
+"node_id": "node12981"
+}
+],
+"parent": {
+"label": "_node12969 ",
+"node_id": "node12969"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mops bakarii_node12980_ott873208",
+"name": "Mops bakarii",
+"node_id": "node12980",
+"ott": "ott873208"
+}
+],
+"parent": {
+"label": "_node12970 ",
+"node_id": "node12970"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mops midas_node661193_ott956753",
+"name": "Mops midas",
+"node_id": "node661193",
+"ott": "ott956753"
+}
+],
+"parent": {
+"label": "_node661192 ",
+"node_id": "node661192"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661200 ",
+"node_id": "node661200"
+}
+],
+"parent": {
+"label": "_node661198 ",
+"node_id": "node661198"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1016357": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Dermanura incomitata_Tn12916709_ott658640",
+"name": "Dermanura incomitata",
+"node_id": "Tn12916709",
+"ott": "ott658640"
+}
+],
+"parent": {
+"label": "_Tn12916556 ",
+"node_id": "Tn12916556"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus bogotensis_Tn12916559_ott130225",
+"name": "Artibeus bogotensis",
+"node_id": "Tn12916559",
+"ott": "ott130225"
+}
+],
+"parent": {
+"label": "_Tn12916688 ",
+"node_id": "Tn12916688"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Dermanura rava_node2569_ott1016359",
+"name": "Dermanura rava",
+"node_id": "node2569",
+"ott": "ott1016359"
+}
+],
+"parent": {
+"label": "_node2568 ",
+"node_id": "node2568"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dermanura bogotensis_node2577_ott130225",
+"name": "Dermanura bogotensis",
+"node_id": "node2577",
+"ott": "ott130225"
+}
+],
+"parent": {
+"label": "_node2575 ",
+"node_id": "node2575"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Dermanura incomitata_Tn12951605_ott658640",
+"name": "Dermanura incomitata",
+"node_id": "Tn12951605",
+"ott": "ott658640"
+}
+],
+"parent": {
+"label": "_Tn12950553 ",
+"node_id": "Tn12950553"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dermanura rava_Tn12950845_ott1016359",
+"name": "Dermanura rava",
+"node_id": "Tn12950845",
+"ott": "ott1016359"
+}
+],
+"parent": {
+"label": "_Tn12951234 ",
+"node_id": "Tn12951234"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Dermanura rava_node13081_ott1016359",
+"name": "Dermanura rava",
+"node_id": "node13081",
+"ott": "ott1016359"
+}
+],
+"parent": {
+"label": "_node13079 ",
+"node_id": "node13079"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dermanura bogotensis_node13086_ott130225",
+"name": "Dermanura bogotensis",
+"node_id": "node13086",
+"ott": "ott130225"
+}
+],
+"parent": {
+"label": "_node13084 ",
+"node_id": "node13084"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Dermanura incomitata_node661104_ott658640",
+"name": "Dermanura incomitata",
+"node_id": "node661104",
+"ott": "ott658640"
+}
+],
+"parent": {
+"label": "_node661102 ",
+"node_id": "node661102"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dermanura rava_node661111_ott1016359",
+"name": "Dermanura rava",
+"node_id": "node661111",
+"ott": "ott1016359"
+}
+],
+"parent": {
+"label": "_node661110 ",
+"node_id": "node661110"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus bogotensis_node661120_ott130225",
+"name": "Artibeus glaucus bogotensis",
+"node_id": "node661120",
+"ott": "ott130225"
+}
+],
+"parent": {
+"label": "_node661117 ",
+"node_id": "node661117"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1034143": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pteropus seychellensis comorensis_node11961_ott508054",
+"name": "Pteropus seychellensis comorensis",
+"node_id": "node11961",
+"ott": "ott508054"
+}
+],
+"parent": {
+"label": "_node11957 ",
+"node_id": "node11957"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pteropus seychellensis seychellensis_node11960_ott379794",
+"name": "Pteropus seychellensis seychellensis",
+"node_id": "node11960",
+"ott": "ott379794"
+}
+],
+"parent": {
+"label": "_node11958 ",
+"node_id": "node11958"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pteropus seychellensis seychellensis_node660601_ott379794",
+"name": "Pteropus seychellensis seychellensis",
+"node_id": "node660601",
+"ott": "ott379794"
+}
+],
+"parent": {
+"label": "_node660599 ",
+"node_id": "node660599"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pteropus seychellensis comoroensis_node660603_ott508054",
+"name": "Pteropus seychellensis comoroensis",
+"node_id": "node660603",
+"ott": "ott508054"
+}
+],
+"parent": {
+"label": "_node660602 ",
+"node_id": "node660602"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1039974": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916523 ",
+"node_id": "Tn12916523"
+}
+],
+"parent": {
+"label": "_Tn12916565 ",
+"node_id": "Tn12916565"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916586 ",
+"node_id": "Tn12916586"
+}
+],
+"parent": {
+"label": "_Tn12916546 ",
+"node_id": "Tn12916546"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2682 ",
+"node_id": "node2682"
+}
+],
+"parent": {
+"label": "_node2650 ",
+"node_id": "node2650"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2652 ",
+"node_id": "node2652"
+}
+],
+"parent": {
+"label": "_node2651 ",
+"node_id": "node2651"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951021 ",
+"node_id": "Tn12951021"
+}
+],
+"parent": {
+"label": "_Tn12950827 ",
+"node_id": "Tn12950827"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951661 ",
+"node_id": "Tn12951661"
+}
+],
+"parent": {
+"label": "_Tn12951691 ",
+"node_id": "Tn12951691"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Choeroniscus minor_node222_ott596426",
+"name": "Choeroniscus minor",
+"node_id": "node222",
+"ott": "ott596426"
+}
+],
+"parent": {
+"label": "_node221 ",
+"node_id": "node221"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node227 ",
+"node_id": "node227"
+}
+],
+"parent": {
+"label": "_node223 ",
+"node_id": "node223"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13296 ",
+"node_id": "node13296"
+}
+],
+"parent": {
+"label": "_node13260 ",
+"node_id": "node13260"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13262 ",
+"node_id": "node13262"
+}
+],
+"parent": {
+"label": "_node13261 ",
+"node_id": "node13261"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660947 ",
+"node_id": "node660947"
+}
+],
+"parent": {
+"label": "_node660937 ",
+"node_id": "node660937"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660939 ",
+"node_id": "node660939"
+}
+],
+"parent": {
+"label": "_node660938 ",
+"node_id": "node660938"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1039982": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus planirostris hercules_node661136_ott62486",
+"name": "Artibeus planirostris hercules",
+"node_id": "node661136",
+"ott": "ott62486"
+}
+],
+"parent": {
+"label": "_node661134 ",
+"node_id": "node661134"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus planirostris trinitatis_node661165_ott62482",
+"name": "Artibeus planirostris trinitatis",
+"node_id": "node661165",
+"ott": "ott62482"
+}
+],
+"parent": {
+"label": "_node661164 ",
+"node_id": "node661164"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661170 ",
+"node_id": "node661170"
+}
+],
+"parent": {
+"label": "_node661166 ",
+"node_id": "node661166"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus planirostris planirostris_node661169_ott62485",
+"name": "Artibeus planirostris planirostris",
+"node_id": "node661169",
+"ott": "ott62485"
+}
+],
+"parent": {
+"label": "_node661167 ",
+"node_id": "node661167"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1039984": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916574 ",
+"node_id": "Tn12916574"
+}
+],
+"parent": {
+"label": "_Tn12916486 ",
+"node_id": "Tn12916486"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916678 ",
+"node_id": "Tn12916678"
+}
+],
+"parent": {
+"label": "_Tn12916729 ",
+"node_id": "Tn12916729"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2440 ",
+"node_id": "node2440"
+}
+],
+"parent": {
+"label": "_node2434 ",
+"node_id": "node2434"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2455 ",
+"node_id": "node2455"
+}
+],
+"parent": {
+"label": "_node2454 ",
+"node_id": "node2454"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951577 ",
+"node_id": "Tn12951577"
+}
+],
+"parent": {
+"label": "_Tn12950669 ",
+"node_id": "Tn12950669"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950369 ",
+"node_id": "Tn12950369"
+}
+],
+"parent": {
+"label": "_Tn12950735 ",
+"node_id": "Tn12950735"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Rhinophylla pumilio_node202_ott546394",
+"name": "Rhinophylla pumilio",
+"node_id": "node202",
+"ott": "ott546394"
+}
+],
+"parent": {
+"label": "_node201 ",
+"node_id": "node201"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Carollia perspicillata_node217_ott1039980",
+"name": "Carollia perspicillata",
+"node_id": "node217",
+"ott": "ott1039980"
+}
+],
+"parent": {
+"label": "_node216 ",
+"node_id": "node216"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13201 ",
+"node_id": "node13201"
+}
+],
+"parent": {
+"label": "_node13025 ",
+"node_id": "node13025"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13207 ",
+"node_id": "node13207"
+}
+],
+"parent": {
+"label": "_node13206 ",
+"node_id": "node13206"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660963 ",
+"node_id": "node660963"
+}
+],
+"parent": {
+"label": "_node660962 ",
+"node_id": "node660962"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660975 ",
+"node_id": "node660975"
+}
+],
+"parent": {
+"label": "_node660969 ",
+"node_id": "node660969"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1039986": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916481 ",
+"node_id": "Tn12916481"
+}
+],
+"parent": {
+"label": "_Tn12916424 ",
+"node_id": "Tn12916424"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916783 ",
+"node_id": "Tn12916783"
+}
+],
+"parent": {
+"label": "_Tn12916584 ",
+"node_id": "Tn12916584"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916669 ",
+"node_id": "Tn12916669"
+}
+],
+"parent": {
+"label": "_Tn12916744 ",
+"node_id": "Tn12916744"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916452 ",
+"node_id": "Tn12916452"
+}
+],
+"parent": {
+"label": "_Tn12916617 ",
+"node_id": "Tn12916617"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916614 ",
+"node_id": "Tn12916614"
+}
+],
+"parent": {
+"label": "_Tn12916486 ",
+"node_id": "Tn12916486"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2357 ",
+"node_id": "node2357"
+}
+],
+"parent": {
+"label": "_node2356 ",
+"node_id": "node2356"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2367 ",
+"node_id": "node2367"
+}
+],
+"parent": {
+"label": "_node2366 ",
+"node_id": "node2366"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2390 ",
+"node_id": "node2390"
+}
+],
+"parent": {
+"label": "_node2389 ",
+"node_id": "node2389"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mimon bennettii_node2453_ott780064",
+"name": "Mimon bennettii",
+"node_id": "node2453",
+"ott": "ott780064"
+}
+],
+"parent": {
+"label": "_node2433 ",
+"node_id": "node2433"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2435 ",
+"node_id": "node2435"
+}
+],
+"parent": {
+"label": "_node2434 ",
+"node_id": "node2434"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951702 ",
+"node_id": "Tn12951702"
+}
+],
+"parent": {
+"label": "_Tn12951701 ",
+"node_id": "Tn12951701"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951125 ",
+"node_id": "Tn12951125"
+}
+],
+"parent": {
+"label": "_Tn12951423 ",
+"node_id": "Tn12951423"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951060 ",
+"node_id": "Tn12951060"
+}
+],
+"parent": {
+"label": "_Tn12951610 ",
+"node_id": "Tn12951610"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950962 ",
+"node_id": "Tn12950962"
+}
+],
+"parent": {
+"label": "_Tn12950735 ",
+"node_id": "Tn12950735"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Macrotus waterhousii_node190_ott267994",
+"name": "Macrotus waterhousii",
+"node_id": "node190",
+"ott": "ott267994"
+}
+],
+"parent": {
+"label": "_node189 ",
+"node_id": "node189"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris megalotis_node192_ott218140",
+"name": "Micronycteris megalotis",
+"node_id": "node192",
+"ott": "ott218140"
+}
+],
+"parent": {
+"label": "_node191 ",
+"node_id": "node191"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node232 ",
+"node_id": "node232"
+}
+],
+"parent": {
+"label": "_node194 ",
+"node_id": "node194"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchorhina inusitata_node197_ott856227",
+"name": "Lonchorhina inusitata",
+"node_id": "node197",
+"ott": "ott856227"
+}
+],
+"parent": {
+"label": "_node196 ",
+"node_id": "node196"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node218 ",
+"node_id": "node218"
+}
+],
+"parent": {
+"label": "_node216 ",
+"node_id": "node216"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13376 ",
+"node_id": "node13376"
+}
+],
+"parent": {
+"label": "_node13018 ",
+"node_id": "node13018"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13353 ",
+"node_id": "node13353"
+}
+],
+"parent": {
+"label": "_node13019 ",
+"node_id": "node13019"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13254 ",
+"node_id": "node13254"
+}
+],
+"parent": {
+"label": "_node13022 ",
+"node_id": "node13022"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13220 ",
+"node_id": "node13220"
+}
+],
+"parent": {
+"label": "_node13206 ",
+"node_id": "node13206"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13313 ",
+"node_id": "node13313"
+}
+],
+"parent": {
+"label": "_node13259 ",
+"node_id": "node13259"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660859 ",
+"node_id": "node660859"
+}
+],
+"parent": {
+"label": "_node660858 ",
+"node_id": "node660858"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660863 ",
+"node_id": "node660863"
+}
+],
+"parent": {
+"label": "_node660862 ",
+"node_id": "node660862"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchorhina aurita_node660891_ott218142",
+"name": "Lonchorhina aurita",
+"node_id": "node660891",
+"ott": "ott218142"
+}
+],
+"parent": {
+"label": "_node660890 ",
+"node_id": "node660890"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660898 ",
+"node_id": "node660898"
+}
+],
+"parent": {
+"label": "_node660892 ",
+"node_id": "node660892"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660970 ",
+"node_id": "node660970"
+}
+],
+"parent": {
+"label": "_node660969 ",
+"node_id": "node660969"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1055363": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus bottae anatolicus_node661400_ott626352",
+"name": "Eptesicus bottae anatolicus",
+"node_id": "node661400",
+"ott": "ott626352"
+}
+],
+"parent": {
+"label": "_node661399 ",
+"node_id": "node661399"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus bottae ognevi_node661405_ott589483",
+"name": "Eptesicus bottae ognevi",
+"node_id": "node661405",
+"ott": "ott589483"
+}
+],
+"parent": {
+"label": "_node661402 ",
+"node_id": "node661402"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661413 ",
+"node_id": "node661413"
+}
+],
+"parent": {
+"label": "_node661409 ",
+"node_id": "node661409"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"10725": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Macroglossus minimus_node660497_ott10730",
+"name": "Macroglossus minimus",
+"node_id": "node660497",
+"ott": "ott10730"
+}
+],
+"parent": {
+"label": "_node660496 ",
+"node_id": "node660496"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Macroglossus sobrinus_node660499_ott606018",
+"name": "Macroglossus sobrinus",
+"node_id": "node660499",
+"ott": "ott606018"
+}
+],
+"parent": {
+"label": "_node660498 ",
+"node_id": "node660498"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"10727": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3243 ",
+"node_id": "node3243"
+}
+],
+"parent": {
+"label": "_node3242 ",
+"node_id": "node3242"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node3340 ott5266427",
+"node_id": "node3340",
+"ott": "ott5266427"
+}
+],
+"parent": {
+"label": "_node3338 ",
+"node_id": "node3338"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3350 ",
+"node_id": "node3350"
+}
+],
+"parent": {
+"label": "_node3349 ",
+"node_id": "node3349"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node3360 ott68493",
+"node_id": "node3360",
+"ott": "ott68493"
+},
+{
+"label": "node3360 ott68494",
+"node_id": "node3360",
+"ott": "ott68494"
+}
+],
+"parent": {
+"label": "_node3359 ",
+"node_id": "node3359"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3362 ",
+"node_id": "node3362"
+}
+],
+"parent": {
+"label": "_node3361 ",
+"node_id": "node3361"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node3377 ott5266428",
+"node_id": "node3377",
+"ott": "ott5266428"
+}
+],
+"parent": {
+"label": "_node3373 ",
+"node_id": "node3373"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Tn12950360 ott5266427",
+"node_id": "Tn12950360",
+"ott": "ott5266427"
+}
+],
+"parent": {
+"label": "_Tn12951468 ",
+"node_id": "Tn12951468"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951511 ",
+"node_id": "Tn12951511"
+}
+],
+"parent": {
+"label": "_Tn12951124 ",
+"node_id": "Tn12951124"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950959 ",
+"node_id": "Tn12950959"
+}
+],
+"parent": {
+"label": "_Tn12950622 ",
+"node_id": "Tn12950622"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus fuscus_Tn12950751_ott10737",
+"name": "Eptesicus fuscus",
+"node_id": "Tn12950751",
+"ott": "ott10737"
+}
+],
+"parent": {
+"label": "_Tn12951506 ",
+"node_id": "Tn12951506"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950744 ",
+"node_id": "Tn12950744"
+}
+],
+"parent": {
+"label": "_Tn12950304 ",
+"node_id": "Tn12950304"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12304 ",
+"node_id": "node12304"
+}
+],
+"parent": {
+"label": "_node12292 ",
+"node_id": "node12292"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12380 ",
+"node_id": "node12380"
+}
+],
+"parent": {
+"label": "_node12379 ",
+"node_id": "node12379"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus nasutus nasutus_node17_ott5266427",
+"name": "Eptesicus nasutus nasutus",
+"node_id": "node17",
+"ott": "ott5266427"
+}
+],
+"parent": {
+"label": "_node14 ",
+"node_id": "node14"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node157 ",
+"node_id": "node157"
+}
+],
+"parent": {
+"label": "_node31 ",
+"node_id": "node31"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node148 ",
+"node_id": "node148"
+}
+],
+"parent": {
+"label": "_node32 ",
+"node_id": "node32"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node107 ",
+"node_id": "node107"
+}
+],
+"parent": {
+"label": "_node33 ",
+"node_id": "node33"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node99 ",
+"node_id": "node99"
+}
+],
+"parent": {
+"label": "_node34 ",
+"node_id": "node34"
+}
+}
+],
+"study_id": "ot_3372",
+"tree_filename": "ot_3372@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "node661373 ott5266427",
+"node_id": "node661373",
+"ott": "ott5266427"
+}
+],
+"parent": {
+"label": "_node661371 ",
+"node_id": "node661371"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661389 ",
+"node_id": "node661389"
+}
+],
+"parent": {
+"label": "_node661385 ",
+"node_id": "node661385"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus regulus_node661465_ott383887",
+"name": "Eptesicus regulus",
+"node_id": "node661465",
+"ott": "ott383887"
+}
+],
+"parent": {
+"label": "_node661464 ",
+"node_id": "node661464"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node1112107 ",
+"node_id": "node1112107"
+}
+],
+"parent": {
+"label": "_node1112013 ",
+"node_id": "node1112013"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node1112089 ",
+"node_id": "node1112089"
+}
+],
+"parent": {
+"label": "_node1112015 ",
+"node_id": "node1112015"
+}
+}
+],
+"study_id": "pg_2401",
+"tree_filename": "pg_2401@tree6387.tre",
+"tree_id": "tree6387"
+}
+],
+"1076845": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Hipposideros turpis turpis_node12051_ott339602",
+"name": "Hipposideros turpis turpis",
+"node_id": "node12051",
+"ott": "ott339602"
+}
+],
+"parent": {
+"label": "_node12047 ",
+"node_id": "node12047"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hipposideros turpis pendelburyi_node12066_ott1022383",
+"name": "Hipposideros turpis pendelburyi",
+"node_id": "node12066",
+"ott": "ott1022383"
+}
+],
+"parent": {
+"label": "_node12065 ",
+"node_id": "node12065"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"1080286": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12639 ",
+"node_id": "node12639"
+}
+],
+"parent": {
+"label": "_node12631 ",
+"node_id": "node12631"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myotis blythii omari_node12634_ott1038701",
+"name": "Myotis blythii omari",
+"node_id": "node12634",
+"ott": "ott1038701"
+}
+],
+"parent": {
+"label": "_node12633 ",
+"node_id": "node12633"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661717 ",
+"node_id": "node661717"
+}
+],
+"parent": {
+"label": "_node661716 ",
+"node_id": "node661716"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myotis blythii omari_node661722_ott1038701",
+"name": "Myotis blythii omari",
+"node_id": "node661722",
+"ott": "ott1038701"
+}
+],
+"parent": {
+"label": "_node661721 ",
+"node_id": "node661721"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"1080297": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3237 ",
+"node_id": "node3237"
+}
+],
+"parent": {
+"label": "_node3233 ",
+"node_id": "node3233"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3260 ",
+"node_id": "node3260"
+}
+],
+"parent": {
+"label": "_node3250 ",
+"node_id": "node3250"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3252 ",
+"node_id": "node3252"
+}
+],
+"parent": {
+"label": "_node3251 ",
+"node_id": "node3251"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hypsugo cadornae_node3258_ott626354",
+"name": "Hypsugo cadornae",
+"node_id": "node3258",
+"ott": "ott626354"
+}
+],
+"parent": {
+"label": "_node3257 ",
+"node_id": "node3257"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Hypsugo anchietae_node12279_ott450573",
+"name": "Hypsugo anchietae",
+"node_id": "node12279",
+"ott": "ott450573"
+}
+],
+"parent": {
+"label": "_node12273 ",
+"node_id": "node12273"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12310 ",
+"node_id": "node12310"
+}
+],
+"parent": {
+"label": "_node12290 ",
+"node_id": "node12290"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node1112051 ",
+"node_id": "node1112051"
+},
+{
+"label": "_node1112064 ",
+"node_id": "node1112064"
+}
+],
+"parent": {
+"label": "_node1112050 ",
+"node_id": "node1112050"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus imbricatus_node1112062_ott3613840",
+"name": "Pipistrellus imbricatus",
+"node_id": "node1112062",
+"ott": "ott3613840"
+}
+],
+"parent": {
+"label": "_node1112058 ",
+"node_id": "node1112058"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus arabicus_node1112061_ott3613869",
+"name": "Pipistrellus arabicus",
+"node_id": "node1112061",
+"ott": "ott3613869"
+}
+],
+"parent": {
+"label": "_node1112059 ",
+"node_id": "node1112059"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus musciculus_node1112070_ott3613836",
+"name": "Pipistrellus musciculus",
+"node_id": "node1112070",
+"ott": "ott3613836"
+}
+],
+"parent": {
+"label": "_node1112068 ",
+"node_id": "node1112068"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus anthonyi_node1112076_ott3613829",
+"name": "Pipistrellus anthonyi",
+"node_id": "node1112076",
+"ott": "ott3613829"
+},
+{
+"label": "Pipistrellus joffrei_node1112077_ott3613846",
+"name": "Pipistrellus joffrei",
+"node_id": "node1112077",
+"ott": "ott3613846"
+}
+],
+"parent": {
+"label": "_node1112074 ",
+"node_id": "node1112074"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Falsistrellus petersi_node1112100_ott3614193",
+"name": "Falsistrellus petersi",
+"node_id": "node1112100",
+"ott": "ott3614193"
+}
+],
+"parent": {
+"label": "_node1112097 ",
+"node_id": "node1112097"
+}
+}
+],
+"study_id": "pg_2401",
+"tree_filename": "pg_2401@tree6387.tre",
+"tree_id": "tree6387"
+}
+],
+"113364": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node1981 ",
+"node_id": "node1981"
+}
+],
+"parent": {
+"label": "_node1980 ",
+"node_id": "node1980"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node1998 ",
+"node_id": "node1998"
+}
+],
+"parent": {
+"label": "_node1996 ",
+"node_id": "node1996"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Hipposideros commersoni_Tn12950706_ott156174",
+"name": "Hipposideros commersoni",
+"node_id": "Tn12950706",
+"ott": "ott156174"
+}
+],
+"parent": {
+"label": "_Tn12951320 ",
+"node_id": "Tn12951320"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951254 ",
+"node_id": "Tn12951254"
+}
+],
+"parent": {
+"label": "_Tn12951462 ",
+"node_id": "Tn12951462"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12083 ",
+"node_id": "node12083"
+}
+],
+"parent": {
+"label": "_node11997 ",
+"node_id": "node11997"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hipposideros coronatus_node12077_ott553022",
+"name": "Hipposideros coronatus",
+"node_id": "node12077",
+"ott": "ott553022"
+}
+],
+"parent": {
+"label": "_node11999 ",
+"node_id": "node11999"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12001 ",
+"node_id": "node12001"
+}
+],
+"parent": {
+"label": "_node12000 ",
+"node_id": "node12000"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hipposideros jonesi_node12076_ott690296",
+"name": "Hipposideros jonesi",
+"node_id": "node12076",
+"ott": "ott690296"
+}
+],
+"parent": {
+"label": "_node12042 ",
+"node_id": "node12042"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12044 ",
+"node_id": "node12044"
+}
+],
+"parent": {
+"label": "_node12043 ",
+"node_id": "node12043"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hipposideros obscurus_node12075_ott1066860",
+"name": "Hipposideros obscurus",
+"node_id": "node12075",
+"ott": "ott1066860"
+}
+],
+"parent": {
+"label": "_node12073 ",
+"node_id": "node12073"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660636 ",
+"node_id": "node660636"
+}
+],
+"parent": {
+"label": "_node660635 ",
+"node_id": "node660635"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660647 ",
+"node_id": "node660647"
+}
+],
+"parent": {
+"label": "_node660641 ",
+"node_id": "node660641"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"113367": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Epomophorus wahlbergi_node2309_ott113368",
+"name": "Epomophorus wahlbergi",
+"node_id": "node2309",
+"ott": "ott113368"
+}
+],
+"parent": {
+"label": "_node2308 ",
+"node_id": "node2308"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomophorus labiatus_node2311_ott1004006",
+"name": "Epomophorus labiatus",
+"node_id": "node2311",
+"ott": "ott1004006"
+}
+],
+"parent": {
+"label": "_node2310 ",
+"node_id": "node2310"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomophorus gambianus_node2314_ott790965",
+"name": "Epomophorus gambianus",
+"node_id": "node2314",
+"ott": "ott790965"
+}
+],
+"parent": {
+"label": "_node2312 ",
+"node_id": "node2312"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950621 ",
+"node_id": "Tn12950621"
+}
+],
+"parent": {
+"label": "_Tn12951627 ",
+"node_id": "Tn12951627"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951467 ",
+"node_id": "Tn12951467"
+}
+],
+"parent": {
+"label": "_Tn12951711 ",
+"node_id": "Tn12951711"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Epomophorus wahlbergi_node11773_ott113368",
+"name": "Epomophorus wahlbergi",
+"node_id": "node11773",
+"ott": "ott113368"
+}
+],
+"parent": {
+"label": "_node11769 ",
+"node_id": "node11769"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomophorus gambianus_node11771_ott790965",
+"name": "Epomophorus gambianus",
+"node_id": "node11771",
+"ott": "ott790965"
+}
+],
+"parent": {
+"label": "_node11770 ",
+"node_id": "node11770"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"113370": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Eonycteris spelaea_node11791_ott113372",
+"name": "Eonycteris spelaea",
+"node_id": "node11791",
+"ott": "ott113372"
+}
+],
+"parent": {
+"label": "_node11787 ",
+"node_id": "node11787"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eonycteris robusta_node11790_ott89715",
+"name": "Eonycteris robusta",
+"node_id": "node11790",
+"ott": "ott89715"
+}
+],
+"parent": {
+"label": "_node11788 ",
+"node_id": "node11788"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"120204": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Chilonatalus micropus_node13011_ott6795",
+"name": "Chilonatalus micropus",
+"node_id": "node13011",
+"ott": "ott6795"
+}
+],
+"parent": {
+"label": "_node13007 ",
+"node_id": "node13007"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chilonatalus tumidifrons_node13010_ott120235",
+"name": "Chilonatalus tumidifrons",
+"node_id": "node13010",
+"ott": "ott120235"
+}
+],
+"parent": {
+"label": "_node13008 ",
+"node_id": "node13008"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Chilonatalus tumidifrons_node661301_ott120235",
+"name": "Chilonatalus tumidifrons",
+"node_id": "node661301",
+"ott": "ott120235"
+}
+],
+"parent": {
+"label": "_node661300 ",
+"node_id": "node661300"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chilonatalus micropus_node661303_ott6795",
+"name": "Chilonatalus micropus",
+"node_id": "node661303",
+"ott": "ott6795"
+}
+],
+"parent": {
+"label": "_node661302 ",
+"node_id": "node661302"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"127239": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Molossops neglectus_node2761_ott856222",
+"name": "Molossops neglectus",
+"node_id": "node2761",
+"ott": "ott856222"
+}
+],
+"parent": {
+"label": "_node2760 ",
+"node_id": "node2760"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Molossops temminckii_node2763_ott633522",
+"name": "Molossops temminckii",
+"node_id": "node2763",
+"ott": "ott633522"
+}
+],
+"parent": {
+"label": "_node2762 ",
+"node_id": "node2762"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Molossops mattogrossensis_node2790_ott132211",
+"name": "Molossops mattogrossensis",
+"node_id": "node2790",
+"ott": "ott132211"
+}
+],
+"parent": {
+"label": "_node2784 ",
+"node_id": "node2784"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951061 ",
+"node_id": "Tn12951061"
+}
+],
+"parent": {
+"label": "_Tn12951567 ",
+"node_id": "Tn12951567"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Molossops mattogrossensis_Tn12951202_ott132211",
+"name": "Molossops mattogrossensis",
+"node_id": "Tn12951202",
+"ott": "ott132211"
+}
+],
+"parent": {
+"label": "_Tn12951572 ",
+"node_id": "Tn12951572"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Molossops temminckii_node12924_ott633522",
+"name": "Molossops temminckii",
+"node_id": "node12924",
+"ott": "ott633522"
+}
+],
+"parent": {
+"label": "_node12920 ",
+"node_id": "node12920"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Molossops mattogrossensis_node12922_ott132211",
+"name": "Molossops mattogrossensis",
+"node_id": "node12922",
+"ott": "ott132211"
+}
+],
+"parent": {
+"label": "_node12921 ",
+"node_id": "node12921"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"15443": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12400 ",
+"node_id": "node12400"
+}
+],
+"parent": {
+"label": "_node12382 ",
+"node_id": "node12382"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus serotinus pachyomus_node12399_ott5266422",
+"name": "Eptesicus serotinus pachyomus",
+"node_id": "node12399",
+"ott": "ott5266422"
+}
+],
+"parent": {
+"label": "_node12383 ",
+"node_id": "node12383"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus serotinus mirza_node12392_ott589485",
+"name": "Eptesicus serotinus mirza",
+"node_id": "node12392",
+"ott": "ott589485"
+}
+],
+"parent": {
+"label": "_node12386 ",
+"node_id": "node12386"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus serotinus turcomanus_node12389_ott589487",
+"name": "Eptesicus serotinus turcomanus",
+"node_id": "node12389",
+"ott": "ott589487"
+}
+],
+"parent": {
+"label": "_node12388 ",
+"node_id": "node12388"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus serotinus pachyomus_node161_ott5266422",
+"name": "Eptesicus serotinus pachyomus",
+"node_id": "node161",
+"ott": "ott5266422"
+}
+],
+"parent": {
+"label": "_node157 ",
+"node_id": "node157"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus serotinus serotinus_node155_ott5266424",
+"name": "Eptesicus serotinus serotinus",
+"node_id": "node155",
+"ott": "ott5266424"
+}
+],
+"parent": {
+"label": "_node151 ",
+"node_id": "node151"
+}
+}
+],
+"study_id": "ot_3372",
+"tree_filename": "ot_3372@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"190905": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2966 ",
+"node_id": "node2966"
+}
+],
+"parent": {
+"label": "_node2914 ",
+"node_id": "node2914"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2916 ",
+"node_id": "node2916"
+}
+],
+"parent": {
+"label": "_node2915 ",
+"node_id": "node2915"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2957 ",
+"node_id": "node2957"
+}
+],
+"parent": {
+"label": "_node2951 ",
+"node_id": "node2951"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Murina chrysochaetes_node2953_ott6146516",
+"name": "Murina chrysochaetes",
+"node_id": "node2953",
+"ott": "ott6146516"
+}
+],
+"parent": {
+"label": "_node2952 ",
+"node_id": "node2952"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Murina harpioloides_node2955_ott180044",
+"name": "Murina harpioloides",
+"node_id": "node2955",
+"ott": "ott180044"
+}
+],
+"parent": {
+"label": "_node2954 ",
+"node_id": "node2954"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661531 ",
+"node_id": "node661531"
+}
+],
+"parent": {
+"label": "_node661530 ",
+"node_id": "node661530"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661536 ",
+"node_id": "node661536"
+}
+],
+"parent": {
+"label": "_node661534 ",
+"node_id": "node661534"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"192009": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2228 ",
+"node_id": "node2228"
+}
+],
+"parent": {
+"label": "_node2224 ",
+"node_id": "node2224"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2264 ",
+"node_id": "node2264"
+}
+],
+"parent": {
+"label": "_node2250 ",
+"node_id": "node2250"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2271 ",
+"node_id": "node2271"
+}
+],
+"parent": {
+"label": "_node2270 ",
+"node_id": "node2270"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951442 ",
+"node_id": "Tn12951442"
+}
+],
+"parent": {
+"label": "_Tn12951080 ",
+"node_id": "Tn12951080"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951432 ",
+"node_id": "Tn12951432"
+}
+],
+"parent": {
+"label": "_Tn12951073 ",
+"node_id": "Tn12951073"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951775 ",
+"node_id": "Tn12951775"
+}
+],
+"parent": {
+"label": "_Tn12951481 ",
+"node_id": "Tn12951481"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Eonycteris spelaea_node11791_ott113372",
+"name": "Eonycteris spelaea",
+"node_id": "node11791",
+"ott": "ott113372"
+}
+],
+"parent": {
+"label": "_node11787 ",
+"node_id": "node11787"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eonycteris robusta_node11790_ott89715",
+"name": "Eonycteris robusta",
+"node_id": "node11790",
+"ott": "ott89715"
+}
+],
+"parent": {
+"label": "_node11788 ",
+"node_id": "node11788"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11856 ",
+"node_id": "node11856"
+}
+],
+"parent": {
+"label": "_node11836 ",
+"node_id": "node11836"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11990 ",
+"node_id": "node11990"
+}
+],
+"parent": {
+"label": "_node11980 ",
+"node_id": "node11980"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "node660495 ott164533",
+"node_id": "node660495",
+"ott": "ott164533"
+}
+],
+"parent": {
+"label": "_node660494 ",
+"node_id": "node660494"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Macroglossus minimus_node660497_ott10730",
+"name": "Macroglossus minimus",
+"node_id": "node660497",
+"ott": "ott10730"
+}
+],
+"parent": {
+"label": "_node660496 ",
+"node_id": "node660496"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Macroglossus sobrinus_node660499_ott606018",
+"name": "Macroglossus sobrinus",
+"node_id": "node660499",
+"ott": "ott606018"
+}
+],
+"parent": {
+"label": "_node660498 ",
+"node_id": "node660498"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eonycteris spelaea_node660510_ott113372",
+"name": "Eonycteris spelaea",
+"node_id": "node660510",
+"ott": "ott113372"
+}
+],
+"parent": {
+"label": "_node660509 ",
+"node_id": "node660509"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660553 ",
+"node_id": "node660553"
+}
+],
+"parent": {
+"label": "_node660543 ",
+"node_id": "node660543"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"235405": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3325 ",
+"node_id": "node3325"
+}
+],
+"parent": {
+"label": "_node3324 ",
+"node_id": "node3324"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3333 ",
+"node_id": "node3333"
+}
+],
+"parent": {
+"label": "_node3331 ",
+"node_id": "node3331"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"238416": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus kalinowskii_node2709_ott301610",
+"name": "Mormopterus kalinowskii",
+"node_id": "node2709",
+"ott": "ott301610"
+}
+],
+"parent": {
+"label": "_node2708 ",
+"node_id": "node2708"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2726 ",
+"node_id": "node2726"
+}
+],
+"parent": {
+"label": "_node2725 ",
+"node_id": "node2725"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"238418": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Tadarida aegyptiaca_node2755_ott263936",
+"name": "Tadarida aegyptiaca",
+"node_id": "node2755",
+"ott": "ott263936"
+}
+],
+"parent": {
+"label": "_node2753 ",
+"node_id": "node2753"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2757 ",
+"node_id": "node2757"
+}
+],
+"parent": {
+"label": "_node2756 ",
+"node_id": "node2756"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Tadarida fulminans_node2764_ott609829",
+"name": "Tadarida fulminans",
+"node_id": "node2764",
+"ott": "ott609829"
+}
+],
+"parent": {
+"label": "_node2762 ",
+"node_id": "node2762"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node2824 ott541661",
+"node_id": "node2824",
+"ott": "ott541661"
+}
+],
+"parent": {
+"label": "_node2823 ",
+"node_id": "node2823"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950349 ",
+"node_id": "Tn12950349"
+}
+],
+"parent": {
+"label": "_Tn12951633 ",
+"node_id": "Tn12951633"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Tn12950348 ott541661",
+"node_id": "Tn12950348",
+"ott": "ott541661"
+}
+],
+"parent": {
+"label": "_Tn12951586 ",
+"node_id": "Tn12951586"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Tadarida aegyptiaca_Tn12950488_ott263936",
+"name": "Tadarida aegyptiaca",
+"node_id": "Tn12950488",
+"ott": "ott263936"
+}
+],
+"parent": {
+"label": "_Tn12950498 ",
+"node_id": "Tn12950498"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12987 ",
+"node_id": "node12987"
+}
+],
+"parent": {
+"label": "_node12883 ",
+"node_id": "node12883"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Tadarida australis_node12958_ott3613948",
+"name": "Tadarida australis",
+"node_id": "node12958",
+"ott": "ott3613948"
+}
+],
+"parent": {
+"label": "_node12940 ",
+"node_id": "node12940"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node12963 ott541661",
+"node_id": "node12963",
+"ott": "ott541661"
+}
+],
+"parent": {
+"label": "_node12962 ",
+"node_id": "node12962"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "node661180 ott541661",
+"node_id": "node661180",
+"ott": "ott541661"
+}
+],
+"parent": {
+"label": "_node661179 ",
+"node_id": "node661179"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661183 ",
+"node_id": "node661183"
+}
+],
+"parent": {
+"label": "_node661182 ",
+"node_id": "node661182"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"238419": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Myotis cf. nipalensis kukunorensis_node661527_ott636386",
+"name": "Myotis cf. nipalensis kukunorensis",
+"node_id": "node661527",
+"ott": "ott636386"
+}
+],
+"parent": {
+"label": "_node661526 ",
+"node_id": "node661526"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661540 ",
+"node_id": "node661540"
+}
+],
+"parent": {
+"label": "_node661539 ",
+"node_id": "node661539"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661617 ",
+"node_id": "node661617"
+}
+],
+"parent": {
+"label": "_node661613 ",
+"node_id": "node661613"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"238425": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii pallidus_node12866_ott319315",
+"name": "Miniopterus schreibersii pallidus",
+"node_id": "node12866",
+"ott": "ott319315"
+}
+],
+"parent": {
+"label": "_node12840 ",
+"node_id": "node12840"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii schreibersii_node12881_ott366155",
+"name": "Miniopterus schreibersii schreibersii",
+"node_id": "node12881",
+"ott": "ott366155"
+}
+],
+"parent": {
+"label": "_node12875 ",
+"node_id": "node12875"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii blepotis_node660781_ott1002668",
+"name": "Miniopterus schreibersii blepotis",
+"node_id": "node660781",
+"ott": "ott1002668"
+}
+],
+"parent": {
+"label": "_node660780 ",
+"node_id": "node660780"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii orianae_node660786_ott1002683",
+"name": "Miniopterus schreibersii orianae",
+"node_id": "node660786",
+"ott": "ott1002683"
+}
+],
+"parent": {
+"label": "_node660784 ",
+"node_id": "node660784"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii pallidus_node660788_ott319315",
+"name": "Miniopterus schreibersii pallidus",
+"node_id": "node660788",
+"ott": "ott319315"
+}
+],
+"parent": {
+"label": "_node660787 ",
+"node_id": "node660787"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"238434": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "node17 ott507837",
+"node_id": "node17",
+"ott": "ott507837"
+},
+{
+"label": "node17 ott588213",
+"node_id": "node17",
+"ott": "ott588213"
+},
+{
+"label": "node17 ott864246",
+"node_id": "node17",
+"ott": "ott864246"
+},
+{
+"label": "node17 ott864251",
+"node_id": "node17",
+"ott": "ott864251"
+}
+],
+"parent": {
+"label": "_node11 ",
+"node_id": "node11"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Cistugo seabrae_node14_ott533601",
+"name": "Cistugo seabrae",
+"node_id": "node14",
+"ott": "ott533601"
+}
+],
+"parent": {
+"label": "_node12 ",
+"node_id": "node12"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node19 ott7067864",
+"node_id": "node19",
+"ott": "ott7067864"
+}
+],
+"parent": {
+"label": "_node18 ",
+"node_id": "node18"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660769 ",
+"node_id": "node660769"
+}
+],
+"parent": {
+"label": "_node660768 ",
+"node_id": "node660768"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661314 ",
+"node_id": "node661314"
+}
+],
+"parent": {
+"label": "_node661313 ",
+"node_id": "node661313"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661318 ",
+"node_id": "node661318"
+}
+],
+"parent": {
+"label": "_node661317 ",
+"node_id": "node661317"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661525 ",
+"node_id": "node661525"
+}
+],
+"parent": {
+"label": "_node661341 ",
+"node_id": "node661341"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661344 ",
+"node_id": "node661344"
+}
+],
+"parent": {
+"label": "_node661343 ",
+"node_id": "node661343"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661368 ",
+"node_id": "node661368"
+}
+],
+"parent": {
+"label": "_node661367 ",
+"node_id": "node661367"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661385 ",
+"node_id": "node661385"
+}
+],
+"parent": {
+"label": "_node661379 ",
+"node_id": "node661379"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Nycticeius humeralis_node661381_ott977396",
+"name": "Nycticeius humeralis",
+"node_id": "node661381",
+"ott": "ott977396"
+}
+],
+"parent": {
+"label": "_node661380 ",
+"node_id": "node661380"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Idionycteris phyllotis_node661383_ott401287",
+"name": "Idionycteris phyllotis",
+"node_id": "node661383",
+"ott": "ott401287"
+}
+],
+"parent": {
+"label": "_node661382 ",
+"node_id": "node661382"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661419 ",
+"node_id": "node661419"
+}
+],
+"parent": {
+"label": "_node661418 ",
+"node_id": "node661418"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661476 ",
+"node_id": "node661476"
+}
+],
+"parent": {
+"label": "_node661446 ",
+"node_id": "node661446"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661449 ",
+"node_id": "node661449"
+}
+],
+"parent": {
+"label": "_node661447 ",
+"node_id": "node661447"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"266856": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2779 ",
+"node_id": "node2779"
+}
+],
+"parent": {
+"label": "_node2777 ",
+"node_id": "node2777"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Molossus sinaloae_node2798_ott687490",
+"name": "Molossus sinaloae",
+"node_id": "node2798",
+"ott": "ott687490"
+}
+],
+"parent": {
+"label": "_node2792 ",
+"node_id": "node2792"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Molossus ater_Tn12951174_ott1066066",
+"name": "Molossus ater",
+"node_id": "Tn12951174",
+"ott": "ott1066066"
+}
+],
+"parent": {
+"label": "_Tn12950421 ",
+"node_id": "Tn12950421"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950700 ",
+"node_id": "Tn12950700"
+}
+],
+"parent": {
+"label": "_Tn12951109 ",
+"node_id": "Tn12951109"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"286101": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3210 ",
+"node_id": "node3210"
+}
+],
+"parent": {
+"label": "_node3209 ",
+"node_id": "node3209"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3221 ",
+"node_id": "node3221"
+}
+],
+"parent": {
+"label": "_node3220 ",
+"node_id": "node3220"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3234 ",
+"node_id": "node3234"
+}
+],
+"parent": {
+"label": "_node3233 ",
+"node_id": "node3233"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950859 ",
+"node_id": "Tn12950859"
+}
+],
+"parent": {
+"label": "_Tn12951628 ",
+"node_id": "Tn12951628"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Neoromicia somalicus_Tn12951222_ott826854",
+"name": "Neoromicia somalicus",
+"node_id": "Tn12951222",
+"ott": "ott826854"
+}
+],
+"parent": {
+"label": "_Tn12951364 ",
+"node_id": "Tn12951364"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Neoromicia capensis_Tn12951155_ott781533",
+"name": "Neoromicia capensis",
+"node_id": "Tn12951155",
+"ott": "ott781533"
+}
+],
+"parent": {
+"label": "_Tn12951252 ",
+"node_id": "Tn12951252"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12280 ",
+"node_id": "node12280"
+}
+],
+"parent": {
+"label": "_node12258 ",
+"node_id": "node12258"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12270 ",
+"node_id": "node12270"
+}
+],
+"parent": {
+"label": "_node12260 ",
+"node_id": "node12260"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12267 ",
+"node_id": "node12267"
+}
+],
+"parent": {
+"label": "_node12261 ",
+"node_id": "node12261"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12274 ",
+"node_id": "node12274"
+}
+],
+"parent": {
+"label": "_node12273 ",
+"node_id": "node12273"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Neoromicia brunneus_node661457_ott176321",
+"name": "Neoromicia brunneus",
+"node_id": "node661457",
+"ott": "ott176321"
+}
+],
+"parent": {
+"label": "_node661456 ",
+"node_id": "node661456"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Neoromicia somalicus_node661459_ott826854",
+"name": "Neoromicia somalicus",
+"node_id": "node661459",
+"ott": "ott826854"
+}
+],
+"parent": {
+"label": "_node661458 ",
+"node_id": "node661458"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Neoromicia capensis_node661462_ott781533",
+"name": "Neoromicia capensis",
+"node_id": "node661462",
+"ott": "ott781533"
+}
+],
+"parent": {
+"label": "_node661460 ",
+"node_id": "node661460"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node1112078 ",
+"node_id": "node1112078"
+}
+],
+"parent": {
+"label": "_node1112015 ",
+"node_id": "node1112015"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Neoromicia nanus_node1112060_ott286103",
+"name": "Neoromicia nanus",
+"node_id": "node1112060",
+"ott": "ott286103"
+}
+],
+"parent": {
+"label": "_node1112059 ",
+"node_id": "node1112059"
+}
+}
+],
+"study_id": "pg_2401",
+"tree_filename": "pg_2401@tree6387.tre",
+"tree_id": "tree6387"
+}
+],
+"289145": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Megaderma lyra_node1845_ott289146",
+"name": "Megaderma lyra",
+"node_id": "node1845",
+"ott": "ott289146"
+}
+],
+"parent": {
+"label": "_node1841 ",
+"node_id": "node1841"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaderma spasma_node1844_ott289149",
+"name": "Megaderma spasma",
+"node_id": "node1844",
+"ott": "ott289149"
+}
+],
+"parent": {
+"label": "_node1842 ",
+"node_id": "node1842"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Megaderma spasma_Tn12950320_ott289149",
+"name": "Megaderma spasma",
+"node_id": "Tn12950320",
+"ott": "ott289149"
+}
+],
+"parent": {
+"label": "_Tn12951426 ",
+"node_id": "Tn12951426"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaderma lyra_Tn12950588_ott289146",
+"name": "Megaderma lyra",
+"node_id": "Tn12950588",
+"ott": "ott289146"
+}
+],
+"parent": {
+"label": "_Tn12950910 ",
+"node_id": "Tn12950910"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Megaderma lyra_node12230_ott289146",
+"name": "Megaderma lyra",
+"node_id": "node12230",
+"ott": "ott289146"
+}
+],
+"parent": {
+"label": "_node12226 ",
+"node_id": "node12226"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaderma spasma_node12229_ott289149",
+"name": "Megaderma spasma",
+"node_id": "node12229",
+"ott": "ott289149"
+}
+],
+"parent": {
+"label": "_node12227 ",
+"node_id": "node12227"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"289151": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660853 ",
+"node_id": "node660853"
+}
+],
+"parent": {
+"label": "_node660852 ",
+"node_id": "node660852"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660859 ",
+"node_id": "node660859"
+}
+],
+"parent": {
+"label": "_node660858 ",
+"node_id": "node660858"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660863 ",
+"node_id": "node660863"
+}
+],
+"parent": {
+"label": "_node660862 ",
+"node_id": "node660862"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660889 ",
+"node_id": "node660889"
+}
+],
+"parent": {
+"label": "_node660888 ",
+"node_id": "node660888"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660963 ",
+"node_id": "node660963"
+}
+],
+"parent": {
+"label": "_node660962 ",
+"node_id": "node660962"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660969 ",
+"node_id": "node660969"
+}
+],
+"parent": {
+"label": "_node660968 ",
+"node_id": "node660968"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660986 ",
+"node_id": "node660986"
+}
+],
+"parent": {
+"label": "_node660984 ",
+"node_id": "node660984"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Platalina genovensium_node661384_ott823391",
+"name": "Platalina genovensium",
+"node_id": "node661384",
+"ott": "ott823391"
+}
+],
+"parent": {
+"label": "_node661382 ",
+"node_id": "node661382"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"289155": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus hartii_Tn12916468_ott927292",
+"name": "Artibeus hartii",
+"node_id": "Tn12916468",
+"ott": "ott927292"
+}
+],
+"parent": {
+"label": "_Tn12916601 ",
+"node_id": "Tn12916601"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916779 ",
+"node_id": "Tn12916779"
+}
+],
+"parent": {
+"label": "_Tn12916658 ",
+"node_id": "Tn12916658"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus toltecus_Tn12916649_ott362821",
+"name": "Artibeus toltecus",
+"node_id": "Tn12916649",
+"ott": "ott362821"
+}
+],
+"parent": {
+"label": "_Tn12916777 ",
+"node_id": "Tn12916777"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916515 ",
+"node_id": "Tn12916515"
+}
+],
+"parent": {
+"label": "_Tn12916657 ",
+"node_id": "Tn12916657"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus phaeotis_Tn12916406_ott513447",
+"name": "Artibeus phaeotis",
+"node_id": "Tn12916406",
+"ott": "ott513447"
+}
+],
+"parent": {
+"label": "_Tn12916637 ",
+"node_id": "Tn12916637"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus aztecus_Tn12916578_ott1039987",
+"name": "Artibeus aztecus",
+"node_id": "Tn12916578",
+"ott": "ott1039987"
+}
+],
+"parent": {
+"label": "_Tn12916612 ",
+"node_id": "Tn12916612"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_Tn12916405_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "Tn12916405",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_Tn12916556 ",
+"node_id": "Tn12916556"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_Tn12916749_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "Tn12916749",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_Tn12916688 ",
+"node_id": "Tn12916688"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus hartii_node2563_ott927292",
+"name": "Artibeus hartii",
+"node_id": "node2563",
+"ott": "ott927292"
+}
+],
+"parent": {
+"label": "_node2562 ",
+"node_id": "node2562"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2589 ",
+"node_id": "node2589"
+}
+],
+"parent": {
+"label": "_node2565 ",
+"node_id": "node2565"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2578 ",
+"node_id": "node2578"
+}
+],
+"parent": {
+"label": "_node2566 ",
+"node_id": "node2566"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus anderseni_node2570_ott805983",
+"name": "Artibeus anderseni",
+"node_id": "node2570",
+"ott": "ott805983"
+}
+],
+"parent": {
+"label": "_node2568 ",
+"node_id": "node2568"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus cinereus_node2574_ott513419",
+"name": "Artibeus cinereus",
+"node_id": "node2574",
+"ott": "ott513419"
+}
+],
+"parent": {
+"label": "_node2573 ",
+"node_id": "node2573"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_node2576_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "node2576",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_node2575 ",
+"node_id": "node2575"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus hartii_Tn12950759_ott927292",
+"name": "Artibeus hartii",
+"node_id": "Tn12950759",
+"ott": "ott927292"
+}
+],
+"parent": {
+"label": "_Tn12951675 ",
+"node_id": "Tn12951675"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950746 ",
+"node_id": "Tn12950746"
+}
+],
+"parent": {
+"label": "_Tn12950626 ",
+"node_id": "Tn12950626"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951600 ",
+"node_id": "Tn12951600"
+}
+],
+"parent": {
+"label": "_Tn12951331 ",
+"node_id": "Tn12951331"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950653 ",
+"node_id": "Tn12950653"
+}
+],
+"parent": {
+"label": "_Tn12950720 ",
+"node_id": "Tn12950720"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus anderseni_Tn12950256_ott805983",
+"name": "Artibeus anderseni",
+"node_id": "Tn12950256",
+"ott": "ott805983"
+}
+],
+"parent": {
+"label": "_Tn12951234 ",
+"node_id": "Tn12951234"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13031 ",
+"node_id": "node13031"
+}
+],
+"parent": {
+"label": "_node13030 ",
+"node_id": "node13030"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_node13092_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "node13092",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_node13074 ",
+"node_id": "node13074"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13089 ",
+"node_id": "node13089"
+}
+],
+"parent": {
+"label": "_node13075 ",
+"node_id": "node13075"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus aztecus_node13088_ott1039987",
+"name": "Artibeus aztecus",
+"node_id": "node13088",
+"ott": "ott1039987"
+}
+],
+"parent": {
+"label": "_node13076 ",
+"node_id": "node13076"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus cinereus_node13082_ott513419",
+"name": "Artibeus cinereus",
+"node_id": "node13082",
+"ott": "ott513419"
+}
+],
+"parent": {
+"label": "_node13078 ",
+"node_id": "node13078"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus anderseni_node13080_ott805983",
+"name": "Artibeus anderseni",
+"node_id": "node13080",
+"ott": "ott805983"
+}
+],
+"parent": {
+"label": "_node13079 ",
+"node_id": "node13079"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_node13085_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "node13085",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_node13084 ",
+"node_id": "node13084"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus hartii_node13111_ott927292",
+"name": "Artibeus hartii",
+"node_id": "node13111",
+"ott": "ott927292"
+}
+],
+"parent": {
+"label": "_node13110 ",
+"node_id": "node13110"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus hartii_node661095_ott927292",
+"name": "Artibeus hartii",
+"node_id": "node661095",
+"ott": "ott927292"
+}
+],
+"parent": {
+"label": "_node661094 ",
+"node_id": "node661094"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661122 ",
+"node_id": "node661122"
+}
+],
+"parent": {
+"label": "_node661096 ",
+"node_id": "node661096"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus aztecus_node661101_ott1039987",
+"name": "Artibeus aztecus",
+"node_id": "node661101",
+"ott": "ott1039987"
+}
+],
+"parent": {
+"label": "_node661100 ",
+"node_id": "node661100"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_node661103_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "node661103",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_node661102 ",
+"node_id": "node661102"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661106 ",
+"node_id": "node661106"
+}
+],
+"parent": {
+"label": "_node661105 ",
+"node_id": "node661105"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661112 ",
+"node_id": "node661112"
+}
+],
+"parent": {
+"label": "_node661110 ",
+"node_id": "node661110"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_node661118_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "node661118",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_node661117 ",
+"node_id": "node661117"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"289157": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661137 ",
+"node_id": "node661137"
+}
+],
+"parent": {
+"label": "_node661133 ",
+"node_id": "node661133"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus jamaicensis aequatorialis_node661135_ott635768",
+"name": "Artibeus jamaicensis aequatorialis",
+"node_id": "node661135",
+"ott": "ott635768"
+}
+],
+"parent": {
+"label": "_node661134 ",
+"node_id": "node661134"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"292475": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2341 ",
+"node_id": "node2341"
+}
+],
+"parent": {
+"label": "_node2340 ",
+"node_id": "node2340"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2353 ",
+"node_id": "node2353"
+}
+],
+"parent": {
+"label": "_node2352 ",
+"node_id": "node2352"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660827 ",
+"node_id": "node660827"
+}
+],
+"parent": {
+"label": "_node660823 ",
+"node_id": "node660823"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660849 ",
+"node_id": "node660849"
+}
+],
+"parent": {
+"label": "_node660847 ",
+"node_id": "node660847"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"301605": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus kalinowskii_node2709_ott301610",
+"name": "Mormopterus kalinowskii",
+"node_id": "node2709",
+"ott": "ott301610"
+}
+],
+"parent": {
+"label": "_node2708 ",
+"node_id": "node2708"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2842 ",
+"node_id": "node2842"
+}
+],
+"parent": {
+"label": "_node2726 ",
+"node_id": "node2726"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2826 ",
+"node_id": "node2826"
+}
+],
+"parent": {
+"label": "_node2825 ",
+"node_id": "node2825"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus norfolkensis_node2841_ott3613993",
+"name": "Mormopterus norfolkensis",
+"node_id": "node2841",
+"ott": "ott3613993"
+}
+],
+"parent": {
+"label": "_node2837 ",
+"node_id": "node2837"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus eleryi_node2840_ott5835541",
+"name": "Mormopterus eleryi",
+"node_id": "node2840",
+"ott": "ott5835541"
+}
+],
+"parent": {
+"label": "_node2838 ",
+"node_id": "node2838"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus acetabulosus_Tn12951274_ott131230",
+"name": "Mormopterus acetabulosus",
+"node_id": "Tn12951274",
+"ott": "ott131230"
+}
+],
+"parent": {
+"label": "_Tn12950228 ",
+"node_id": "Tn12950228"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus jugularis_Tn12950616_ott435177",
+"name": "Mormopterus jugularis",
+"node_id": "Tn12950616",
+"ott": "ott435177"
+}
+],
+"parent": {
+"label": "_Tn12950279 ",
+"node_id": "Tn12950279"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus beccarii_Tn12951797_ott1066068",
+"name": "Mormopterus beccarii",
+"node_id": "Tn12951797",
+"ott": "ott1066068"
+}
+],
+"parent": {
+"label": "_Tn12951198 ",
+"node_id": "Tn12951198"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mormopterus planiceps_Tn12951479_ott171158",
+"name": "Mormopterus planiceps",
+"node_id": "Tn12951479",
+"ott": "ott171158"
+}
+],
+"parent": {
+"label": "_Tn12951288 ",
+"node_id": "Tn12951288"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12959 ",
+"node_id": "node12959"
+}
+],
+"parent": {
+"label": "_node12939 ",
+"node_id": "node12939"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12941 ",
+"node_id": "node12941"
+}
+],
+"parent": {
+"label": "_node12940 ",
+"node_id": "node12940"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"340965": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2391 ",
+"node_id": "node2391"
+}
+],
+"parent": {
+"label": "_node2390 ",
+"node_id": "node2390"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchorhina inusitata_node2427_ott856227",
+"name": "Lonchorhina inusitata",
+"node_id": "node2427",
+"ott": "ott856227"
+}
+],
+"parent": {
+"label": "_node2426 ",
+"node_id": "node2426"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"342710": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Myotis adversus tanimbarensis_node12559_ott293052",
+"name": "Myotis adversus tanimbarensis",
+"node_id": "node12559",
+"ott": "ott293052"
+}
+],
+"parent": {
+"label": "_node12557 ",
+"node_id": "node12557"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myotis adversus taiwanensis_node12587_ott546484",
+"name": "Myotis adversus taiwanensis",
+"node_id": "node12587",
+"ott": "ott546484"
+}
+],
+"parent": {
+"label": "_node12583 ",
+"node_id": "node12583"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"342715": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Myotis lucifugus alascensis_node12749_ott507837",
+"name": "Myotis lucifugus alascensis",
+"node_id": "node12749",
+"ott": "ott507837"
+}
+],
+"parent": {
+"label": "_node12737 ",
+"node_id": "node12737"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myotis lucifugus carissima_node12748_ott588213",
+"name": "Myotis lucifugus carissima",
+"node_id": "node12748",
+"ott": "ott588213"
+}
+],
+"parent": {
+"label": "_node12738 ",
+"node_id": "node12738"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myotis lucifugus relictus_node12747_ott864251",
+"name": "Myotis lucifugus relictus",
+"node_id": "node12747",
+"ott": "ott864251"
+}
+],
+"parent": {
+"label": "_node12739 ",
+"node_id": "node12739"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Myotis lucifugus lucifugus_node661556_ott864246",
+"name": "Myotis lucifugus lucifugus",
+"node_id": "node661556",
+"ott": "ott864246"
+}
+],
+"parent": {
+"label": "_node661555 ",
+"node_id": "node661555"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myotis lucifugus alascensis_node661559_ott507837",
+"name": "Myotis lucifugus alascensis",
+"node_id": "node661559",
+"ott": "ott507837"
+}
+],
+"parent": {
+"label": "_node661557 ",
+"node_id": "node661557"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661562 ",
+"node_id": "node661562"
+}
+],
+"parent": {
+"label": "_node661561 ",
+"node_id": "node661561"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"3614144": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus tasmaniensis_node1112101_ott3613842",
+"name": "Pipistrellus tasmaniensis",
+"node_id": "node1112101",
+"ott": "ott3613842"
+}
+],
+"parent": {
+"label": "_node1112096 ",
+"node_id": "node1112096"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus affinis_node1112098_ott3613838",
+"name": "Pipistrellus affinis",
+"node_id": "node1112098",
+"ott": "ott3613838"
+},
+{
+"label": "Pipistrellus mordax_node1112099_ott3613841",
+"name": "Pipistrellus mordax",
+"node_id": "node1112099",
+"ott": "ott3613841"
+}
+],
+"parent": {
+"label": "_node1112097 ",
+"node_id": "node1112097"
+}
+}
+],
+"study_id": "pg_2401",
+"tree_filename": "pg_2401@tree6387.tre",
+"tree_id": "tree6387"
+}
+],
+"37733": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Aethalops aequalis_node11789_ott308607",
+"name": "Aethalops aequalis",
+"node_id": "node11789",
+"ott": "ott308607"
+}
+],
+"parent": {
+"label": "_node11788 ",
+"node_id": "node11788"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Aethalops alecto_node11820_ott37731",
+"name": "Aethalops alecto",
+"node_id": "node11820",
+"ott": "ott37731"
+}
+],
+"parent": {
+"label": "_node11818 ",
+"node_id": "node11818"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"37734": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2085 ",
+"node_id": "node2085"
+}
+],
+"parent": {
+"label": "_node2084 ",
+"node_id": "node2084"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2105 ",
+"node_id": "node2105"
+}
+],
+"parent": {
+"label": "_node2104 ",
+"node_id": "node2104"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2119 ",
+"node_id": "node2119"
+}
+],
+"parent": {
+"label": "_node2109 ",
+"node_id": "node2109"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2111 ",
+"node_id": "node2111"
+}
+],
+"parent": {
+"label": "_node2110 ",
+"node_id": "node2110"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2115 ",
+"node_id": "node2115"
+}
+],
+"parent": {
+"label": "_node2114 ",
+"node_id": "node2114"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Latidens salimalii_node2126_ott417528",
+"name": "Latidens salimalii",
+"node_id": "node2126",
+"ott": "ott417528"
+}
+],
+"parent": {
+"label": "_node2124 ",
+"node_id": "node2124"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2233 ",
+"node_id": "node2233"
+}
+],
+"parent": {
+"label": "_node2129 ",
+"node_id": "node2129"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2131 ",
+"node_id": "node2131"
+}
+],
+"parent": {
+"label": "_node2130 ",
+"node_id": "node2130"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2225 ",
+"node_id": "node2225"
+}
+],
+"parent": {
+"label": "_node2224 ",
+"node_id": "node2224"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2251 ",
+"node_id": "node2251"
+}
+],
+"parent": {
+"label": "_node2250 ",
+"node_id": "node2250"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2277 ",
+"node_id": "node2277"
+}
+],
+"parent": {
+"label": "_node2276 ",
+"node_id": "node2276"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rousettus lanosus_node2289_ott37738",
+"name": "Rousettus lanosus",
+"node_id": "node2289",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node2288 ",
+"node_id": "node2288"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2291 ",
+"node_id": "node2291"
+}
+],
+"parent": {
+"label": "_node2290 ",
+"node_id": "node2290"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_node2305_ott558417",
+"name": "Epomops franqueti",
+"node_id": "node2305",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_node2304 ",
+"node_id": "node2304"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2308 ",
+"node_id": "node2308"
+}
+],
+"parent": {
+"label": "_node2306 ",
+"node_id": "node2306"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pteralopex atrata_Tn12950805_ott164526",
+"name": "Pteralopex atrata",
+"node_id": "Tn12950805",
+"ott": "ott164526"
+}
+],
+"parent": {
+"label": "_Tn12950441 ",
+"node_id": "Tn12950441"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951461 ",
+"node_id": "Tn12951461"
+}
+],
+"parent": {
+"label": "_Tn12951638 ",
+"node_id": "Tn12951638"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951168 ",
+"node_id": "Tn12951168"
+}
+],
+"parent": {
+"label": "_Tn12950475 ",
+"node_id": "Tn12950475"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951112 ",
+"node_id": "Tn12951112"
+}
+],
+"parent": {
+"label": "_Tn12951080 ",
+"node_id": "Tn12951080"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951507 ",
+"node_id": "Tn12951507"
+}
+],
+"parent": {
+"label": "_Tn12951073 ",
+"node_id": "Tn12951073"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951484 ",
+"node_id": "Tn12951484"
+}
+],
+"parent": {
+"label": "_Tn12951048 ",
+"node_id": "Tn12951048"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Stenonycteris lanosus_Tn12950545_ott37738",
+"name": "Stenonycteris lanosus",
+"node_id": "Tn12950545",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_Tn12951382 ",
+"node_id": "Tn12951382"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950596 ",
+"node_id": "Tn12950596"
+}
+],
+"parent": {
+"label": "_Tn12950822 ",
+"node_id": "Tn12950822"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_Tn12951194_ott558417",
+"name": "Epomops franqueti",
+"node_id": "Tn12951194",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_Tn12950577 ",
+"node_id": "Tn12950577"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951627 ",
+"node_id": "Tn12951627"
+}
+],
+"parent": {
+"label": "_Tn12951065 ",
+"node_id": "Tn12951065"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951522 ",
+"node_id": "Tn12951522"
+}
+],
+"parent": {
+"label": "_Tn12951625 ",
+"node_id": "Tn12951625"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dyacopterus spadiceus_Tn12950761_ott606019",
+"name": "Dyacopterus spadiceus",
+"node_id": "Tn12950761",
+"ott": "ott606019"
+}
+],
+"parent": {
+"label": "_Tn12951542 ",
+"node_id": "Tn12951542"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Thoopterus nigrescens_Tn12951405_ott164535",
+"name": "Thoopterus nigrescens",
+"node_id": "Tn12951405",
+"ott": "ott164535"
+}
+],
+"parent": {
+"label": "_Tn12951011 ",
+"node_id": "Tn12951011"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Latidens salimalii_Tn12951708_ott417528",
+"name": "Latidens salimalii",
+"node_id": "Tn12951708",
+"ott": "ott417528"
+}
+],
+"parent": {
+"label": "_Tn12950548 ",
+"node_id": "Tn12950548"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951808 ",
+"node_id": "Tn12951808"
+}
+],
+"parent": {
+"label": "_Tn12950252 ",
+"node_id": "Tn12950252"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950595 ",
+"node_id": "Tn12950595"
+}
+],
+"parent": {
+"label": "_Tn12950875 ",
+"node_id": "Tn12950875"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951640 ",
+"node_id": "Tn12951640"
+}
+],
+"parent": {
+"label": "_Tn12950821 ",
+"node_id": "Tn12950821"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Cynopterus sphinx_node129_ott813031",
+"name": "Cynopterus sphinx",
+"node_id": "node129",
+"ott": "ott813031"
+}
+],
+"parent": {
+"label": "_node128 ",
+"node_id": "node128"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node133 ott37742",
+"node_id": "node133",
+"ott": "ott37742"
+},
+{
+"label": "node133 ott37744",
+"node_id": "node133",
+"ott": "ott37744"
+}
+],
+"parent": {
+"label": "_node132 ",
+"node_id": "node132"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node11863 ",
+"node_id": "node11863"
+}
+],
+"parent": {
+"label": "_node11741 ",
+"node_id": "node11741"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11778 ",
+"node_id": "node11778"
+}
+],
+"parent": {
+"label": "_node11746 ",
+"node_id": "node11746"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rousettus lanosus_node11777_ott37738",
+"name": "Rousettus lanosus",
+"node_id": "node11777",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node11747 ",
+"node_id": "node11747"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11749 ",
+"node_id": "node11749"
+}
+],
+"parent": {
+"label": "_node11748 ",
+"node_id": "node11748"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_node11775_ott558417",
+"name": "Epomops franqueti",
+"node_id": "node11775",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_node11767 ",
+"node_id": "node11767"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11769 ",
+"node_id": "node11769"
+}
+],
+"parent": {
+"label": "_node11768 ",
+"node_id": "node11768"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Aethalops aequalis_node11789_ott308607",
+"name": "Aethalops aequalis",
+"node_id": "node11789",
+"ott": "ott308607"
+}
+],
+"parent": {
+"label": "_node11788 ",
+"node_id": "node11788"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11823 ",
+"node_id": "node11823"
+}
+],
+"parent": {
+"label": "_node11803 ",
+"node_id": "node11803"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dyacopterus spadiceus_node11822_ott606019",
+"name": "Dyacopterus spadiceus",
+"node_id": "node11822",
+"ott": "ott606019"
+}
+],
+"parent": {
+"label": "_node11804 ",
+"node_id": "node11804"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11818 ",
+"node_id": "node11818"
+}
+],
+"parent": {
+"label": "_node11806 ",
+"node_id": "node11806"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11813 ",
+"node_id": "node11813"
+}
+],
+"parent": {
+"label": "_node11807 ",
+"node_id": "node11807"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11809 ",
+"node_id": "node11809"
+}
+],
+"parent": {
+"label": "_node11808 ",
+"node_id": "node11808"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11837 ",
+"node_id": "node11837"
+}
+],
+"parent": {
+"label": "_node11836 ",
+"node_id": "node11836"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11883 ",
+"node_id": "node11883"
+}
+],
+"parent": {
+"label": "_node11882 ",
+"node_id": "node11882"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11981 ",
+"node_id": "node11981"
+}
+],
+"parent": {
+"label": "_node11980 ",
+"node_id": "node11980"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660465 ",
+"node_id": "node660465"
+}
+],
+"parent": {
+"label": "_node660464 ",
+"node_id": "node660464"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660501 ",
+"node_id": "node660501"
+}
+],
+"parent": {
+"label": "_node660493 ",
+"node_id": "node660493"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Penthetor lucasi_node660500_ott1008968",
+"name": "Penthetor lucasi",
+"node_id": "node660500",
+"ott": "ott1008968"
+}
+],
+"parent": {
+"label": "_node660498 ",
+"node_id": "node660498"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660511 ",
+"node_id": "node660511"
+}
+],
+"parent": {
+"label": "_node660509 ",
+"node_id": "node660509"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660564 ",
+"node_id": "node660564"
+}
+],
+"parent": {
+"label": "_node660540 ",
+"node_id": "node660540"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pteralopex acrodonta_node660542_ott48401",
+"name": "Pteralopex acrodonta",
+"node_id": "node660542",
+"ott": "ott48401"
+}
+],
+"parent": {
+"label": "_node660541 ",
+"node_id": "node660541"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660544 ",
+"node_id": "node660544"
+}
+],
+"parent": {
+"label": "_node660543 ",
+"node_id": "node660543"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Stenonycteris lanosus_node660985_ott37738",
+"name": "Stenonycteris lanosus",
+"node_id": "node660985",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node660984 ",
+"node_id": "node660984"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"417717": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2748 ",
+"node_id": "node2748"
+}
+],
+"parent": {
+"label": "_node2730 ",
+"node_id": "node2730"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon nigeriae_node2746_ott661827",
+"name": "Chaerephon nigeriae",
+"node_id": "node2746",
+"ott": "ott661827"
+}
+],
+"parent": {
+"label": "_node2732 ",
+"node_id": "node2732"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2735 ",
+"node_id": "node2735"
+}
+],
+"parent": {
+"label": "_node2734 ",
+"node_id": "node2734"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon chapini_node2744_ott661833",
+"name": "Chaerephon chapini",
+"node_id": "node2744",
+"ott": "ott661833"
+}
+],
+"parent": {
+"label": "_node2742 ",
+"node_id": "node2742"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon jobimena_node2754_ott435174",
+"name": "Chaerephon jobimena",
+"node_id": "node2754",
+"ott": "ott435174"
+}
+],
+"parent": {
+"label": "_node2753 ",
+"node_id": "node2753"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon nigeriae_Tn12950628_ott661827",
+"name": "Chaerephon nigeriae",
+"node_id": "Tn12950628",
+"ott": "ott661827"
+}
+],
+"parent": {
+"label": "_Tn12951150 ",
+"node_id": "Tn12951150"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951732 ",
+"node_id": "Tn12951732"
+}
+],
+"parent": {
+"label": "_Tn12951532 ",
+"node_id": "Tn12951532"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon chapini_Tn12951444_ott661833",
+"name": "Chaerephon chapini",
+"node_id": "Tn12951444",
+"ott": "ott661833"
+}
+],
+"parent": {
+"label": "_Tn12951159 ",
+"node_id": "Tn12951159"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950791 ",
+"node_id": "Tn12950791"
+}
+],
+"parent": {
+"label": "_Tn12950838 ",
+"node_id": "Tn12950838"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon jobimena_Tn12951662_ott435174",
+"name": "Chaerephon jobimena",
+"node_id": "Tn12951662",
+"ott": "ott435174"
+}
+],
+"parent": {
+"label": "_Tn12951016 ",
+"node_id": "Tn12951016"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon plicatus_Tn12951821_ott682737",
+"name": "Chaerephon plicatus",
+"node_id": "Tn12951821",
+"ott": "ott682737"
+}
+],
+"parent": {
+"label": "_Tn12951679 ",
+"node_id": "Tn12951679"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon jobimena_node12986_ott435174",
+"name": "Chaerephon jobimena",
+"node_id": "node12986",
+"ott": "ott435174"
+}
+],
+"parent": {
+"label": "_node12966 ",
+"node_id": "node12966"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon plicatus_node12984_ott682737",
+"name": "Chaerephon plicatus",
+"node_id": "node12984",
+"ott": "ott682737"
+}
+],
+"parent": {
+"label": "_node12968 ",
+"node_id": "node12968"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12971 ",
+"node_id": "node12971"
+}
+],
+"parent": {
+"label": "_node12970 ",
+"node_id": "node12970"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661187 ",
+"node_id": "node661187"
+}
+],
+"parent": {
+"label": "_node661186 ",
+"node_id": "node661186"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661195 ",
+"node_id": "node661195"
+}
+],
+"parent": {
+"label": "_node661194 ",
+"node_id": "node661194"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chaerephon chapini_node661199_ott661833",
+"name": "Chaerephon chapini",
+"node_id": "node661199",
+"ott": "ott661833"
+}
+],
+"parent": {
+"label": "_node661198 ",
+"node_id": "node661198"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"505512": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Ptenochirus jagori_node2103_ott448931",
+"name": "Ptenochirus jagori",
+"node_id": "node2103",
+"ott": "ott448931"
+}
+],
+"parent": {
+"label": "_node2085 ",
+"node_id": "node2085"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Ptenochirus minor_node2101_ott200150",
+"name": "Ptenochirus minor",
+"node_id": "node2101",
+"ott": "ott200150"
+}
+],
+"parent": {
+"label": "_node2100 ",
+"node_id": "node2100"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Ptenochirus minor_Tn12951816_ott200150",
+"name": "Ptenochirus minor",
+"node_id": "Tn12951816",
+"ott": "ott200150"
+}
+],
+"parent": {
+"label": "_Tn12951522 ",
+"node_id": "Tn12951522"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Ptenochirus jagori_Tn12950847_ott448931",
+"name": "Ptenochirus jagori",
+"node_id": "Tn12950847",
+"ott": "ott448931"
+}
+],
+"parent": {
+"label": "_Tn12950233 ",
+"node_id": "Tn12950233"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"505796": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Arielulus circumdatus_node3332_ott1072700",
+"name": "Arielulus circumdatus",
+"node_id": "node3332",
+"ott": "ott1072700"
+}
+],
+"parent": {
+"label": "_node3331 ",
+"node_id": "node3331"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Arielulus aureocollaris_node3339_ott180056",
+"name": "Arielulus aureocollaris",
+"node_id": "node3339",
+"ott": "ott180056"
+}
+],
+"parent": {
+"label": "_node3338 ",
+"node_id": "node3338"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"505805": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Hesperoptenus blanfordi_node3328_ott445745",
+"name": "Hesperoptenus blanfordi",
+"node_id": "node3328",
+"ott": "ott445745"
+}
+],
+"parent": {
+"label": "_node3324 ",
+"node_id": "node3324"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hesperoptenus tomesi_node3347_ott981290",
+"name": "Hesperoptenus tomesi",
+"node_id": "node3347",
+"ott": "ott981290"
+}
+],
+"parent": {
+"label": "_node3346 ",
+"node_id": "node3346"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Hesperoptenus tickelli_Tn12951205_ott445742",
+"name": "Hesperoptenus tickelli",
+"node_id": "Tn12951205",
+"ott": "ott445742"
+}
+],
+"parent": {
+"label": "_Tn12950443 ",
+"node_id": "Tn12950443"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hesperoptenus blanfordi_Tn12950830_ott445745",
+"name": "Hesperoptenus blanfordi",
+"node_id": "Tn12950830",
+"ott": "ott445745"
+}
+],
+"parent": {
+"label": "_Tn12951100 ",
+"node_id": "Tn12951100"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Hesperoptenus blanfordi_node12434_ott445745",
+"name": "Hesperoptenus blanfordi",
+"node_id": "node12434",
+"ott": "ott445745"
+}
+],
+"parent": {
+"label": "_node12420 ",
+"node_id": "node12420"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Hesperoptenus tomesi_node12433_ott981290",
+"name": "Hesperoptenus tomesi",
+"node_id": "node12433",
+"ott": "ott981290"
+}
+],
+"parent": {
+"label": "_node12431 ",
+"node_id": "node12431"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"513426": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_Tn12916405_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "Tn12916405",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_Tn12916556 ",
+"node_id": "Tn12916556"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_Tn12916749_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "Tn12916749",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_Tn12916688 ",
+"node_id": "Tn12916688"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_node2576_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "node2576",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_node2575 ",
+"node_id": "node2575"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_node2584_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "node2584",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_node2579 ",
+"node_id": "node2579"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus rosenbergii_node2582_ott556347",
+"name": "Artibeus glaucus rosenbergii",
+"node_id": "node2582",
+"ott": "ott556347"
+}
+],
+"parent": {
+"label": "_node2580 ",
+"node_id": "node2580"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_node13092_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "node13092",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_node13074 ",
+"node_id": "node13074"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_node13085_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "node13085",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_node13084 ",
+"node_id": "node13084"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus watsoni_node661103_ott805986",
+"name": "Artibeus glaucus watsoni",
+"node_id": "node661103",
+"ott": "ott805986"
+}
+],
+"parent": {
+"label": "_node661102 ",
+"node_id": "node661102"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Artibeus glaucus gnomus_node661118_ott513423",
+"name": "Artibeus glaucus gnomus",
+"node_id": "node661118",
+"ott": "ott513423"
+}
+],
+"parent": {
+"label": "_node661117 ",
+"node_id": "node661117"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"539630": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Cheiromeles torquatus_Tn12950637_ott539633",
+"name": "Cheiromeles torquatus",
+"node_id": "Tn12950637",
+"ott": "ott539633"
+}
+],
+"parent": {
+"label": "_Tn12951742 ",
+"node_id": "Tn12951742"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Cheiromeles parvidens_Tn12951648_ott539635",
+"name": "Cheiromeles parvidens",
+"node_id": "Tn12951648",
+"ott": "ott539635"
+}
+],
+"parent": {
+"label": "_Tn12951440 ",
+"node_id": "Tn12951440"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"546390": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660926 ",
+"node_id": "node660926"
+}
+],
+"parent": {
+"label": "_node660925 ",
+"node_id": "node660925"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Platalina genovensium_node661384_ott823391",
+"name": "Platalina genovensium",
+"node_id": "node661384",
+"ott": "ott823391"
+}
+],
+"parent": {
+"label": "_node661382 ",
+"node_id": "node661382"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"546393": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916572 ",
+"node_id": "Tn12916572"
+}
+],
+"parent": {
+"label": "_Tn12916680 ",
+"node_id": "Tn12916680"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916667 ",
+"node_id": "Tn12916667"
+}
+],
+"parent": {
+"label": "_Tn12916739 ",
+"node_id": "Tn12916739"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchophylla mordax_Tn12916554_ott248895",
+"name": "Lonchophylla mordax",
+"node_id": "Tn12916554",
+"ott": "ott248895"
+}
+],
+"parent": {
+"label": "_Tn12916743 ",
+"node_id": "Tn12916743"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2631 ",
+"node_id": "node2631"
+}
+],
+"parent": {
+"label": "_node2630 ",
+"node_id": "node2630"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2637 ",
+"node_id": "node2637"
+}
+],
+"parent": {
+"label": "_node2636 ",
+"node_id": "node2636"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951067 ",
+"node_id": "Tn12951067"
+}
+],
+"parent": {
+"label": "_Tn12950292 ",
+"node_id": "Tn12950292"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchophylla mordax_Tn12950519_ott248895",
+"name": "Lonchophylla mordax",
+"node_id": "Tn12950519",
+"ott": "ott248895"
+}
+],
+"parent": {
+"label": "_Tn12951152 ",
+"node_id": "Tn12951152"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13239 ",
+"node_id": "node13239"
+}
+],
+"parent": {
+"label": "_node13229 ",
+"node_id": "node13229"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchophylla dekeyseri_node13238_ott3613606",
+"name": "Lonchophylla dekeyseri",
+"node_id": "node13238",
+"ott": "ott3613606"
+}
+],
+"parent": {
+"label": "_node13230 ",
+"node_id": "node13230"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13232 ",
+"node_id": "node13232"
+}
+],
+"parent": {
+"label": "_node13231 ",
+"node_id": "node13231"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660932 ",
+"node_id": "node660932"
+}
+],
+"parent": {
+"label": "_node660928 ",
+"node_id": "node660928"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lonchophylla mordax_node660931_ott248895",
+"name": "Lonchophylla mordax",
+"node_id": "node660931",
+"ott": "ott248895"
+}
+],
+"parent": {
+"label": "_node660929 ",
+"node_id": "node660929"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"558419": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2095 ",
+"node_id": "node2095"
+}
+],
+"parent": {
+"label": "_node2094 ",
+"node_id": "node2094"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaerops wetmorei_node2102_ott146346",
+"name": "Megaerops wetmorei",
+"node_id": "node2102",
+"ott": "ott146346"
+}
+],
+"parent": {
+"label": "_node2100 ",
+"node_id": "node2100"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951348 ",
+"node_id": "Tn12951348"
+}
+],
+"parent": {
+"label": "_Tn12951800 ",
+"node_id": "Tn12951800"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaerops wetmorei_Tn12950979_ott146346",
+"name": "Megaerops wetmorei",
+"node_id": "Tn12950979",
+"ott": "ott146346"
+}
+],
+"parent": {
+"label": "_Tn12950233 ",
+"node_id": "Tn12950233"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node11828 ",
+"node_id": "node11828"
+}
+],
+"parent": {
+"label": "_node11824 ",
+"node_id": "node11824"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaerops wetmorei_node11827_ott146346",
+"name": "Megaerops wetmorei",
+"node_id": "node11827",
+"ott": "ott146346"
+}
+],
+"parent": {
+"label": "_node11825 ",
+"node_id": "node11825"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Megaerops niphanae_node660475_ott558420",
+"name": "Megaerops niphanae",
+"node_id": "node660475",
+"ott": "ott558420"
+}
+],
+"parent": {
+"label": "_node660474 ",
+"node_id": "node660474"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaerops ecaudatus_node660488_ott1035548",
+"name": "Megaerops ecaudatus",
+"node_id": "node660488",
+"ott": "ott1035548"
+}
+],
+"parent": {
+"label": "_node660487 ",
+"node_id": "node660487"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaerops wetmorei_node660490_ott146346",
+"name": "Megaerops wetmorei",
+"node_id": "node660490",
+"ott": "ott146346"
+}
+],
+"parent": {
+"label": "_node660489 ",
+"node_id": "node660489"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"574740": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Cynopterus sphinx_node660480_ott813031",
+"name": "Cynopterus sphinx",
+"node_id": "node660480",
+"ott": "ott813031"
+}
+],
+"parent": {
+"label": "_node660479 ",
+"node_id": "node660479"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Cynopterus horsfieldii_node660482_ott509297",
+"name": "Cynopterus horsfieldii",
+"node_id": "node660482",
+"ott": "ott509297"
+}
+],
+"parent": {
+"label": "_node660481 ",
+"node_id": "node660481"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Cynopterus brachyotis_node660484_ott113380",
+"name": "Cynopterus brachyotis",
+"node_id": "node660484",
+"ott": "ott113380"
+}
+],
+"parent": {
+"label": "_node660483 ",
+"node_id": "node660483"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"581454": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661230 ",
+"node_id": "node661230"
+}
+],
+"parent": {
+"label": "_node661176 ",
+"node_id": "node661176"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661294 ",
+"node_id": "node661294"
+}
+],
+"parent": {
+"label": "_node661290 ",
+"node_id": "node661290"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node661448 ott5223252",
+"node_id": "node661448",
+"ott": "ott5223252"
+}
+],
+"parent": {
+"label": "_node661447 ",
+"node_id": "node661447"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"5819794": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950448 ",
+"node_id": "Tn12950448"
+}
+],
+"parent": {
+"label": "_Tn12951672 ",
+"node_id": "Tn12951672"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rhinonicteris aurantia_Tn12950726_ott798260",
+"name": "Rhinonicteris aurantia",
+"node_id": "Tn12950726",
+"ott": "ott798260"
+}
+],
+"parent": {
+"label": "_Tn12950884 ",
+"node_id": "Tn12950884"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"599551": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Glyphonycteris sylvestris_node13225_ott599548",
+"name": "Glyphonycteris sylvestris",
+"node_id": "node13225",
+"ott": "ott599548"
+}
+],
+"parent": {
+"label": "_node13221 ",
+"node_id": "node13221"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Glyphonycteris daviesi_node13223_ott201779",
+"name": "Glyphonycteris daviesi",
+"node_id": "node13223",
+"ott": "ott201779"
+}
+],
+"parent": {
+"label": "_node13222 ",
+"node_id": "node13222"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"60264": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2316 ",
+"node_id": "node2316"
+}
+],
+"parent": {
+"label": "_node2315 ",
+"node_id": "node2315"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Scotonycteris ophiodon_node2322_ott3613529",
+"name": "Scotonycteris ophiodon",
+"node_id": "node2322",
+"ott": "ott3613529"
+}
+],
+"parent": {
+"label": "_node2321 ",
+"node_id": "node2321"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node11794 ",
+"node_id": "node11794"
+}
+],
+"parent": {
+"label": "_node11792 ",
+"node_id": "node11792"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Scotonycteris ophiodon_node11802_ott3613529",
+"name": "Scotonycteris ophiodon",
+"node_id": "node11802",
+"ott": "ott3613529"
+}
+],
+"parent": {
+"label": "_node11798 ",
+"node_id": "node11798"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"603783": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2326 ",
+"node_id": "node2326"
+}
+],
+"parent": {
+"label": "_node1826 ",
+"node_id": "node1826"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node1828 ",
+"node_id": "node1828"
+}
+],
+"parent": {
+"label": "_node1827 ",
+"node_id": "node1827"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950354 ",
+"node_id": "Tn12950354"
+}
+],
+"parent": {
+"label": "_Tn12951033 ",
+"node_id": "Tn12951033"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950908 ",
+"node_id": "Tn12950908"
+}
+],
+"parent": {
+"label": "_Tn12951753 ",
+"node_id": "Tn12951753"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node37 ",
+"node_id": "node37"
+}
+],
+"parent": {
+"label": "_node5 ",
+"node_id": "node5"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node34 ",
+"node_id": "node34"
+}
+],
+"parent": {
+"label": "_node30 ",
+"node_id": "node30"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Nycteris thebaica_node33_ott342726",
+"name": "Nycteris thebaica",
+"node_id": "node33",
+"ott": "ott342726"
+}
+],
+"parent": {
+"label": "_node31 ",
+"node_id": "node31"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Myzopoda aurita_node28_ott6794",
+"name": "Myzopoda aurita",
+"node_id": "node28",
+"ott": "ott6794"
+}
+],
+"parent": {
+"label": "_node7 ",
+"node_id": "node7"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Natalus tumidirostris_node25_ott190917",
+"name": "Natalus tumidirostris",
+"node_id": "node25",
+"ott": "ott190917"
+}
+],
+"parent": {
+"label": "_node8 ",
+"node_id": "node8"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node23 ott541661",
+"node_id": "node23",
+"ott": "ott541661"
+}
+],
+"parent": {
+"label": "_node9 ",
+"node_id": "node9"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node17 ott507837",
+"node_id": "node17",
+"ott": "ott507837"
+},
+{
+"label": "node17 ott588213",
+"node_id": "node17",
+"ott": "ott588213"
+},
+{
+"label": "node17 ott864246",
+"node_id": "node17",
+"ott": "ott864246"
+},
+{
+"label": "node17 ott864251",
+"node_id": "node17",
+"ott": "ott864251"
+}
+],
+"parent": {
+"label": "_node11 ",
+"node_id": "node11"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Cistugo seabrae_node14_ott533601",
+"name": "Cistugo seabrae",
+"node_id": "node14",
+"ott": "ott533601"
+}
+],
+"parent": {
+"label": "_node12 ",
+"node_id": "node12"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node19 ott7067864",
+"node_id": "node19",
+"ott": "ott7067864"
+}
+],
+"parent": {
+"label": "_node18 ",
+"node_id": "node18"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node61 ",
+"node_id": "node61"
+}
+],
+"parent": {
+"label": "_node60 ",
+"node_id": "node60"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node178 ",
+"node_id": "node178"
+}
+],
+"parent": {
+"label": "_node126 ",
+"node_id": "node126"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node135 ",
+"node_id": "node135"
+}
+],
+"parent": {
+"label": "_node127 ",
+"node_id": "node127"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node12242 ",
+"node_id": "node12242"
+}
+],
+"parent": {
+"label": "_node11738 ",
+"node_id": "node11738"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11993 ",
+"node_id": "node11993"
+}
+],
+"parent": {
+"label": "_node11739 ",
+"node_id": "node11739"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660608 ",
+"node_id": "node660608"
+}
+],
+"parent": {
+"label": "_node660607 ",
+"node_id": "node660607"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661175 ",
+"node_id": "node661175"
+}
+],
+"parent": {
+"label": "_node660767 ",
+"node_id": "node660767"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660769 ",
+"node_id": "node660769"
+}
+],
+"parent": {
+"label": "_node660768 ",
+"node_id": "node660768"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660823 ",
+"node_id": "node660823"
+}
+],
+"parent": {
+"label": "_node660822 ",
+"node_id": "node660822"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660843 ",
+"node_id": "node660843"
+}
+],
+"parent": {
+"label": "_node660842 ",
+"node_id": "node660842"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660853 ",
+"node_id": "node660853"
+}
+],
+"parent": {
+"label": "_node660852 ",
+"node_id": "node660852"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660859 ",
+"node_id": "node660859"
+}
+],
+"parent": {
+"label": "_node660858 ",
+"node_id": "node660858"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660863 ",
+"node_id": "node660863"
+}
+],
+"parent": {
+"label": "_node660862 ",
+"node_id": "node660862"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660889 ",
+"node_id": "node660889"
+}
+],
+"parent": {
+"label": "_node660888 ",
+"node_id": "node660888"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660963 ",
+"node_id": "node660963"
+}
+],
+"parent": {
+"label": "_node660962 ",
+"node_id": "node660962"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660969 ",
+"node_id": "node660969"
+}
+],
+"parent": {
+"label": "_node660968 ",
+"node_id": "node660968"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660986 ",
+"node_id": "node660986"
+}
+],
+"parent": {
+"label": "_node660984 ",
+"node_id": "node660984"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"647751": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Barbastella leucomelas_node3412_ott1011492",
+"name": "Barbastella leucomelas",
+"node_id": "node3412",
+"ott": "ott1011492"
+}
+],
+"parent": {
+"label": "_node3406 ",
+"node_id": "node3406"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Barbastella barbastellus_node3408_ott647747",
+"name": "Barbastella barbastellus",
+"node_id": "node3408",
+"ott": "ott647747"
+}
+],
+"parent": {
+"label": "_node3407 ",
+"node_id": "node3407"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Barbastella beijingensis_node3410_ott911449",
+"name": "Barbastella beijingensis",
+"node_id": "node3410",
+"ott": "ott911449"
+}
+],
+"parent": {
+"label": "_node3409 ",
+"node_id": "node3409"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"652342": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Taphozous mauritianus_Tn12951725_ott879091",
+"name": "Taphozous mauritianus",
+"node_id": "Tn12951725",
+"ott": "ott879091"
+}
+],
+"parent": {
+"label": "_Tn12951676 ",
+"node_id": "Tn12951676"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951714 ",
+"node_id": "Tn12951714"
+}
+],
+"parent": {
+"label": "_Tn12950485 ",
+"node_id": "Tn12950485"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"658344": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916783 ",
+"node_id": "Tn12916783"
+}
+],
+"parent": {
+"label": "_Tn12916584 ",
+"node_id": "Tn12916584"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris nicefori_Tn12916552_ott218136",
+"name": "Micronycteris nicefori",
+"node_id": "Tn12916552",
+"ott": "ott218136"
+}
+],
+"parent": {
+"label": "_Tn12916614 ",
+"node_id": "Tn12916614"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2367 ",
+"node_id": "node2367"
+}
+],
+"parent": {
+"label": "_node2366 ",
+"node_id": "node2366"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris nicefori_node2439_ott218136",
+"name": "Micronycteris nicefori",
+"node_id": "node2439",
+"ott": "ott218136"
+}
+],
+"parent": {
+"label": "_node2435 ",
+"node_id": "node2435"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951125 ",
+"node_id": "Tn12951125"
+}
+],
+"parent": {
+"label": "_Tn12951423 ",
+"node_id": "Tn12951423"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris nicefori_Tn12950944_ott218136",
+"name": "Micronycteris nicefori",
+"node_id": "Tn12950944",
+"ott": "ott218136"
+}
+],
+"parent": {
+"label": "_Tn12950962 ",
+"node_id": "Tn12950962"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris megalotis_node192_ott218140",
+"name": "Micronycteris megalotis",
+"node_id": "node192",
+"ott": "ott218140"
+}
+],
+"parent": {
+"label": "_node191 ",
+"node_id": "node191"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris nicefori_node220_ott218136",
+"name": "Micronycteris nicefori",
+"node_id": "node220",
+"ott": "ott218136"
+}
+],
+"parent": {
+"label": "_node218 ",
+"node_id": "node218"
+}
+}
+],
+"study_id": "ot_3304",
+"tree_filename": "ot_3304@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13353 ",
+"node_id": "node13353"
+}
+],
+"parent": {
+"label": "_node13019 ",
+"node_id": "node13019"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris nicefori_node13226_ott218136",
+"name": "Micronycteris nicefori",
+"node_id": "node13226",
+"ott": "ott218136"
+}
+],
+"parent": {
+"label": "_node13220 ",
+"node_id": "node13220"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660867 ",
+"node_id": "node660867"
+}
+],
+"parent": {
+"label": "_node660863 ",
+"node_id": "node660863"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris brachyotis_node660866_ott201782",
+"name": "Micronycteris brachyotis",
+"node_id": "node660866",
+"ott": "ott201782"
+}
+],
+"parent": {
+"label": "_node660864 ",
+"node_id": "node660864"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Micronycteris nicefori_node660971_ott218136",
+"name": "Micronycteris nicefori",
+"node_id": "node660971",
+"ott": "ott218136"
+}
+],
+"parent": {
+"label": "_node660970 ",
+"node_id": "node660970"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"658345": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Mimon cozumelae_node2428_ott860220",
+"name": "Mimon cozumelae",
+"node_id": "node2428",
+"ott": "ott860220"
+}
+],
+"parent": {
+"label": "_node2426 ",
+"node_id": "node2426"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Mimon bennettii_node2453_ott780064",
+"name": "Mimon bennettii",
+"node_id": "node2453",
+"ott": "ott780064"
+}
+],
+"parent": {
+"label": "_node2433 ",
+"node_id": "node2433"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"687487": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Melonycteris fardoulisi fardoulisi_node660556_ott201394",
+"name": "Melonycteris fardoulisi fardoulisi",
+"node_id": "node660556",
+"ott": "ott201394"
+}
+],
+"parent": {
+"label": "_node660555 ",
+"node_id": "node660555"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Melonycteris fardoulisi mengermani_node660558_ott201393",
+"name": "Melonycteris fardoulisi mengermani",
+"node_id": "node660558",
+"ott": "ott201393"
+}
+],
+"parent": {
+"label": "_node660557 ",
+"node_id": "node660557"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Melonycteris fardoulisi maccoyi_node660560_ott201389",
+"name": "Melonycteris fardoulisi maccoyi",
+"node_id": "node660560",
+"ott": "ott201389"
+}
+],
+"parent": {
+"label": "_node660559 ",
+"node_id": "node660559"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Melonycteris fardoulisi schouteni_node660562_ott201395",
+"name": "Melonycteris fardoulisi schouteni",
+"node_id": "node660562",
+"ott": "ott201395"
+}
+],
+"parent": {
+"label": "_node660561 ",
+"node_id": "node660561"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"690443": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916487 ",
+"node_id": "Tn12916487"
+}
+],
+"parent": {
+"label": "_Tn12916681 ",
+"node_id": "Tn12916681"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12916676 ",
+"node_id": "Tn12916676"
+}
+],
+"parent": {
+"label": "_Tn12916447 ",
+"node_id": "Tn12916447"
+}
+}
+],
+"study_id": "ot_1409",
+"tree_filename": "ot_1409@Tr87541.tre",
+"tree_id": "Tr87541"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2509 ",
+"node_id": "node2509"
+}
+],
+"parent": {
+"label": "_node2508 ",
+"node_id": "node2508"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2517 ",
+"node_id": "node2517"
+}
+],
+"parent": {
+"label": "_node2516 ",
+"node_id": "node2516"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950217 ",
+"node_id": "Tn12950217"
+}
+],
+"parent": {
+"label": "_Tn12950787 ",
+"node_id": "Tn12950787"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951049 ",
+"node_id": "Tn12951049"
+}
+],
+"parent": {
+"label": "_Tn12951373 ",
+"node_id": "Tn12951373"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13150 ",
+"node_id": "node13150"
+}
+],
+"parent": {
+"label": "_node13149 ",
+"node_id": "node13149"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13166 ",
+"node_id": "node13166"
+}
+],
+"parent": {
+"label": "_node13156 ",
+"node_id": "node13156"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661034 ",
+"node_id": "node661034"
+}
+],
+"parent": {
+"label": "_node661033 ",
+"node_id": "node661033"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661042 ",
+"node_id": "node661042"
+}
+],
+"parent": {
+"label": "_node661040 ",
+"node_id": "node661040"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"7067847": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Aeorestes semotus_node12514_ott5839506",
+"name": "Aeorestes semotus",
+"node_id": "node12514",
+"ott": "ott5839506"
+}
+],
+"parent": {
+"label": "_node12504 ",
+"node_id": "node12504"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node12519 ott5839505",
+"node_id": "node12519",
+"ott": "ott5839505"
+}
+],
+"parent": {
+"label": "_node12515 ",
+"node_id": "node12515"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Lasiurus egregius_node1112201_ott297963",
+"name": "Lasiurus egregius",
+"node_id": "node1112201",
+"ott": "ott297963"
+}
+],
+"parent": {
+"label": "_node1112191 ",
+"node_id": "node1112191"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node1112196 ott5839505",
+"node_id": "node1112196",
+"ott": "ott5839505"
+}
+],
+"parent": {
+"label": "_node1112192 ",
+"node_id": "node1112192"
+}
+}
+],
+"study_id": "pg_2401",
+"tree_filename": "pg_2401@tree6387.tre",
+"tree_id": "tree6387"
+}
+],
+"7067853": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Tn12950579 ott7067854",
+"node_id": "Tn12950579",
+"ott": "ott7067854"
+}
+],
+"parent": {
+"label": "_Tn12951233 ",
+"node_id": "Tn12951233"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Lasiurus ega_Tn12950594_ott635119",
+"name": "Lasiurus ega",
+"node_id": "Tn12950594",
+"ott": "ott635119"
+}
+],
+"parent": {
+"label": "_Tn12950680 ",
+"node_id": "Tn12950680"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "node12513 ott7067854",
+"node_id": "node12513",
+"ott": "ott7067854"
+}
+],
+"parent": {
+"label": "_node12505 ",
+"node_id": "node12505"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12516 ",
+"node_id": "node12516"
+}
+],
+"parent": {
+"label": "_node12515 ",
+"node_id": "node12515"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"7067865": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii oceanensis_node660783_ott1002666",
+"name": "Miniopterus schreibersii oceanensis",
+"node_id": "node660783",
+"ott": "ott1002666"
+}
+],
+"parent": {
+"label": "_node660782 ",
+"node_id": "node660782"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Miniopterus schreibersii bassanii_node660785_ott1002669",
+"name": "Miniopterus schreibersii bassanii",
+"node_id": "node660785",
+"ott": "ott1002669"
+}
+],
+"parent": {
+"label": "_node660784 ",
+"node_id": "node660784"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"75173": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Peropteryx leucoptera_node3507_ott755426",
+"name": "Peropteryx leucoptera",
+"node_id": "node3507",
+"ott": "ott755426"
+}
+],
+"parent": {
+"label": "_node3506 ",
+"node_id": "node3506"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Peropteryx pallidoptera_node3509_ott7656300",
+"name": "Peropteryx pallidoptera",
+"node_id": "node3509",
+"ott": "ott7656300"
+}
+],
+"parent": {
+"label": "_node3508 ",
+"node_id": "node3508"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3514 ",
+"node_id": "node3514"
+}
+],
+"parent": {
+"label": "_node3510 ",
+"node_id": "node3510"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Peropteryx kappleri_node3512_ott75160",
+"name": "Peropteryx kappleri",
+"node_id": "node3512",
+"ott": "ott75160"
+}
+],
+"parent": {
+"label": "_node3511 ",
+"node_id": "node3511"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951356 ",
+"node_id": "Tn12951356"
+}
+],
+"parent": {
+"label": "_Tn12951559 ",
+"node_id": "Tn12951559"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Peropteryx leucoptera_Tn12950968_ott755426",
+"name": "Peropteryx leucoptera",
+"node_id": "Tn12950968",
+"ott": "ott755426"
+}
+],
+"parent": {
+"label": "_Tn12950473 ",
+"node_id": "Tn12950473"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"754606": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660464 ",
+"node_id": "node660464"
+}
+],
+"parent": {
+"label": "_node660463 ",
+"node_id": "node660463"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Stenonycteris lanosus_node660985_ott37738",
+"name": "Stenonycteris lanosus",
+"node_id": "node660985",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node660984 ",
+"node_id": "node660984"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"756131": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660998 ",
+"node_id": "node660998"
+}
+],
+"parent": {
+"label": "_node660994 ",
+"node_id": "node660994"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Sturnira luisi serotinus_node660997_ott526956",
+"name": "Sturnira luisi serotinus",
+"node_id": "node660997",
+"ott": "ott526956"
+}
+],
+"parent": {
+"label": "_node660995 ",
+"node_id": "node660995"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"756659": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Rhinolophus darlingi damarensis_node12192_ott5340352",
+"name": "Rhinolophus darlingi damarensis",
+"node_id": "node12192",
+"ott": "ott5340352"
+}
+],
+"parent": {
+"label": "_node12182 ",
+"node_id": "node12182"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rhinolophus darlingi barbetonensis_node12187_ott5340354",
+"name": "Rhinolophus darlingi barbetonensis",
+"node_id": "node12187",
+"ott": "ott5340354"
+}
+],
+"parent": {
+"label": "_node12184 ",
+"node_id": "node12184"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"761777": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2407 ",
+"node_id": "node2407"
+}
+],
+"parent": {
+"label": "_node2401 ",
+"node_id": "node2401"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Phyllostomus discolor_node2406_ott459982",
+"name": "Phyllostomus discolor",
+"node_id": "node2406",
+"ott": "ott459982"
+}
+],
+"parent": {
+"label": "_node2402 ",
+"node_id": "node2402"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951337 ",
+"node_id": "Tn12951337"
+}
+],
+"parent": {
+"label": "_Tn12951269 ",
+"node_id": "Tn12951269"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Phyllostomus discolor_Tn12950890_ott459982",
+"name": "Phyllostomus discolor",
+"node_id": "Tn12950890",
+"ott": "ott459982"
+}
+],
+"parent": {
+"label": "_Tn12951138 ",
+"node_id": "Tn12951138"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Phyllostomus latifolius_node13224_ott860216",
+"name": "Phyllostomus latifolius",
+"node_id": "node13224",
+"ott": "ott860216"
+}
+],
+"parent": {
+"label": "_node13222 ",
+"node_id": "node13222"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13330 ",
+"node_id": "node13330"
+}
+],
+"parent": {
+"label": "_node13329 ",
+"node_id": "node13329"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Phyllostomus discolor_node13337_ott459982",
+"name": "Phyllostomus discolor",
+"node_id": "node13337",
+"ott": "ott459982"
+}
+],
+"parent": {
+"label": "_node13336 ",
+"node_id": "node13336"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"761778": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Tonatia bidens_node13339_ott761780",
+"name": "Tonatia bidens",
+"node_id": "node13339",
+"ott": "ott761780"
+}
+],
+"parent": {
+"label": "_node13335 ",
+"node_id": "node13335"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Tonatia saurophila_node13338_ott1074690",
+"name": "Tonatia saurophila",
+"node_id": "node13338",
+"ott": "ott1074690"
+}
+],
+"parent": {
+"label": "_node13336 ",
+"node_id": "node13336"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"76932": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Rhogeessa alleni_Tn12951760_ott76933",
+"name": "Rhogeessa alleni",
+"node_id": "Tn12951760",
+"ott": "ott76933"
+}
+],
+"parent": {
+"label": "_Tn12950461 ",
+"node_id": "Tn12950461"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950281 ",
+"node_id": "Tn12950281"
+}
+],
+"parent": {
+"label": "_Tn12951323 ",
+"node_id": "Tn12951323"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Rhogeessa gracilis_node661428_ott267465",
+"name": "Rhogeessa gracilis",
+"node_id": "node661428",
+"ott": "ott267465"
+}
+],
+"parent": {
+"label": "_node661427 ",
+"node_id": "node661427"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661433 ",
+"node_id": "node661433"
+}
+],
+"parent": {
+"label": "_node661429 ",
+"node_id": "node661429"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"781536": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3468 ",
+"node_id": "node3468"
+}
+],
+"parent": {
+"label": "_node3458 ",
+"node_id": "node3458"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3465 ",
+"node_id": "node3465"
+}
+],
+"parent": {
+"label": "_node3459 ",
+"node_id": "node3459"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951815 ",
+"node_id": "Tn12951815"
+}
+],
+"parent": {
+"label": "_Tn12951472 ",
+"node_id": "Tn12951472"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950344 ",
+"node_id": "Tn12950344"
+}
+],
+"parent": {
+"label": "_Tn12951550 ",
+"node_id": "Tn12951550"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node13455 ",
+"node_id": "node13455"
+}
+],
+"parent": {
+"label": "_node13454 ",
+"node_id": "node13454"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node13472 ",
+"node_id": "node13472"
+}
+],
+"parent": {
+"label": "_node13466 ",
+"node_id": "node13466"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661231 ",
+"node_id": "node661231"
+}
+],
+"parent": {
+"label": "_node661230 ",
+"node_id": "node661230"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node661448 ott5223252",
+"node_id": "node661448",
+"ott": "ott5223252"
+}
+],
+"parent": {
+"label": "_node661447 ",
+"node_id": "node661447"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"791902": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Aselliscus stoliczkanus_node1990_ott791905",
+"name": "Aselliscus stoliczkanus",
+"node_id": "node1990",
+"ott": "ott791905"
+}
+],
+"parent": {
+"label": "_node1989 ",
+"node_id": "node1989"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Aselliscus tricuspidatus_node1995_ott742153",
+"name": "Aselliscus tricuspidatus",
+"node_id": "node1995",
+"ott": "ott742153"
+}
+],
+"parent": {
+"label": "_node1991 ",
+"node_id": "node1991"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"813030": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pteropus personatus_node11974_ott673804",
+"name": "Pteropus personatus",
+"node_id": "node11974",
+"ott": "ott673804"
+}
+],
+"parent": {
+"label": "_node11884 ",
+"node_id": "node11884"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11886 ",
+"node_id": "node11886"
+}
+],
+"parent": {
+"label": "_node11885 ",
+"node_id": "node11885"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pteropus scapulatus_node660569_ott395328",
+"name": "Pteropus scapulatus",
+"node_id": "node660569",
+"ott": "ott395328"
+}
+],
+"parent": {
+"label": "_node660568 ",
+"node_id": "node660568"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660571 ",
+"node_id": "node660571"
+}
+],
+"parent": {
+"label": "_node660570 ",
+"node_id": "node660570"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pteropus poliocephalus_node660581_ott813025",
+"name": "Pteropus poliocephalus",
+"node_id": "node660581",
+"ott": "ott813025"
+}
+],
+"parent": {
+"label": "_node660580 ",
+"node_id": "node660580"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node660584 ",
+"node_id": "node660584"
+}
+],
+"parent": {
+"label": "_node660582 ",
+"node_id": "node660582"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"813034": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Rousettus aegyptiacus princeps_node660517_ott37742",
+"name": "Rousettus aegyptiacus princeps",
+"node_id": "node660517",
+"ott": "ott37742"
+}
+],
+"parent": {
+"label": "_node660516 ",
+"node_id": "node660516"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rousettus aegyptiacus aegyptiacus_node660520_ott37744",
+"name": "Rousettus aegyptiacus aegyptiacus",
+"node_id": "node660520",
+"ott": "ott37744"
+}
+],
+"parent": {
+"label": "_node660518 ",
+"node_id": "node660518"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"813038": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2277 ",
+"node_id": "node2277"
+}
+],
+"parent": {
+"label": "_node2276 ",
+"node_id": "node2276"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rousettus lanosus_node2289_ott37738",
+"name": "Rousettus lanosus",
+"node_id": "node2289",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node2288 ",
+"node_id": "node2288"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951484 ",
+"node_id": "Tn12951484"
+}
+],
+"parent": {
+"label": "_Tn12951048 ",
+"node_id": "Tn12951048"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Stenonycteris lanosus_Tn12950545_ott37738",
+"name": "Stenonycteris lanosus",
+"node_id": "Tn12950545",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_Tn12951382 ",
+"node_id": "Tn12951382"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node11778 ",
+"node_id": "node11778"
+}
+],
+"parent": {
+"label": "_node11746 ",
+"node_id": "node11746"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Rousettus lanosus_node11777_ott37738",
+"name": "Rousettus lanosus",
+"node_id": "node11777",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node11747 ",
+"node_id": "node11747"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660512 ",
+"node_id": "node660512"
+}
+],
+"parent": {
+"label": "_node660511 ",
+"node_id": "node660511"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Stenonycteris lanosus_node660985_ott37738",
+"name": "Stenonycteris lanosus",
+"node_id": "node660985",
+"ott": "ott37738"
+}
+],
+"parent": {
+"label": "_node660984 ",
+"node_id": "node660984"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"825957": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2799 ",
+"node_id": "node2799"
+}
+],
+"parent": {
+"label": "_node2791 ",
+"node_id": "node2791"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2793 ",
+"node_id": "node2793"
+}
+],
+"parent": {
+"label": "_node2792 ",
+"node_id": "node2792"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"846884": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950244 ",
+"node_id": "Tn12950244"
+}
+],
+"parent": {
+"label": "_Tn12951017 ",
+"node_id": "Tn12951017"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Taphozous mauritianus_Tn12951725_ott879091",
+"name": "Taphozous mauritianus",
+"node_id": "Tn12951725",
+"ott": "ott879091"
+}
+],
+"parent": {
+"label": "_Tn12951676 ",
+"node_id": "Tn12951676"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"846885": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661230 ",
+"node_id": "node661230"
+}
+],
+"parent": {
+"label": "_node661176 ",
+"node_id": "node661176"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "node661448 ott5223252",
+"node_id": "node661448",
+"ott": "ott5223252"
+}
+],
+"parent": {
+"label": "_node661447 ",
+"node_id": "node661447"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"867401": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950915 ",
+"node_id": "Tn12950915"
+}
+],
+"parent": {
+"label": "_Tn12950721 ",
+"node_id": "Tn12950721"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Nyctophilus arnhemensis_Tn12951427_ott1066077",
+"name": "Nyctophilus arnhemensis",
+"node_id": "Tn12951427",
+"ott": "ott1066077"
+}
+],
+"parent": {
+"label": "_Tn12950417 ",
+"node_id": "Tn12950417"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"902783": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Saccolaimus flaviventris_Tn12951715_ott468429",
+"name": "Saccolaimus flaviventris",
+"node_id": "Tn12951715",
+"ott": "ott468429"
+}
+],
+"parent": {
+"label": "_Tn12950244 ",
+"node_id": "Tn12950244"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Saccolaimus saccolaimus_Tn12950930_ott505799",
+"name": "Saccolaimus saccolaimus",
+"node_id": "Tn12950930",
+"ott": "ott505799"
+}
+],
+"parent": {
+"label": "_Tn12950485 ",
+"node_id": "Tn12950485"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"905048": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3246 ",
+"node_id": "node3246"
+}
+],
+"parent": {
+"label": "_node3242 ",
+"node_id": "node3242"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3263 ",
+"node_id": "node3263"
+}
+],
+"parent": {
+"label": "_node3249 ",
+"node_id": "node3249"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950732 ",
+"node_id": "Tn12950732"
+}
+],
+"parent": {
+"label": "_Tn12950721 ",
+"node_id": "Tn12950721"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Chalinolobus nigrogriseus_Tn12950727_ott1066074",
+"name": "Chalinolobus nigrogriseus",
+"node_id": "Tn12950727",
+"ott": "ott1066074"
+}
+],
+"parent": {
+"label": "_Tn12950417 ",
+"node_id": "Tn12950417"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"927289": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951477 ",
+"node_id": "Tn12951477"
+}
+],
+"parent": {
+"label": "_Tn12951213 ",
+"node_id": "Tn12951213"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Tn12950777 ott348442",
+"node_id": "Tn12950777",
+"ott": "ott348442"
+}
+],
+"parent": {
+"label": "_Tn12950361 ",
+"node_id": "Tn12950361"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+}
+],
+"956034": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node2291 ",
+"node_id": "node2291"
+}
+],
+"parent": {
+"label": "_node2290 ",
+"node_id": "node2290"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_node2305_ott558417",
+"name": "Epomops franqueti",
+"node_id": "node2305",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_node2304 ",
+"node_id": "node2304"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2308 ",
+"node_id": "node2308"
+}
+],
+"parent": {
+"label": "_node2306 ",
+"node_id": "node2306"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_Tn12950596 ",
+"node_id": "Tn12950596"
+}
+],
+"parent": {
+"label": "_Tn12950822 ",
+"node_id": "Tn12950822"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_Tn12951194_ott558417",
+"name": "Epomops franqueti",
+"node_id": "Tn12951194",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_Tn12950577 ",
+"node_id": "Tn12950577"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951627 ",
+"node_id": "Tn12951627"
+}
+],
+"parent": {
+"label": "_Tn12951065 ",
+"node_id": "Tn12951065"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node11749 ",
+"node_id": "node11749"
+}
+],
+"parent": {
+"label": "_node11748 ",
+"node_id": "node11748"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_node11775_ott558417",
+"name": "Epomops franqueti",
+"node_id": "node11775",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_node11767 ",
+"node_id": "node11767"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11769 ",
+"node_id": "node11769"
+}
+],
+"parent": {
+"label": "_node11768 ",
+"node_id": "node11768"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"956035": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_node2305_ott558417",
+"name": "Epomops franqueti",
+"node_id": "node2305",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_node2304 ",
+"node_id": "node2304"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node2308 ",
+"node_id": "node2308"
+}
+],
+"parent": {
+"label": "_node2306 ",
+"node_id": "node2306"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_Tn12951194_ott558417",
+"name": "Epomops franqueti",
+"node_id": "Tn12951194",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_Tn12950577 ",
+"node_id": "Tn12950577"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951627 ",
+"node_id": "Tn12951627"
+}
+],
+"parent": {
+"label": "_Tn12951065 ",
+"node_id": "Tn12951065"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Epomops franqueti_node11775_ott558417",
+"name": "Epomops franqueti",
+"node_id": "node11775",
+"ott": "ott558417"
+}
+],
+"parent": {
+"label": "_node11767 ",
+"node_id": "node11767"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11769 ",
+"node_id": "node11769"
+}
+],
+"parent": {
+"label": "_node11768 ",
+"node_id": "node11768"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"956038": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node660533 ",
+"node_id": "node660533"
+}
+],
+"parent": {
+"label": "_node660525 ",
+"node_id": "node660525"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Megaloglossus woermanni_node660527_ott687496",
+"name": "Megaloglossus woermanni",
+"node_id": "node660527",
+"ott": "ott687496"
+}
+],
+"parent": {
+"label": "_node660526 ",
+"node_id": "node660526"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+}
+],
+"957357": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus isabellinus isabellinus_node12391_ott68493",
+"name": "Eptesicus isabellinus isabellinus",
+"node_id": "node12391",
+"ott": "ott68493"
+}
+],
+"parent": {
+"label": "_node12387 ",
+"node_id": "node12387"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Eptesicus isabellinus boscai_node12390_ott68494",
+"name": "Eptesicus isabellinus boscai",
+"node_id": "node12390",
+"ott": "ott68494"
+}
+],
+"parent": {
+"label": "_node12388 ",
+"node_id": "node12388"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+],
+"977395": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus nathusii_node3320_ott867399",
+"name": "Pipistrellus nathusii",
+"node_id": "node3320",
+"ott": "ott867399"
+}
+],
+"parent": {
+"label": "_node3278 ",
+"node_id": "node3278"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3307 ",
+"node_id": "node3307"
+}
+],
+"parent": {
+"label": "_node3279 ",
+"node_id": "node3279"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3282 ",
+"node_id": "node3282"
+}
+],
+"parent": {
+"label": "_node3281 ",
+"node_id": "node3281"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus rueppellii_node3323_ott169161",
+"name": "Pipistrellus rueppellii",
+"node_id": "node3323",
+"ott": "ott169161"
+}
+],
+"parent": {
+"label": "_node3321 ",
+"node_id": "node3321"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus nathusii_Tn12951569_ott867399",
+"name": "Pipistrellus nathusii",
+"node_id": "Tn12951569",
+"ott": "ott867399"
+}
+],
+"parent": {
+"label": "_Tn12951083 ",
+"node_id": "Tn12951083"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951434 ",
+"node_id": "Tn12951434"
+}
+],
+"parent": {
+"label": "_Tn12951203 ",
+"node_id": "Tn12951203"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_Tn12951304 ",
+"node_id": "Tn12951304"
+}
+],
+"parent": {
+"label": "_Tn12950948 ",
+"node_id": "Tn12950948"
+}
+}
+],
+"study_id": "ot_254",
+"tree_filename": "ot_254@Tr87680.tre",
+"tree_id": "Tr87680"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus rueppellii_node12374_ott169161",
+"name": "Pipistrellus rueppellii",
+"node_id": "node12374",
+"ott": "ott169161"
+}
+],
+"parent": {
+"label": "_node12326 ",
+"node_id": "node12326"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12329 ",
+"node_id": "node12329"
+}
+],
+"parent": {
+"label": "_node12328 ",
+"node_id": "node12328"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node12358 ",
+"node_id": "node12358"
+}
+],
+"parent": {
+"label": "_node12357 ",
+"node_id": "node12357"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node661477 ",
+"node_id": "node661477"
+}
+],
+"parent": {
+"label": "_node661476 ",
+"node_id": "node661476"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node661490 ",
+"node_id": "node661490"
+}
+],
+"parent": {
+"label": "_node661480 ",
+"node_id": "node661480"
+}
+}
+],
+"study_id": "pg_1634",
+"tree_filename": "pg_1634@tree3303.tre",
+"tree_id": "tree3303"
+},
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node1112016 ",
+"node_id": "node1112016"
+}
+],
+"parent": {
+"label": "_node1112015 ",
+"node_id": "node1112015"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Pipistrellus stenopterus_node1112075_ott981288",
+"name": "Pipistrellus stenopterus",
+"node_id": "node1112075",
+"ott": "ott981288"
+}
+],
+"parent": {
+"label": "_node1112074 ",
+"node_id": "node1112074"
+}
+}
+],
+"study_id": "pg_2401",
+"tree_filename": "pg_2401@tree6387.tre",
+"tree_id": "tree6387"
+}
+],
+"977399": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "_node3393 ",
+"node_id": "node3393"
+}
+],
+"parent": {
+"label": "_node3381 ",
+"node_id": "node3381"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node3383 ",
+"node_id": "node3383"
+}
+],
+"parent": {
+"label": "_node3382 ",
+"node_id": "node3382"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Plecotus balensis_node3389_ott17470",
+"name": "Plecotus balensis",
+"node_id": "node3389",
+"ott": "ott17470"
+}
+],
+"parent": {
+"label": "_node3388 ",
+"node_id": "node3388"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Plecotus christii_node3391_ott826476",
+"name": "Plecotus christii",
+"node_id": "node3391",
+"ott": "ott826476"
+}
+],
+"parent": {
+"label": "_node3390 ",
+"node_id": "node3390"
+}
+}
+],
+"study_id": "ot_1990",
+"tree_filename": "ot_1990@tree1.tre",
+"tree_id": "tree1"
+}
+],
+"988790": [
+{
+"conflicting_nodes": [
+{
+"children_from_taxon": [
+{
+"label": "Dobsonia pannietensis_node11850_ott48407",
+"name": "Dobsonia pannietensis",
+"node_id": "node11850",
+"ott": "ott48407"
+}
+],
+"parent": {
+"label": "_node11838 ",
+"node_id": "node11838"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "Dobsonia viridis_node11849_ott48402",
+"name": "Dobsonia viridis",
+"node_id": "node11849",
+"ott": "ott48402"
+}
+],
+"parent": {
+"label": "_node11839 ",
+"node_id": "node11839"
+}
+},
+{
+"children_from_taxon": [
+{
+"label": "_node11841 ",
+"node_id": "node11841"
+}
+],
+"parent": {
+"label": "_node11840 ",
+"node_id": "node11840"
+}
+}
+],
+"study_id": "ot_3307",
+"tree_filename": "ot_3307@tree2.tre",
+"tree_id": "tree2"
+}
+]
+},
+"input_and_subproblems_sorted": [
+[
+"tree_ot_3307@tree2",
+[
+"ott687488",
+"ott89718",
+"ott113374",
+"ott824869",
+"ott635024",
+"ott687492",
+"ott558425",
+"ott687498",
+"ott164525",
+"ott268705",
+"ott611442",
+"ott663915",
+"ott6788",
+"ott171155",
+"ott300977",
+"ott705008",
+"ott673514",
+"ott113463",
+"ott238415",
+"ott407052",
+"ott447954",
+"ott11533",
+"ott846399",
+"ott505793",
+"ott533619",
+"ott76926",
+"ott76936",
+"ott190922",
+"ott7067906",
+"ott346841",
+"ott493735",
+"ott842479",
+"ott966433",
+"ott1066081",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott566103",
+"ott859140",
+"ott1011481",
+"ott316928",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott846882",
+"ott846883",
+"ott190914",
+"ott353068",
+"ott353069",
+"ott401289",
+"ott351784",
+"ott690445",
+"ott927278",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott951264",
+"ott1041148",
+"ott546388",
+"ott546389",
+"ott5553994",
+"ott744584",
+"ott111029",
+"ott351791",
+"ott876512",
+"ott269229",
+"ott269234",
+"ott1039975",
+"ott1018272",
+"ott190919",
+"ott1018309",
+"ott867413",
+"ott816685",
+"ott221784",
+"ott5827928",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_ot_254@Tr87680",
+[
+"ott687488",
+"ott89718",
+"ott113374",
+"ott824869",
+"ott635024",
+"ott687492",
+"ott558425",
+"ott687498",
+"ott164525",
+"ott268705",
+"ott611442",
+"ott663915",
+"ott6788",
+"ott171155",
+"ott300977",
+"ott705008",
+"ott10326",
+"ott673514",
+"ott113463",
+"ott238415",
+"ott407052",
+"ott447954",
+"ott11533",
+"ott846399",
+"ott505793",
+"ott533619",
+"ott76926",
+"ott76936",
+"ott190922",
+"ott7067906",
+"ott346841",
+"ott493735",
+"ott842479",
+"ott966433",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott566103",
+"ott859140",
+"ott1011481",
+"ott316928",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott846882",
+"ott846883",
+"ott190914",
+"ott353068",
+"ott353069",
+"ott401289",
+"ott351784",
+"ott690445",
+"ott927278",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott951264",
+"ott1041148",
+"ott546388",
+"ott546389",
+"ott5553994",
+"ott744584",
+"ott111029",
+"ott351791",
+"ott876512",
+"ott269229",
+"ott269234",
+"ott1039975",
+"ott1018272",
+"ott190919",
+"ott1018309",
+"ott867413",
+"ott816685",
+"ott221784",
+"ott5827928",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_ot_1990@tree1",
+[
+"ott687488",
+"ott89718",
+"ott113374",
+"ott824869",
+"ott635024",
+"ott687492",
+"ott558425",
+"ott687498",
+"ott164525",
+"ott268705",
+"ott611442",
+"ott663915",
+"ott6788",
+"ott171155",
+"ott300977",
+"ott705008",
+"ott10326",
+"ott673514",
+"ott113463",
+"ott238415",
+"ott407052",
+"ott447954",
+"ott11533",
+"ott846399",
+"ott505793",
+"ott533619",
+"ott76926",
+"ott76936",
+"ott190922",
+"ott7067906",
+"ott346841",
+"ott493735",
+"ott842479",
+"ott966433",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott566103",
+"ott859140",
+"ott1011481",
+"ott316928",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott846882",
+"ott846883",
+"ott190914",
+"ott353068",
+"ott353069",
+"ott401289",
+"ott351784",
+"ott690445",
+"ott927278",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott951264",
+"ott1041148",
+"ott546388",
+"ott546389",
+"ott5553994",
+"ott744584",
+"ott111029",
+"ott351791",
+"ott876512",
+"ott269229",
+"ott269234",
+"ott1039975",
+"ott1018272",
+"ott190919",
+"ott1018309",
+"ott867413",
+"ott816685",
+"ott221784",
+"ott5827928",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_pg_2401@tree6387",
+[
+"ott687488",
+"ott89718",
+"ott113374",
+"ott824869",
+"ott635024",
+"ott687492",
+"ott558425",
+"ott687498",
+"ott164525",
+"ott268705",
+"ott611442",
+"ott663915",
+"ott6788",
+"ott171155",
+"ott300977",
+"ott705008",
+"ott10326",
+"ott673514",
+"ott113463",
+"ott407052",
+"ott447954",
+"ott11533",
+"ott846399",
+"ott505793",
+"ott76926",
+"ott76936",
+"ott190922",
+"ott7067906",
+"ott346841",
+"ott966433",
+"ott1066081",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott846882",
+"ott846883",
+"ott190914",
+"ott353068",
+"ott353069",
+"ott401289",
+"ott351784",
+"ott690445",
+"ott927278",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott951264",
+"ott1041148",
+"ott546388",
+"ott546389",
+"ott5553994",
+"ott744584",
+"ott111029",
+"ott351791",
+"ott876512",
+"ott269229",
+"ott269234",
+"ott1039975",
+"ott1018272",
+"ott190919",
+"ott1018309",
+"ott867413",
+"ott816685",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_pg_1634@tree3303",
+[
+"ott687488",
+"ott824869",
+"ott635024",
+"ott558425",
+"ott687498",
+"ott268705",
+"ott611442",
+"ott6788",
+"ott171155",
+"ott300977",
+"ott705008",
+"ott113463",
+"ott238415",
+"ott407052",
+"ott11533",
+"ott846399",
+"ott533619",
+"ott76936",
+"ott190922",
+"ott346841",
+"ott493735",
+"ott842479",
+"ott966433",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott566103",
+"ott1011481",
+"ott316928",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott846883",
+"ott190914",
+"ott353068",
+"ott353069",
+"ott401289",
+"ott351784",
+"ott690445",
+"ott927278",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott951264",
+"ott1041148",
+"ott546388",
+"ott546389",
+"ott5553994",
+"ott744584",
+"ott111029",
+"ott351791",
+"ott876512",
+"ott269229",
+"ott1039975",
+"ott190919",
+"ott1018309",
+"ott867413",
+"ott816685",
+"ott221784",
+"ott5827928",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_ot_3304@tree2",
+[
+"ott6788",
+"ott238415",
+"ott407052",
+"ott846399",
+"ott533619",
+"ott190922",
+"ott346841",
+"ott966433",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott566103",
+"ott316928",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott190914",
+"ott401289",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott1041148",
+"ott546389",
+"ott744584",
+"ott111029",
+"ott876512",
+"ott269234",
+"ott1039975",
+"ott1018272",
+"ott190919",
+"ott1018309",
+"ott816685",
+"ott221784",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_ot_1409@Tr87541",
+[
+"ott267980",
+"ott759861",
+"ott401289",
+"ott351784",
+"ott690445",
+"ott927278",
+"ott1039976",
+"ott158193",
+"ott1039979",
+"ott289160",
+"ott951264",
+"ott1041148",
+"ott546388",
+"ott546389",
+"ott5553994",
+"ott744584",
+"ott111029",
+"ott351791",
+"ott876512",
+"ott269229",
+"ott269234",
+"ott1039975",
+"ott867413",
+"ott816685",
+"ott574724"
+]
+],
+[
+"tree_ot_3304@tree1",
+[
+"ott6788",
+"ott846399",
+"ott533619",
+"ott267980",
+"ott267985",
+"ott267987",
+"ott316928",
+"ott867388",
+"ott635025",
+"ott759861",
+"ott190914",
+"ott289160",
+"ott1018272",
+"ott190919",
+"ott1018309",
+"ott816685",
+"ott221784",
+"ott813048",
+"ott574724"
+]
+],
+[
+"tree_ot_3372@tree1",
+[
+"ott10326",
+"ott238415",
+"ott574724"
+]
+],
+[
+"tree_ot_2252@tree1",
+[
+"ott407052",
+"ott574724"
+]
+],
+[
+"tree_ot_2250@tree1",
+[
+"ott867388",
+"ott635025"
+]
+],
+[
+"tree_ot_3305@tree3",
+[
+"ott574724"
+]
+],
+[
+"tree_ot_2251@tree3",
+[
+"ott574724"
+]
+],
+[
+"tree_ot_2247@tree1",
+[
+"ott574724"
+]
+]
+],
+"sorted_by_num_phylo_inputs": [
+[
+"ott574724.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_3305@tree3.tre",
+"tree_ot_3372@tree1.tre",
+"tree_ot_2251@tree3.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_ot_2252@tree1.tre",
+"tree_ot_2247@tree1.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+647
+],
+[
+"ott867388.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_2250@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott816685.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott759861.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott635025.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_2250@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+69
+],
+[
+"ott289160.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott267980.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott1041148.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott1039979.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+7
+],
+[
+"ott1039976.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+72
+],
+[
+"ott1039975.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott1018309.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott876512.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott846399.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+34
+],
+[
+"ott813048.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott744584.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott546389.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott407052.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_ot_2252@tree1.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott401289.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott267987.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott267985.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott190919.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott190914.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott158193.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott111029.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott6788.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott5553994.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott1018272.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+7
+],
+[
+"ott966433.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+8
+],
+[
+"ott951264.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott927278.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+25
+],
+[
+"ott867413.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+8
+],
+[
+"ott690445.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott546388.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott533619.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott351791.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott351784.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott346841.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott316928.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+57
+],
+[
+"ott269234.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott269229.tre",
+[
+"tree_ot_1409@Tr87541.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott238415.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3372@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott221784.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_3304@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott190922.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott846883.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott824869.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott705008.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott687498.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott687488.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+6
+],
+[
+"ott635024.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott611442.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+7
+],
+[
+"ott566103.tre",
+[
+"tree_ot_3304@tree2.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott558425.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott353069.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott353068.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott300977.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott268705.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott171155.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott113463.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott76936.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+16
+],
+[
+"ott11533.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott7067906.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott5827928.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott1011481.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott846882.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott842479.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott687492.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott673514.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+3
+],
+[
+"ott663915.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott505793.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+4
+],
+[
+"ott493735.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_1634@tree3303.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+12
+],
+[
+"ott447954.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+5
+],
+[
+"ott164525.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott113374.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott89718.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott76926.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott10326.tre",
+[
+"tree_ot_3372@tree1.tre",
+"tree_ot_254@Tr87680.tre",
+"tree_pg_2401@tree6387.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+6
+],
+[
+"ott859140.tre",
+[
+"tree_ot_254@Tr87680.tre",
+"tree_ot_3307@tree2.tre",
+"tree_ot_1990@tree1.tre",
+"TAXONOMY"
+],
+2
+],
+[
+"ott1066081.tre",
+[
+"tree_pg_2401@tree6387.tre",
+"tree_ot_3307@tree2.tre",
+"TAXONOMY"
+],
+4
+]
+],
+"tree_files": [
+"ott687488.tre",
+"ott89718.tre",
+"ott113374.tre",
+"ott824869.tre",
+"ott635024.tre",
+"ott687492.tre",
+"ott558425.tre",
+"ott687498.tre",
+"ott164525.tre",
+"ott268705.tre",
+"ott611442.tre",
+"ott663915.tre",
+"ott6788.tre",
+"ott171155.tre",
+"ott300977.tre",
+"ott705008.tre",
+"ott10326.tre",
+"ott673514.tre",
+"ott113463.tre",
+"ott238415.tre",
+"ott407052.tre",
+"ott447954.tre",
+"ott11533.tre",
+"ott846399.tre",
+"ott505793.tre",
+"ott533619.tre",
+"ott76926.tre",
+"ott76936.tre",
+"ott190922.tre",
+"ott7067906.tre",
+"ott346841.tre",
+"ott493735.tre",
+"ott842479.tre",
+"ott966433.tre",
+"ott1066081.tre",
+"ott267980.tre",
+"ott267985.tre",
+"ott267987.tre",
+"ott566103.tre",
+"ott859140.tre",
+"ott1011481.tre",
+"ott316928.tre",
+"ott867388.tre",
+"ott635025.tre",
+"ott759861.tre",
+"ott846882.tre",
+"ott846883.tre",
+"ott190914.tre",
+"ott353068.tre",
+"ott353069.tre",
+"ott401289.tre",
+"ott351784.tre",
+"ott690445.tre",
+"ott927278.tre",
+"ott1039976.tre",
+"ott158193.tre",
+"ott1039979.tre",
+"ott289160.tre",
+"ott951264.tre",
+"ott1041148.tre",
+"ott546388.tre",
+"ott546389.tre",
+"ott5553994.tre",
+"ott744584.tre",
+"ott111029.tre",
+"ott351791.tre",
+"ott876512.tre",
+"ott269229.tre",
+"ott269234.tre",
+"ott1039975.tre",
+"ott1018272.tre",
+"ott190919.tre",
+"ott1018309.tre",
+"ott867413.tre",
+"ott816685.tre",
+"ott221784.tre",
+"ott5827928.tre",
+"ott813048.tre",
+"ott574724.tre"
+]
+}
+}
