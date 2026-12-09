@@ -213,7 +213,7 @@ node_annotations = annotations.generate_custom_synth_node_annotation(custom_synt
 
 
 annotations.write_itol_conflict(node_annotations, title="Conflict10", filename="{}/conflict_10.txt".format(output_dir), max_conflict=10)
-annotations.write_itol_support(node_annotations, title="Support10", filename="{}/support_10.txt".format(output_dir), param="support", max_support = 10)
+annotations.write_itol_support(node_annotations, title="Support10", filename="{}/support_15.txt".format(output_dir), param="support", max_support = 15)
 
 
 
@@ -243,11 +243,12 @@ if not os.path.exists(dates_dir):
 select_dates_file = "{}/dates/custom_node_ages.json".format(output_dir)
 
 ## Reads in all of the dated trees, and finds the ones that have birds in them
-#all_chronograms = chronogram.find_trees(search_property="ot:branchLengthMode", value="ot:time")
-#all_bats = chronogram.find_trees(search_property="ot:ottId", value="574724")
-#bat_chrono = set(all_chronograms).intersection(set(all_bats))
+all_chronograms = chronogram.find_trees(search_property="ot:branchLengthMode", value="ot:time")
+all_bats = chronogram.find_trees(search_property="ot:ottId", value="574724")
+bat_chrono = set(all_chronograms).intersection(set(all_bats))
 
-selected_bat_chrono = ['ot_3304@tree2']
+selected_bat_chrono = ['ot_3304@tree4']
+#selected_bat_chrono =  bat_chrono
 ## Morales 2026, Shi 2015
 #if os.path.exists(select_dates_file):
 #    select_dates = json.load(open(select_dates_file))
@@ -352,8 +353,4 @@ print("{}/pruned_input_labels.tre".format(output_dir))
        
 
 
-
-
-
-print("{lt} trees from {ls} published studies contributed information to this tree".format(lt=len(tree_node_count), ls=len(study_node_count)))
 
