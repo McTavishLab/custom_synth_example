@@ -28,7 +28,6 @@ process_custom_synth_summary.py <custom synth dir> <output directory>
 
 
 
-
 custom_synth_dir = os.path.abspath(sys.argv[1])
 mapped_names = os.path.abspath(sys.argv[2])
 
@@ -119,7 +118,6 @@ mapped_to_subspp = {}
 ##Some are type sub spp, where ther is phylo info for the spp.
 for tip in ott_label_dict:
     if len(ott_label_dict[tip].split())==3:
-        print(tip)
         parent = OT.taxon_info(tip, include_lineage=True).response_dict['lineage'][0]['ott_id']
         mapped_to_subspp[tip] = "ott" + str(parent)
         
@@ -215,7 +213,7 @@ tax_conf_nodes = []
 node_annotations = annotations.generate_custom_synth_node_annotation(custom_synth, custom_synth_dir, exclude_sources = "ot_2019@tree7")
 
 
-annotations.write_itol_conflict(node_annotations, title="Conflict3", filename="{}/conflict_3.txt".format(output_dir), max_conflict=3)
+annotations.write_itol_conflict(node_annotations, title="Conflict10", filename="{}/conflict_10.txt".format(output_dir), max_conflict=10)
 annotations.write_itol_support(node_annotations, title="Support10", filename="{}/support_10.txt".format(output_dir), param="support", max_support = 10)
 
 
@@ -355,22 +353,6 @@ print("{}/pruned_input_labels.tre".format(output_dir))
        
 
 
-
-#for node in focal_tree:
-#    label = None
-#    if not node.is_leaf():
-#        label = node.label
-#        all_nodes.append(label)
-#        assert label
-#        if label == 'ott574724':
-#            pass
-#        else:
-#            if label in annot['nodes'] and 'supported_by' in annot['nodes'][label].keys():
-#                    strict_support = annot['nodes'][label]['supported_by']
-#                    node_support_annotation[label] = strict_support
-#            else:
-#                assert label.startswith('ott')
-  #              uncontested_taxa.append(label)
 
 
 
