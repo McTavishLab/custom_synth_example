@@ -5,7 +5,6 @@ import json
 import csv
 import dendropy
 import copy
-import subprocess
 from chronosynth import chronogram
 import opentree
 from opentree import OT, annotations, taxonomy_helpers
